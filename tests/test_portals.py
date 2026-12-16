@@ -17,7 +17,8 @@ class FakeFetcher:
         body = next((v for k, v in self.gets.items() if url.endswith(k)), None)
         return Page(url, url, 200 if body else 404, body or "")
 
-    def post(self, url, data, headers=None, max_bytes=0):
+    def post(self, url, data=None, headers=None, max_bytes=0, json_body=None):
+        data = data if json_body is None else json_body
         self.calls.append(("POST", url, data))
         body = next((v for k, v in self.posts.items() if url.endswith(k)), None)
         if callable(body):
@@ -131,3 +132,53 @@ def test_unknown_kind():
 ])
 def test_ymd(text, out):
     assert portals.ymd(text) == out
+
+
+def test_hd_filters_by_date_and_finds_company():
+    rows = [
+        {"recruitNoticeSn": 1, "recruitNoticeName": "[HD한국조선해양] 제품 보안 경력 채용", "recruitClassName": "경력", "isInProgress": True,
+         "recruitNoticeUrl": "https://hd.recruiter.co.kr/career/jobs/1", "receiveStartDatetime": "2026-12-01 00:00:00",
+         "receiveEndDatetime": "2026-12-20 23:59:59", "recruitSectorList": [{"area": "성남", "job": "보안", "companyName": "HD한국조선해양"}]},
+        {"recruitNoticeSn": 2, "recruitNoticeName": "경력사원 상시 모집", "recruitClassName": "기간제", "isInProgress": True,
+         "receiveStartDatetime": "2024-01-01 00:00:00", "receiveEndDatetime": "2099-12-31 00:00:00",
+         "recruitSectorList": [{"area": "울산", "companyName": "HD현대마린솔루션"}, {"area": "울산", "companyName": "HD현대마린솔루션"}]},
+        {"recruitNoticeSn": 3, "recruitNoticeName": "[HD현대] 지난 공고", "recruitClassName": "경력", "isInProgress": True,
+         "receiveStartDatetime": "2024-07-02 00:00:00", "receiveEndDatetime": "2024-08-13 13:30:59", "recruitSectorList": []},
+    ]
+    f = FakeFetcher(gets={"getRecruitNoticeList?isPost=true&LANG=KR": json.dumps({"data": rows})})
+    jobs = portals.collect("hd", "https://recruit.hd.com", f, today=TODAY)
+    assert [(j.company, j.occupations, j.locations, j.employments, j.due_date) for j in jobs] == [
+        ("HD한국조선해양", ["보안"], ["성남"], [], "2026-12-20"),
+        ("HD현대마린솔루션", [], ["울산"], ["계약직"], ""),
+    ]
+
+
+def test_hanwha_tags_career_kinds_from_filters():
+    def page(rows):
+        return json.dumps({"success": True, "data": {"hasNext": False, "list": rows}})
+
+    a = {"rtSeq": 1, "sdNm": "한화시스템/ICT", "rtNm": "[한화시스템/ICT] 클라우드 개발", "rtAcptStrtDttm": "2026.12.07 17:20",
+         "rtAcptEndDttm": "2026.12.31 23:59", "tagList": [{"rttgNm": "클라우드"}]}
+    b = {"rtSeq": 2, "sdNm": "한화생명", "rtNm": "2027년 신입 채용", "rtAcptStrtDttm": "2026.12.01 10:00", "rtAcptEndDttm": "2026.12.20 15:00"}
+
+    def answer(body):
+        return page({"rtCarrYn": [a], "rtNrcrtYn": [b]}.get(next((k for k in body if k.startswith("rt")), ""), [] if len(body) > 4 else [a, b]))
+
+    f = FakeFetcher(posts={"search-rcrt": answer})
+    jobs = portals.collect("hanwha", "https://www.hanwhain.com", f, today=TODAY)
+    assert [(j.company, j.careers, j.occupations, j.url, j.due_date) for j in jobs] == [
+        ("한화시스템/ICT", ["경력"], ["클라우드"], "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=1", "2026-12-31"),
+        ("한화생명", ["신입"], [], "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=2", "2026-12-20"),
+    ]
+
+
+DOOSAN = """<ul class="list-cont"><li>
+<a href="javascript:void(0);" onclick="goDetail('1000368054', 'C_REC_MGT_04', 'C_REC_TYPE_02', 'IB000000');" class="list-tit">
+<div class="company">(주)두산-디지털이노베이션<span class="badge-type">경력</span></div>
+<strong>SAP ERP 분야별 경력채용</strong><div class="deadline">2026-12-10 ~ 2026-12-27</div></a></li></ul>"""
+
+
+def test_doosan():
+    jobs = portals.collect("doosan", "https://career.doosan.com", FakeFetcher(gets={"/dsp/sa/RecList.jsp": DOOSAN}), today=TODAY)
+    assert [(j.company, j.external_id, j.title, j.careers, j.open_date, j.due_date) for j in jobs] == [
+        ("두산-디지털이노베이션", "1000368054", "SAP ERP 분야별 경력채용", ["경력"], "2026-12-10", "2026-12-27")]

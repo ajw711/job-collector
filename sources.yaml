@@ -98,7 +98,8 @@ ninehire:
 
 # portal: 대기업 그룹(회사) 직영 채용 포털. kind별 수집 방식은 collector/portals.py.
 # 공고의 회사 이름은 계열사 이름(예: SK주식회사(AX), CJ올리브네트웍스)으로 저장된다.
-# 제외: LG(careers.lg.com)는 Cloudflare 봇 확인, 롯데(recruit.lotte.co.kr)는 봇 차단 토큰이 있어 수집하지 않음
+# 제외: LG(careers.lg.com)는 Cloudflare 봇 확인, 롯데(recruit.lotte.co.kr)는 봇 차단 토큰, 신세계(job.shinsegae.com)는 인증 토큰,
+#       포스코(recruit.posco.com)는 robots.txt가 전체 차단, 현대차(talent.hyundai.com)는 접속 대기열(netFunnel)이 있어 수집하지 않음
 portal:
   - {company: SK그룹, kind: sk, site: "https://www.skcareers.com"}
   - {company: KT그룹, kind: kt, site: "https://recruit.kt.com"}
@@ -106,3 +107,6 @@ portal:
   - {company: CJ그룹, kind: cj, site: "https://recruit.cj.net"}
   - {company: 네이버, kind: naver, site: "https://recruit.navercorp.com"}
   - {company: 카카오, kind: kakao, site: "https://careers.kakao.com", skip_companies: [카카오모빌리티, 카카오엔터프라이즈]}  # 둘은 그리팅으로 수집
+  - {company: 한화그룹, kind: hanwha, site: "https://www.hanwhain.com"}
+  - {company: HD현대그룹, kind: hd, site: "https://recruit.hd.com"}
+  - {company: 두산그룹, kind: doosan, site: "https://career.doosan.com"}

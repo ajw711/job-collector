@@ -28,7 +28,7 @@ def employment_label(text: str) -> str:
     t = text or ""
     if re.search(r"인턴|intern|インターン", t, re.I):
         return "인턴"
-    if re.search(r"계약|契約|contract|temporary|fixed[\s-]*term", t, re.I):
+    if re.search(r"계약|기간제|契約|contract|temporary|fixed[\s-]*term", t, re.I):
         return "계약직"
     if re.search(r"파트|part[\s-]*time", t, re.I):
         return "파트타임"

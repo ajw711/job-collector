@@ -241,21 +241,23 @@ class Fetcher:
             page.status = r.status_code
             page.final_url = r.url
             ctype = r.headers.get("content-type", "")
-            if "html" in ctype or "json" in ctype or "xml" in ctype or not ctype:
+            if "html" in ctype or "json" in ctype or "xml" in ctype or ctype.startswith("text/") or not ctype:
                 page.html = r.raw.read(max_bytes, decode_content=True).decode(r.encoding or "utf-8", "replace")
             r.close()
         except requests.RequestException as e:
             page.error = type(e).__name__
         return page
 
-    def post(self, url: str, data: dict, headers: dict | None = None, max_bytes: int = MAX_BYTES) -> Page:
-        """폼 POST. 채용 포털 중 목록을 POST로만 주는 곳(SK, 삼성, CJ)에 쓴다. robots.txt도 똑같이 지킨다."""
+    def post(self, url: str, data: dict | None = None, headers: dict | None = None, max_bytes: int = MAX_BYTES,
+             json_body: dict | None = None) -> Page:
+        """폼(data) 또는 JSON(json_body) POST. 채용 포털 중 목록을 POST로만 주는 곳(SK, 삼성, CJ, 한화)에 쓴다.
+        robots.txt도 똑같이 지킨다."""
         page = Page(url)
         if not self.allowed(url):
             page.error = "robots"
             return page
         try:
-            r = self.session.post(url, data=data, headers=headers or {}, timeout=TIMEOUT, stream=True)
+            r = self.session.post(url, data=data, json=json_body, headers=headers or {}, timeout=TIMEOUT, stream=True)
             page.status = r.status_code
             page.final_url = r.url
             page.html = r.raw.read(max_bytes, decode_content=True).decode(r.encoding or "utf-8", "replace")
