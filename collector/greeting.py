@@ -12,7 +12,7 @@ from __future__ import annotations
 import json
 import re
 import time
-from collector.models import Job, is_korea, uniq as _uniq
+from collector.models import Job, is_korea, job_from_record, uniq as _uniq
 
 ROOT_PATHS = ("/", "/ko/home", "/ko", "/ko/career", "/ko/intro")
 DETAIL_DELAY = 1.0  # 상세 페이지를 여러 장 읽을 때 사이 간격(초)
@@ -146,10 +146,11 @@ def opening_ids_in(html: str, site: str) -> list[str]:
     return _uniq(re.findall(rf"https?://{host}/(?:[a-z]{{2}}/)?o/(\d+)", html))
 
 
-def collect_via_list_page(site: str, company: str, list_page: str, fetcher) -> list[Job]:
+def collect_via_list_page(site: str, company: str, list_page: str, fetcher, known: dict[str, dict] | None = None) -> list[Job]:
     """그리팅 첫 화면이 닫혀 있고 공고 목록이 회사 자체 사이트에 있는 경우 (예: 오늘의집).
 
-    목록 페이지에서 공고 번호를 모은 뒤 공고 상세 페이지를 하나씩 읽는다.
+    목록 페이지에서 공고 번호를 모은 뒤, 처음 보는 공고만 상세 페이지를 하나씩 읽는다.
+    known(공고 주소 → 지난 기록)에 있는 공고는 지난 기록을 그대로 쓴다 (같은 페이지를 매일 다시 읽지 않도록).
     상세 페이지 하나라도 못 읽으면 사이트 전체를 실패로 본다 (일부만 읽고 나머지를 마감 처리하지 않도록).
     """
     page = fetcher.get(list_page)
@@ -162,6 +163,9 @@ def collect_via_list_page(site: str, company: str, list_page: str, fetcher) -> l
         raise NotGreetingSite("목록 페이지에 그리팅 공고 링크 없음")
     jobs = []
     for oid in ids:
+        if known and (rec := known.get(f"{site}/o/{oid}")):
+            jobs.append(job_from_record(rec))
+            continue
         detail = fetcher.get(f"{site}/ko/o/{oid}")
         for wait in RETRY_WAITS:
             if detail.ok or detail.error == "robots" or (detail.status and detail.status not in RETRY_STATUS):
@@ -179,10 +183,11 @@ def collect_via_list_page(site: str, company: str, list_page: str, fetcher) -> l
     return jobs
 
 
-def collect(site: str, company: str, fetcher, list_page: str | None = None) -> tuple[list[Job], str]:
+def collect(site: str, company: str, fetcher, list_page: str | None = None,
+            known: dict[str, dict] | None = None) -> tuple[list[Job], str]:
     """사이트 한 곳의 공고를 모두 가져온다. (공고 목록, 워크스페이스 이름)"""
     if list_page:
-        return collect_via_list_page(site, company, list_page, fetcher), ""
+        return collect_via_list_page(site, company, list_page, fetcher, known), ""
     # 첫 화면 주소가 회사마다 달라서 (/, /ko/home, …) 공고 목록이 나올 때까지 몇 개 시도한다.
     last_error = ""
     for path in ROOT_PATHS:

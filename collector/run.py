@@ -151,14 +151,15 @@ def load_sources(config: dict) -> list[dict]:
     return out
 
 
-def collect_one(s: dict, fetcher, st: dict) -> list[Job]:
+def collect_one(s: dict, fetcher, st: dict, known: dict[str, dict] | None = None) -> list[Job]:
+    """known: 이 사이트의 진행 중 공고 (주소 → 지난 기록). 상세 페이지를 하나씩 읽는 수집기가 다시 읽기를 줄이는 데 쓴다."""
     if s["source"] == "greeting":
-        jobs, st["workspace"] = greeting.collect(s["id"], s["company"], fetcher, s.get("list_page"))
+        jobs, st["workspace"] = greeting.collect(s["id"], s["company"], fetcher, s.get("list_page"), known)
         return jobs
     if s["source"] == "greenhouse":
         return greenhouse.collect(s["id"], s["company"], fetcher)
     if s["source"] == "ninehire":
-        jobs, _ = ninehire.collect(s["id"], s["company"], fetcher, s.get("list_path") or "/")
+        jobs, _ = ninehire.collect(s["id"], s["company"], fetcher, s.get("list_path") or "/", known)
         return jobs
     if s["source"] == "lever":
         return lever.collect(s["id"], s["company"], fetcher)
@@ -179,11 +180,17 @@ def main(argv: list[str] | None = None) -> int:
         sites = [s for s in sites if args.only in s["company"]]
     fetcher = Fetcher(USER_AGENT, UA_TOKEN)
     today = today_kst()
+    out = Path(args.out)
+    prev = load_state(out / "jobs.json")
+    open_by_site: dict[str, dict[str, dict]] = {}
+    for r in prev.values():
+        if not r.get("closed_at"):
+            open_by_site.setdefault(r["site"], {})[r["url"]] = r
 
     def run(s: dict) -> tuple[dict, list[Job]]:
         st = {"source": s["source"], "company": s["company"], "site": s["site"], "ok": True, "error": "", "workspace": ""}
         try:
-            jobs = collect_one(s, fetcher, st)
+            jobs = collect_one(s, fetcher, st, open_by_site.get(s["site"]))
         except (greeting.NotGreetingSite, ninehire.NinehireError, SourceError) as e:
             jobs, st["ok"], st["error"] = [], False, str(e)
         st["count"] = len(jobs)
@@ -198,8 +205,6 @@ def main(argv: list[str] | None = None) -> int:
     fetched = [j for _, jobs in results for j in jobs]
     ok_sites = {st["site"] for st in status if st["ok"]}
 
-    out = Path(args.out)
-    prev = load_state(out / "jobs.json")
     known = None if args.only else {s["site"] for s in sites}  # --only 때는 다른 사이트를 지우지 않는다
     state = merge(prev, fetched, ok_sites, today, known)
     write_outputs(state, prev, status, out, today)

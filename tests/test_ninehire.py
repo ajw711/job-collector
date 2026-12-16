@@ -115,3 +115,13 @@ def test_detail_404_is_skipped():
     f = FakeFetcher({"/sitemap.xml": sitemap(["a", "gone"]), "/": list_page([rec("a", "QA")], count=1)})
     jobs, _ = ninehire.collect(SITE, "x", f)
     assert [j.title for j in jobs] == ["QA"]
+
+
+def test_known_postings_are_not_fetched_again():
+    from dataclasses import asdict
+
+    old = ninehire.normalize(rec("b", "이미 아는 공고"), SITE, "x")
+    f = FakeFetcher({"/sitemap.xml": sitemap(["a", "b"]), "/": list_page([rec("a", "QA")], count=2)})
+    jobs, _ = ninehire.collect(SITE, "x", f, known={old.url: asdict(old) | {"key": old.key, "missed_days": 0}})
+    assert sorted(j.title for j in jobs) == ["QA", "이미 아는 공고"]
+    assert "/job_posting/b" not in f.calls

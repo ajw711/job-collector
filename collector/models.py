@@ -51,3 +51,10 @@ class Job:
     @property
     def key(self) -> str:
         return f"{self.source}:{self.site}:{self.external_id}"
+
+
+def job_from_record(rec: dict) -> Job:
+    """저장된 기록(jobs.json 한 행)에서 Job을 다시 만든다. 이미 아는 공고의 상세 페이지를 다시 읽지 않을 때 쓴다."""
+    from dataclasses import fields
+
+    return Job(**{f.name: rec[f.name] for f in fields(Job) if f.name in rec})

@@ -241,3 +241,15 @@ def test_collect_via_list_page_retries_transient_refusal(monkeypatch):
     f = Flaky({LIST_URL: f'<a href="{SITE}/o/1"></a>', "/ko/o/1": opening_page(1, "QA")})
     jobs, _ = greeting.collect(SITE, "에이씨미", f, list_page=LIST_URL)
     assert [j.title for j in jobs] == ["QA"]
+
+
+def test_collect_via_list_page_reuses_known_records(monkeypatch):
+    from dataclasses import asdict
+
+    monkeypatch.setattr(greeting, "DETAIL_DELAY", 0)
+    f = ListFetcher({LIST_URL: f'<a href="{SITE}/o/1"></a><a href="{SITE}/o/2"></a>', "/ko/o/2": opening_page(2, "새 공고")})
+    old = greeting.normalize(opening(1, "이미 아는 공고"), SITE, "에이씨미")
+    known = {old.url: asdict(old) | {"key": old.key, "first_seen": "2026-12-01", "closed_at": ""}}
+    jobs, _ = greeting.collect(SITE, "에이씨미", f, list_page=LIST_URL, known=known)
+    assert sorted(j.title for j in jobs) == ["새 공고", "이미 아는 공고"]
+    assert not any(c.endswith("/o/1") for c in f.calls)  # 아는 공고는 상세를 다시 읽지 않음

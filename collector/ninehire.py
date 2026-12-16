@@ -17,7 +17,7 @@ import time
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
-from collector.models import Job, is_korea, uniq
+from collector.models import Job, is_korea, job_from_record, uniq
 
 NEXT_DATA = re.compile(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', re.S)
 POSTING_KEY = re.compile(r"/job_posting/([A-Za-z0-9]+)")
@@ -138,8 +138,12 @@ def _get(fetcher, url: str):
     return page
 
 
-def collect(site: str, company: str, fetcher, list_path: str = "/") -> tuple[list[Job], dict]:
-    """사이트 한 곳의 진행 중 공고를 모두 가져온다. (공고, 메모)"""
+def collect(site: str, company: str, fetcher, list_path: str = "/",
+            known: dict[str, dict] | None = None) -> tuple[list[Job], dict]:
+    """사이트 한 곳의 진행 중 공고를 모두 가져온다. (공고, 메모)
+
+    known(공고 주소 → 지난 기록)에 있는 공고는 상세 페이지를 다시 읽지 않고 지난 기록을 쓴다.
+    """
     sm = _get(fetcher, f"{site}/sitemap.xml")
     if sm.error == "robots":
         raise NinehireError("robots.txt가 sitemap을 막음")
@@ -153,8 +157,12 @@ def collect(site: str, company: str, fetcher, list_path: str = "/") -> tuple[lis
     listed, total = list_page_postings(page.html)
 
     by_key = {r["addressKey"]: r for r in listed if r.get("addressKey")}
+    reused: list[Job] = []
     for key in keys:
         if key in by_key:
+            continue
+        if known and (old := known.get(f"{site}/job_posting/{key}")):
+            reused.append(job_from_record(old))
             continue
         detail = _get(fetcher, f"{site}/job_posting/{key}")
         if detail.status == 404:
@@ -167,7 +175,7 @@ def collect(site: str, company: str, fetcher, list_path: str = "/") -> tuple[lis
             by_key[key] = rec
         time.sleep(DETAIL_DELAY)
 
-    jobs = [normalize(r, site, company) for r in by_key.values() if is_open(r)]
+    jobs = [normalize(r, site, company) for r in by_key.values() if is_open(r)] + reused
     if not keys and total > len(listed):
         raise NinehireError(f"sitemap이 비어 있고 목록은 {total}건 중 {len(listed)}건만 보임")
     return jobs, {"listed_total": total, "sitemap": len(keys)}
