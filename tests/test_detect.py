@@ -47,6 +47,13 @@ def test_detect_url_inside_script_text():
     assert ats == "lever" and lever_slug(ev) == "acme"
 
 
+def test_broken_ipv6_link_does_not_crash():
+    html = '<a href="http://[bad/careers">채용</a><a href="https://x.career.greetinghr.com">Join</a>'
+    assert match_ats("http://[bad/careers") is None
+    assert career_links(html, "https://acme.com/") == ["https://x.career.greetinghr.com"]
+    assert detect("https://acme.com/", html)[0] == "greeting"
+
+
 def test_detect_none():
     assert detect("https://acme.com/careers", "<a href='/about'>회사소개</a>")[0] is None
 

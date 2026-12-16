@@ -84,8 +84,11 @@ def match_ats(url: str) -> str | None:
     """URL의 호스트가 어떤 채용 시스템인지 돌려준다."""
     if url.startswith("//"):
         url = "https:" + url
-    parsed = urlparse(url)
-    host = (parsed.hostname or "").lower()
+    try:
+        parsed = urlparse(url)
+        host = (parsed.hostname or "").lower()
+    except ValueError:  # 깨진 링크(예: 잘못된 IPv6 표기)는 무시
+        return None
     if not host:
         return None
     for ats, suffixes in ATS_HOSTS.items():
@@ -111,7 +114,10 @@ def extract_urls(html: str, base: str) -> list[tuple[str, str]]:
         for el in soup.find_all(tag):
             value = el.get(attr)
             if value:
-                found.append((urljoin(base, value.strip()), kind))
+                try:
+                    found.append((urljoin(base, value.strip()), kind))
+                except ValueError:
+                    continue
     for m in URL_IN_TEXT.finditer(html):
         found.append((m.group(0), "text"))
     return found
@@ -148,12 +154,17 @@ def career_links(html: str, base: str) -> list[str]:
         href = a["href"].strip()
         if href.startswith(("mailto:", "tel:", "javascript:", "#")):
             continue
-        url = urljoin(base, href)
+        try:
+            url = urljoin(base, href)
+            parsed = urlparse(url)
+            target = parsed.path + " " + (parsed.hostname or "")
+        except ValueError:
+            continue
         text = a.get_text(" ", strip=True)[:60]
         score = 0
         if CAREER_TEXT.search(text):
             score += 2
-        if CAREER_HREF.search(urlparse(url).path + " " + (urlparse(url).hostname or "")):
+        if CAREER_HREF.search(target):
             score += 1
         if match_ats(url):
             score += 5
