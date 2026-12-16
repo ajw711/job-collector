@@ -1,0 +1,55 @@
+name: ATS survey
+
+# 회사별 채용 시스템을 판별해 results/ 에 저장한다.
+# companies.yaml 이나 판별 코드가 바뀌면 자동 실행, Actions 탭에서 수동 실행도 가능.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - companies.yaml
+      - survey/**
+      - .github/workflows/ats-survey.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ats-survey
+  cancel-in-progress: true
+
+jobs:
+  survey:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Unit tests
+        run: python -m pytest -q
+
+      - name: Run survey
+        run: python -m survey.detect_ats --companies companies.yaml --out results
+
+      - name: Job summary
+        run: cat results/SUMMARY.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "chore: update ATS survey results"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

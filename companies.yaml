@@ -1,0 +1,312 @@
+# 채용 시스템 판별 대상 회사 후보 목록
+#
+# - name:    회사 이름
+# - cat:     분야
+# - domain:  홈페이지 도메인 (판별기가 여기서 '채용' 링크를 찾아 따라감)
+# - careers: (선택) 채용 페이지 주소를 알면 적기. 있으면 이것부터 확인
+# - slugs:   (선택) Greenhouse·Lever·그리팅에서 쓸 법한 영문 ID 후보
+#
+# 처음 목록은 Claude가 알고 있는 정보로 만든 후보라 틀린 주소가 섞여 있을 수 있다.
+# 판별 결과에서 unreachable / unknown 으로 나온 곳만 고치면 된다.
+
+companies:
+  # ── 대형 플랫폼 ─────────────────────────────────────────
+  - {name: 네이버, cat: 대형 플랫폼, domain: navercorp.com, careers: "https://recruit.navercorp.com/"}
+  - {name: 카카오, cat: 대형 플랫폼, domain: kakaocorp.com, careers: "https://careers.kakao.com/"}
+  - {name: 라인플러스, cat: 대형 플랫폼, domain: linepluscorp.com, careers: "https://careers.linecorp.com/ko/"}
+  - {name: 쿠팡, cat: 대형 플랫폼, domain: coupang.com, careers: "https://www.coupang.jobs/kr/"}
+  - {name: 우아한형제들, cat: 대형 플랫폼, domain: woowahan.com, careers: "https://career.woowahan.com/"}
+  - {name: 당근, cat: 대형 플랫폼, domain: daangn.com, careers: "https://about.daangn.com/jobs/"}
+  - {name: 비바리퍼블리카(토스), cat: 핀테크, domain: toss.im, careers: "https://toss.im/career/jobs"}
+  - {name: 야놀자, cat: 여행, domain: yanolja.com, careers: "https://careers.yanolja.co/"}
+  - {name: 네이버웹툰, cat: 콘텐츠, domain: webtoonscorp.com}
+  - {name: 네이버클라우드, cat: 클라우드, domain: navercloudcorp.com}
+  - {name: 스노우, cat: 대형 플랫폼, domain: snowcorp.com}
+  - {name: 카카오엔터프라이즈, cat: 클라우드, domain: kakaoenterprise.com}
+  - {name: 카카오모빌리티, cat: 모빌리티, domain: kakaomobility.com}
+  - {name: 카카오엔터테인먼트, cat: 콘텐츠, domain: kakaoent.com}
+  - {name: 카카오스타일(지그재그), cat: 커머스, domain: kakaostyle.com}
+  - {name: 카카오헬스케어, cat: 헬스케어, domain: kakaohealthcare.com}
+  - {name: NHN, cat: 대형 플랫폼, domain: nhn.com}
+  - {name: NHN클라우드, cat: 클라우드, domain: nhncloud.com}
+  - {name: 요기요(위대한상상), cat: 대형 플랫폼, domain: yogiyo.co.kr}
+
+  # ── 핀테크·금융 ─────────────────────────────────────────
+  - {name: 카카오뱅크, cat: 핀테크, domain: kakaobank.com, careers: "https://recruit.kakaobank.com/"}
+  - {name: 카카오페이, cat: 핀테크, domain: kakaopay.com}
+  - {name: 카카오페이증권, cat: 핀테크, domain: kakaopaysec.com}
+  - {name: 케이뱅크, cat: 핀테크, domain: kbanknow.com}
+  - {name: 뱅크샐러드, cat: 핀테크, domain: banksalad.com, careers: "https://corp.banksalad.com/jobs/"}
+  - {name: 핀다, cat: 핀테크, domain: finda.co.kr}
+  - {name: 8퍼센트, cat: 핀테크, domain: 8percent.kr}
+  - {name: 피플펀드, cat: 핀테크, domain: peoplefund.co.kr}
+  - {name: 렌딧, cat: 핀테크, domain: lendit.co.kr}
+  - {name: 두나무, cat: 핀테크, domain: dunamu.com, slugs: [dunamu]}
+  - {name: 빗썸, cat: 핀테크, domain: bithumb.com}
+  - {name: 코빗, cat: 핀테크, domain: korbit.co.kr}
+  - {name: 한국신용데이터, cat: 핀테크, domain: kcd.co.kr, slugs: [kcd]}
+  - {name: 페이히어, cat: 핀테크, domain: payhere.in}
+  - {name: 포트원, cat: 핀테크, domain: portone.io}
+  - {name: 네이버파이낸셜, cat: 핀테크, domain: naverfincorp.com}
+  - {name: NHN페이코, cat: 핀테크, domain: payco.com}
+  - {name: 핀크, cat: 핀테크, domain: finnq.com}
+  - {name: 해빗팩토리, cat: 핀테크, domain: habitfactory.co}
+  - {name: 레몬헬스케어, cat: 헬스케어, domain: lemonhc.com}
+  - {name: 토스뱅크, cat: 핀테크, domain: tossbank.com}
+  - {name: VCNC(타다), cat: 모빌리티, domain: vcnc.co.kr}
+
+  # ── 커머스 ──────────────────────────────────────────────
+  - {name: 무신사, cat: 커머스, domain: musinsa.com, slugs: [musinsa]}
+  - {name: 29CM, cat: 커머스, domain: 29cm.co.kr}
+  - {name: 에이블리, cat: 커머스, domain: a-bly.com, slugs: [ably]}
+  - {name: 브랜디, cat: 커머스, domain: brandi.co.kr}
+  - {name: 크림, cat: 커머스, domain: kream.co.kr}
+  - {name: 컬리, cat: 커머스, domain: kurly.com, slugs: [kurly]}
+  - {name: 오아시스마켓, cat: 커머스, domain: oasis.co.kr}
+  - {name: 11번가, cat: 커머스, domain: 11st.co.kr}
+  - {name: SSG닷컴, cat: 커머스, domain: ssg.com}
+  - {name: G마켓, cat: 커머스, domain: gmarket.co.kr}
+  - {name: 롯데온, cat: 커머스, domain: lotteon.com}
+  - {name: 번개장터, cat: 커머스, domain: bunjang.co.kr, slugs: [bunjang]}
+  - {name: 버킷플레이스(오늘의집), cat: 커머스, domain: bucketplace.com, slugs: [bucketplace]}
+  - {name: 발란, cat: 커머스, domain: balaan.co.kr}
+  - {name: 트렌비, cat: 커머스, domain: trenbe.com}
+  - {name: 머스트잇, cat: 커머스, domain: mustit.co.kr}
+  - {name: 백패커(아이디어스), cat: 커머스, domain: backpac.kr}
+  - {name: 와디즈, cat: 커머스, domain: wadiz.kr}
+  - {name: 아임웹, cat: 커머스, domain: imweb.me}
+  - {name: 카페24, cat: 커머스, domain: cafe24.com}
+  - {name: 레브잇(올웨이즈), cat: 커머스, domain: levit.co.kr}
+  - {name: CJ올리브영, cat: 커머스, domain: oliveyoung.co.kr}
+  - {name: 마켓보로, cat: 커머스, domain: marketboro.com}
+  - {name: 그립컴퍼니, cat: 커머스, domain: gripcorp.co}
+  - {name: 위메프, cat: 커머스, domain: wemakeprice.com}
+  - {name: 인터파크트리플, cat: 여행, domain: interparktriple.com}
+  - {name: 프레시지, cat: 커머스, domain: fresheasy.co.kr}
+  - {name: 정육각, cat: 커머스, domain: jeongyookgak.com}
+  - {name: 스타일쉐어, cat: 커머스, domain: styleshare.kr}
+
+  # ── 여행·모빌리티·물류 ──────────────────────────────────
+  - {name: 마이리얼트립, cat: 여행, domain: myrealtrip.com, slugs: [myrealtrip]}
+  - {name: 여기어때컴퍼니, cat: 여행, domain: gccompany.co.kr}
+  - {name: 트립비토즈, cat: 여행, domain: tripbtoz.com}
+  - {name: 놀유니버스, cat: 여행, domain: nol-universe.com}
+  - {name: 쏘카, cat: 모빌리티, domain: socar.kr, slugs: [socar]}
+  - {name: 42dot, cat: 모빌리티, domain: 42dot.ai}
+  - {name: 현대오토에버, cat: 모빌리티, domain: hyundai-autoever.com}
+  - {name: 메쉬코리아(부릉), cat: 물류, domain: meshkorea.net}
+  - {name: 바로고, cat: 물류, domain: barogo.com}
+  - {name: 파스토, cat: 물류, domain: fassto.ai}
+  - {name: 팀프레시, cat: 물류, domain: teamfresh.co.kr}
+  - {name: 로지스팟, cat: 물류, domain: logispot.com}
+  - {name: 마스오토, cat: 모빌리티, domain: marsauto.com}
+  - {name: 포티투마루, cat: AI, domain: 42maru.ai}
+  - {name: 그린카, cat: 모빌리티, domain: greencar.co.kr}
+  - {name: 티머니, cat: 모빌리티, domain: tmoney.co.kr}
+  - {name: 스트라드비젼, cat: 모빌리티, domain: stradvision.com, slugs: [stradvision]}
+  - {name: 모빌린트, cat: AI 반도체, domain: mobilint.com}
+
+  # ── AI ──────────────────────────────────────────────────
+  - {name: 업스테이지, cat: AI, domain: upstage.ai, slugs: [upstage]}
+  - {name: 뤼튼테크놀로지스, cat: AI, domain: wrtn.io, slugs: [wrtn]}
+  - {name: 스캐터랩, cat: AI, domain: scatterlab.co.kr}
+  - {name: 트웰브랩스, cat: AI, domain: twelvelabs.io, slugs: [twelvelabs]}
+  - {name: 마키나락스, cat: AI, domain: makinarocks.ai}
+  - {name: 노타, cat: AI, domain: nota.ai}
+  - {name: 셀렉트스타, cat: AI, domain: selectstar.ai}
+  - {name: 크라우드웍스, cat: AI, domain: crowdworks.ai}
+  - {name: 솔트룩스, cat: AI, domain: saltlux.com}
+  - {name: 보이저엑스, cat: AI, domain: voyagerx.com}
+  - {name: 리턴제로, cat: AI, domain: rtzr.ai}
+  - {name: 딥브레인AI, cat: AI, domain: deepbrain.io}
+  - {name: 슈퍼브에이아이, cat: AI, domain: superb-ai.com, slugs: [superbai]}
+  - {name: 모레, cat: AI, domain: moreh.io}
+  - {name: 래블업, cat: AI, domain: lablup.com}
+  - {name: 루닛, cat: AI, domain: lunit.io, slugs: [lunit]}
+  - {name: 뷰노, cat: AI, domain: vuno.co}
+  - {name: 코어라인소프트, cat: AI, domain: corelinesoft.com}
+  - {name: 마음AI, cat: AI, domain: maum.ai}
+  - {name: 페르소나AI, cat: AI, domain: persona-ai.co.kr}
+  - {name: 올거나이즈, cat: AI, domain: allganize.ai, slugs: [allganize]}
+  - {name: 뤼이드, cat: AI, domain: riiid.com, slugs: [riiid]}
+  - {name: 매스프레소(콴다), cat: AI, domain: mathpresso.com, slugs: [mathpresso]}
+  - {name: 하이퍼커넥트, cat: AI, domain: hyperconnect.com, slugs: [hyperconnect]}
+  - {name: 디노티시아, cat: AI 반도체, domain: dnotitia.com}
+  - {name: 리벨리온, cat: AI 반도체, domain: rebellions.ai, slugs: [rebellions]}
+  - {name: 퓨리오사AI, cat: AI 반도체, domain: furiosa.ai, slugs: [furiosa, furiosaai]}
+  - {name: 딥엑스, cat: AI 반도체, domain: deepx.ai}
+  - {name: 사피온, cat: AI 반도체, domain: sapeon.com}
+  - {name: 에이아이매틱스, cat: AI, domain: aimatics.co.kr}
+  - {name: 알체라, cat: AI, domain: alchera.ai}
+  - {name: 클로봇, cat: AI, domain: clobot.co.kr}
+  - {name: 레인보우로보틱스, cat: 로보틱스, domain: rainbow-robotics.com}
+  - {name: 베어로보틱스, cat: 로보틱스, domain: bearrobotics.ai, slugs: [bearrobotics]}
+  - {name: 뉴빌리티, cat: 로보틱스, domain: newality.ai}
+
+  # ── B2B SaaS·HR·생산성 ──────────────────────────────────
+  - {name: 채널코퍼레이션, cat: B2B SaaS, domain: channel.io, slugs: [channel, channelcorp]}
+  - {name: 플렉스, cat: B2B SaaS, domain: flex.team, slugs: [flex]}
+  - {name: 센드버드, cat: B2B SaaS, domain: sendbird.com, slugs: [sendbird]}
+  - {name: 몰로코, cat: 애드테크, domain: moloco.com, slugs: [moloco]}
+  - {name: 두들린(그리팅), cat: HR테크, domain: doodlin.co.kr}
+  - {name: 원티드랩, cat: HR테크, domain: wantedlab.com}
+  - {name: 사람인, cat: HR테크, domain: saramin.co.kr}
+  - {name: 잡코리아, cat: HR테크, domain: jobkorea.co.kr}
+  - {name: 스티비, cat: B2B SaaS, domain: stibee.com}
+  - {name: 스포카, cat: B2B SaaS, domain: spoqa.com}
+  - {name: 아틀라스랩스, cat: B2B SaaS, domain: atlaslabs.ai}
+  - {name: 스윗테크놀로지스, cat: B2B SaaS, domain: swit.io}
+  - {name: 비즈니스캔버스, cat: B2B SaaS, domain: business-canvas.com}
+  - {name: 자비스앤빌런즈(삼쩜삼), cat: B2B SaaS, domain: jobis.co}
+  - {name: 그로우앤베터, cat: B2B SaaS, domain: growandbetter.com}
+  - {name: 에어브릿지(AB180), cat: 애드테크, domain: ab180.co}
+  - {name: 아이지에이웍스, cat: 애드테크, domain: igaworks.com}
+  - {name: 버즈빌, cat: 애드테크, domain: buzzvil.com}
+  - {name: 데이블, cat: 애드테크, domain: dable.io}
+  - {name: 핵클, cat: B2B SaaS, domain: hackle.io}
+  - {name: 앰플리튜드코리아, cat: B2B SaaS, domain: amplitude.com, slugs: [amplitude]}
+  - {name: 와탭랩스, cat: B2B SaaS, domain: whatap.io}
+  - {name: 쿼리파이(체커), cat: 보안, domain: querypie.com}
+  - {name: 테크핀레이팅스, cat: 핀테크, domain: techfinratings.com}
+  - {name: 로앤컴퍼니(로톡), cat: 리걸테크, domain: lawcompany.co.kr}
+  - {name: 엘박스, cat: 리걸테크, domain: lbox.kr}
+  - {name: 세일즈포스코리아, cat: B2B SaaS, domain: salesforce.com}
+
+  # ── 클라우드·인프라·SI ──────────────────────────────────
+  - {name: 삼성SDS, cat: SI·IT서비스, domain: samsungsds.com}
+  - {name: LG CNS, cat: SI·IT서비스, domain: lgcns.com}
+  - {name: SK AX(SK C&C), cat: SI·IT서비스, domain: skax.co.kr}
+  - {name: 포스코DX, cat: SI·IT서비스, domain: poscodx.com}
+  - {name: 롯데이노베이트, cat: SI·IT서비스, domain: lotteinnovate.com}
+  - {name: 신세계I&C, cat: SI·IT서비스, domain: shinsegae-inc.com}
+  - {name: CJ올리브네트웍스, cat: SI·IT서비스, domain: cjolivenetworks.co.kr}
+  - {name: KT DS, cat: SI·IT서비스, domain: ktds.com}
+  - {name: 한화시스템, cat: SI·IT서비스, domain: hanwhasystems.com}
+  - {name: 현대퓨처넷, cat: SI·IT서비스, domain: hyundaifuturenet.co.kr}
+  - {name: 메가존클라우드, cat: 클라우드, domain: megazone.com}
+  - {name: 베스핀글로벌, cat: 클라우드, domain: bespinglobal.com}
+  - {name: 가비아, cat: 클라우드, domain: gabia.com}
+  - {name: 더존비즈온, cat: B2B SaaS, domain: douzone.com}
+  - {name: 한글과컴퓨터, cat: B2B SaaS, domain: hancom.com}
+  - {name: 티맥스소프트, cat: B2B SaaS, domain: tmaxsoft.com}
+  - {name: KT, cat: 통신, domain: kt.com}
+  - {name: SK텔레콤, cat: 통신, domain: sktelecom.com}
+  - {name: LG유플러스, cat: 통신, domain: lguplus.com}
+  - {name: SK플래닛, cat: 대형 플랫폼, domain: skplanet.com}
+  - {name: 삼성전자, cat: 제조·전자, domain: samsung.com, careers: "https://www.samsungcareers.com/"}
+  - {name: LG전자, cat: 제조·전자, domain: lge.co.kr, careers: "https://careers.lg.com/"}
+  - {name: SK하이닉스, cat: 제조·전자, domain: skhynix.com}
+
+  # ── 보안 ────────────────────────────────────────────────
+  - {name: 안랩, cat: 보안, domain: ahnlab.com}
+  - {name: 라온시큐어, cat: 보안, domain: raonsecure.com}
+  - {name: 티오리, cat: 보안, domain: theori.io}
+  - {name: S2W, cat: 보안, domain: s2w.inc}
+  - {name: 엔키화이트햇, cat: 보안, domain: enki.co.kr}
+  - {name: 파수, cat: 보안, domain: fasoo.com}
+  - {name: 스패로우, cat: 보안, domain: sparrow.im}
+  - {name: 지니언스, cat: 보안, domain: genians.co.kr}
+  - {name: 이글루코퍼레이션, cat: 보안, domain: igloo.co.kr}
+  - {name: 샌즈랩, cat: 보안, domain: sandslab.io}
+
+  # ── 게임 ────────────────────────────────────────────────
+  - {name: 넥슨, cat: 게임, domain: nexon.com, careers: "https://career.nexon.com/"}
+  - {name: 엔씨소프트, cat: 게임, domain: ncsoft.com, careers: "https://careers.ncsoft.com/"}
+  - {name: 넷마블, cat: 게임, domain: netmarble.com, careers: "https://career.netmarble.com/"}
+  - {name: 크래프톤, cat: 게임, domain: krafton.com}
+  - {name: 스마일게이트, cat: 게임, domain: smilegate.com}
+  - {name: 펄어비스, cat: 게임, domain: pearlabyss.com}
+  - {name: 컴투스, cat: 게임, domain: com2us.com}
+  - {name: 위메이드, cat: 게임, domain: wemade.com}
+  - {name: 데브시스터즈, cat: 게임, domain: devsisters.com}
+  - {name: 시프트업, cat: 게임, domain: shiftup.co.kr}
+  - {name: 네오위즈, cat: 게임, domain: neowiz.com}
+  - {name: 웹젠, cat: 게임, domain: webzen.com}
+  - {name: 그라비티, cat: 게임, domain: gravity.co.kr}
+  - {name: 카카오게임즈, cat: 게임, domain: kakaogames.com}
+  - {name: 라인게임즈, cat: 게임, domain: linegames.co.kr}
+  - {name: 넥슨게임즈, cat: 게임, domain: nexongames.co.kr}
+  - {name: 엔픽셀, cat: 게임, domain: npixel.co.kr}
+  - {name: 슈퍼캣, cat: 게임, domain: supercat.co.kr}
+  - {name: 111퍼센트, cat: 게임, domain: 111percent.net}
+  - {name: 베이글코드, cat: 게임, domain: bagelcode.com, slugs: [bagelcode]}
+  - {name: 매드엔진, cat: 게임, domain: madngine.com}
+  - {name: 하이브IM, cat: 게임, domain: hybeim.com}
+  - {name: 데브캣, cat: 게임, domain: devcat.com}
+  - {name: 액션스퀘어, cat: 게임, domain: actionsquare.com}
+  - {name: 펍지 스튜디오(크래프톤), cat: 게임, domain: pubg.com}
+
+  # ── 콘텐츠·미디어·소셜 ──────────────────────────────────
+  - {name: 리디, cat: 콘텐츠, domain: ridicorp.com}
+  - {name: 왓챠, cat: 콘텐츠, domain: watcha.com}
+  - {name: 티빙, cat: 콘텐츠, domain: tving.com}
+  - {name: 웨이브, cat: 콘텐츠, domain: wavve.com}
+  - {name: 밀리의서재, cat: 콘텐츠, domain: millie.co.kr}
+  - {name: 스푼랩스, cat: 콘텐츠, domain: spoonlabs.com}
+  - {name: 드림어스컴퍼니(플로), cat: 콘텐츠, domain: dreamus.io}
+  - {name: 뮤직카우, cat: 콘텐츠, domain: musicow.com}
+  - {name: 하이브, cat: 콘텐츠, domain: hybecorp.com}
+  - {name: SM엔터테인먼트, cat: 콘텐츠, domain: smentertainment.com}
+  - {name: 비마이프렌즈, cat: 콘텐츠, domain: bemyfriends.com}
+  - {name: 블라인드(팀블라인드), cat: 소셜, domain: teamblind.com, slugs: [teamblind]}
+  - {name: 문피아, cat: 콘텐츠, domain: munpia.com}
+  - {name: 레진엔터테인먼트, cat: 콘텐츠, domain: lezhin.com}
+  - {name: 키다리스튜디오, cat: 콘텐츠, domain: kidaristudio.com}
+  - {name: 퍼블리, cat: 콘텐츠, domain: publy.co}
+  - {name: 스테이지파이브, cat: 통신, domain: stagefive.com}
+
+  # ── 교육 ────────────────────────────────────────────────
+  - {name: 클래스101, cat: 교육, domain: class101.net}
+  - {name: 엘리스, cat: 교육, domain: elice.io}
+  - {name: 팀스파르타, cat: 교육, domain: teamsparta.co}
+  - {name: 인프랩(인프런), cat: 교육, domain: inflearn.com}
+  - {name: 그렙(프로그래머스), cat: 교육, domain: grepp.co}
+  - {name: 코드잇, cat: 교육, domain: codeit.kr}
+  - {name: 멋쟁이사자처럼, cat: 교육, domain: likelion.net}
+  - {name: 데이원컴퍼니(패스트캠퍼스), cat: 교육, domain: day1company.co.kr}
+  - {name: 웅진씽크빅, cat: 교육, domain: wjthinkbig.com}
+  - {name: 야나두, cat: 교육, domain: yanadoo.co.kr}
+  - {name: 에듀윌, cat: 교육, domain: eduwill.net}
+  - {name: 튜터링, cat: 교육, domain: tutoring.co.kr}
+  - {name: 링글, cat: 교육, domain: ringleplus.com}
+  - {name: 아이스크림미디어, cat: 교육, domain: i-screammedia.com}
+
+  # ── 헬스케어 ────────────────────────────────────────────
+  - {name: 힐링페이퍼(강남언니), cat: 헬스케어, domain: healingpaper.com}
+  - {name: 닥터나우, cat: 헬스케어, domain: doctornow.co.kr}
+  - {name: 굿닥, cat: 헬스케어, domain: goodoc.co.kr}
+  - {name: 메디블록, cat: 헬스케어, domain: medibloc.com}
+  - {name: 똑닥(비브로스), cat: 헬스케어, domain: bbros.kr}
+  - {name: 휴레이포지티브, cat: 헬스케어, domain: huraypositive.com}
+  - {name: 에이치디정션, cat: 헬스케어, domain: hdjunction.co.kr}
+  - {name: 3billion, cat: 헬스케어, domain: 3billion.io}
+  - {name: 눔코리아, cat: 헬스케어, domain: noom.com, slugs: [noom]}
+
+  # ── 프롭테크·기타 플랫폼 ─────────────────────────────────
+  - {name: 직방, cat: 프롭테크, domain: zigbang.com}
+  - {name: 스테이션3(다방), cat: 프롭테크, domain: station3.co.kr}
+  - {name: 알스퀘어, cat: 프롭테크, domain: rsquare.co.kr}
+  - {name: 집토스, cat: 프롭테크, domain: ziptoss.com}
+  - {name: 호갱노노, cat: 프롭테크, domain: hogangnono.com}
+  - {name: 아파트너, cat: 프롭테크, domain: aptner.com}
+  - {name: 숨고(브레이브모바일), cat: 플랫폼, domain: soomgo.com}
+  - {name: 크몽, cat: 플랫폼, domain: kmong.com}
+  - {name: 탈잉, cat: 플랫폼, domain: taling.me}
+  - {name: 캐치테이블(와드), cat: 플랫폼, domain: catchtable.co.kr}
+  - {name: 테이블링, cat: 플랫폼, domain: tabling.co.kr}
+  - {name: 미소, cat: 플랫폼, domain: miso.kr}
+  - {name: 세탁특공대(워시스왓), cat: 플랫폼, domain: washswat.com}
+  - {name: 마켓잇, cat: 플랫폼, domain: marketit.asia}
+  - {name: 스마트스코어, cat: 플랫폼, domain: smartscore.kr}
+  - {name: 펫프렌즈, cat: 커머스, domain: pet-friends.co.kr}
+  - {name: 우주(UZOO), cat: 플랫폼, domain: uzoo.in}
+  - {name: 짐싸, cat: 플랫폼, domain: zimssa.com}
+  - {name: 리멤버앤컴퍼니, cat: HR테크, domain: rememberapp.co.kr}
+  - {name: 자소설닷컴, cat: HR테크, domain: jasoseol.com}
+  - {name: 잡플래닛(브레인커머스), cat: HR테크, domain: jobplanet.co.kr}
+  - {name: 그린랩스, cat: 애그테크, domain: greenlabs.co.kr}
+  - {name: 트릿지, cat: 애그테크, domain: tridge.com, slugs: [tridge]}
+  - {name: 오픈서베이, cat: B2B SaaS, domain: opensurvey.co.kr}
+  - {name: 데이터라이즈, cat: B2B SaaS, domain: datarize.ai}
+  - {name: 패스트파이브, cat: 프롭테크, domain: fastfive.co.kr}
+  - {name: 스파크플러스, cat: 프롭테크, domain: sparkplus.co}
