@@ -578,7 +578,7 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 667,
+   "count": 668,
    "korea_count": 373
   },
   {
@@ -835,11 +835,11 @@
    "source": "portal",
    "company": "카카오",
    "site": "https://careers.kakao.com",
-   "ok": false,
-   "error": "접속 실패(ConnectTimeout)",
+   "ok": true,
+   "error": "",
    "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "count": 27,
+   "korea_count": 27
   },
   {
    "source": "portal",
@@ -855,11 +855,11 @@
    "source": "portal",
    "company": "HD현대그룹",
    "site": "https://hd.recruiter.co.kr",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "접속 실패(ConnectionError)",
    "workspace": "",
-   "count": 16,
-   "korea_count": 16
+   "count": 0,
+   "korea_count": 0
   },
   {
    "source": "portal",
@@ -918,8 +918,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 1,
-   "korea_count": 1
+   "count": 0,
+   "korea_count": 0
   },
   {
    "source": "portal",
@@ -970,6 +970,106 @@
    "workspace": "",
    "count": 4,
    "korea_count": 4
+  },
+  {
+   "source": "portal",
+   "company": "LX그룹",
+   "site": "https://lx.recruiter.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 4,
+   "korea_count": 4
+  },
+  {
+   "source": "portal",
+   "company": "KB손해보험",
+   "site": "https://kbinsure.recruiter.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 0,
+   "korea_count": 0
+  },
+  {
+   "source": "portal",
+   "company": "케이뱅크",
+   "site": "https://kbank.recruiter.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 4,
+   "korea_count": 4
+  },
+  {
+   "source": "portal",
+   "company": "부산은행",
+   "site": "https://busanbank.recruiter.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 3,
+   "korea_count": 3
+  },
+  {
+   "source": "portal",
+   "company": "전북은행",
+   "site": "https://jbbank.recruiter.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 0,
+   "korea_count": 0
+  },
+  {
+   "source": "portal",
+   "company": "한미약품그룹",
+   "site": "https://hanmi.recruiter.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 4,
+   "korea_count": 4
+  },
+  {
+   "source": "portal",
+   "company": "샘표",
+   "site": "https://sempio.recruiter.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 10,
+   "korea_count": 10
+  },
+  {
+   "source": "portal",
+   "company": "한진정보통신",
+   "site": "https://hist.recruiter.co.kr",
+   "ok": false,
+   "error": "robots.txt가 수집을 막음",
+   "workspace": "",
+   "count": 0,
+   "korea_count": 0
+  },
+  {
+   "source": "portal",
+   "company": "신한DS",
+   "site": "https://shinhands.recruiter.co.kr",
+   "ok": false,
+   "error": "robots.txt가 수집을 막음",
+   "workspace": "",
+   "count": 0,
+   "korea_count": 0
+  },
+  {
+   "source": "portal",
+   "company": "아시아나IDT",
+   "site": "https://asianaidt.recruiter.co.kr",
+   "ok": false,
+   "error": "robots.txt가 수집을 막음",
+   "workspace": "",
+   "count": 0,
+   "korea_count": 0
   }
  ]
 }
