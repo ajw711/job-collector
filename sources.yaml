@@ -126,3 +126,14 @@ portal:
   - {company: 태광그룹, kind: recruiter, site: "https://taekwang.recruiter.co.kr"}
   - {company: BNK시스템, kind: recruiter, site: "https://bnksys.recruiter.co.kr"}
   - {company: 윈스, kind: recruiter, site: "https://wins21.recruiter.co.kr"}
+  - {company: LX그룹, kind: recruiter, site: "https://lx.recruiter.co.kr"}
+  - {company: KB손해보험, kind: recruiter, site: "https://kbinsure.recruiter.co.kr"}
+  - {company: 케이뱅크, kind: recruiter, site: "https://kbank.recruiter.co.kr"}
+  - {company: 부산은행, kind: recruiter, site: "https://busanbank.recruiter.co.kr"}
+  - {company: 전북은행, kind: recruiter, site: "https://jbbank.recruiter.co.kr"}
+  - {company: 한미약품그룹, kind: recruiter, site: "https://hanmi.recruiter.co.kr"}
+  - {company: 샘표, kind: recruiter, site: "https://sempio.recruiter.co.kr"}
+  # kind: recruiter_classic — recruiter.co.kr 구형 사이트(/appsite/)
+  - {company: 한진정보통신, kind: recruiter_classic, site: "https://hist.recruiter.co.kr"}  # 한진 IT 계열사
+  - {company: 신한DS, kind: recruiter_classic, site: "https://shinhands.recruiter.co.kr"}  # 신한금융 IT 계열사
+  - {company: 아시아나IDT, kind: recruiter_classic, site: "https://asianaidt.recruiter.co.kr"}  # 금호 IT 계열사

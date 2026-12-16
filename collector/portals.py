@@ -385,6 +385,38 @@ def collect_recruiter(site: str, fetcher, company: str = "") -> list[Job]:
     raise SourceError("쪽수가 너무 많음")
 
 
+# ── 마이다스 recruiter.co.kr 구형 사이트(MRS2, /appsite/): 첫 화면이 부르는 getMainView 응답에 진행 중 공고 목록이 있다.
+# robots.txt가 /appsite/만 허용하므로 그 경로만 쓴다.
+def collect_recruiter_classic(site: str, fetcher, company: str = "") -> list[Job]:
+    page = fetcher.get(f"{site}/appsite/company/index")
+    if page.error == "robots":
+        raise SourceError("robots.txt가 수집을 막음")
+    if not page.ok:
+        raise SourceError(f"접속 실패({page.status or page.error})")
+    sn = re.search(r'id="appsiteSn" value="(\d+)"', page.html)
+    st = re.search(r'id="settingType" value="([^"]*)"', page.html)
+    if not sn:
+        raise SourceError("appsiteSn 없음 (사이트 형식이 바뀜)")
+    data = _json(fetcher.post(f"{site}/appsite/company/getMainView", {"appsiteSn": sn.group(1), "settingType": st.group(1) if st else ""},
+                              {"X-Requested-With": "XMLHttpRequest"}, API_MAX_BYTES))
+    if not isinstance(data, dict) or "menuList" not in data:
+        raise SourceError(f"getMainView 응답 형식이 다름: {str(data)[:80]}")
+    jobs = []
+    for d in data.get("jobnoticeInProgressList") or []:
+        if d.get("receiptState") != "접수중" or d.get("recruitTypeCode") in ("91", "RECOMMEND"):  # 추천 전형은 비밀번호 공고
+            continue
+        title = d.get("jobnoticeName") or ""
+        jobs.append(_job(
+            "portal", site,
+            company=company or site.split("//")[-1].split(".")[0], external_id=str(d["jobnoticeSn"]), title=title,
+            url=f"{site}/app/jobnotice/view?systemKindCode={d.get('systemKindCode') or 'MRS2'}&jobnoticeSn={d['jobnoticeSn']}",
+            careers=career_labels("경력" if "경력" in title else ("신입" if "신입" in title else ""), title),
+            employments=["인턴"] if "인턴" in title else (["계약직"] if re.search("계약|기간제|대체", title) else []),
+            open_date=ymd(d.get("applyStartDate")), due_date=ymd(d.get("applyEndDate")),
+        ))
+    return jobs
+
+
 COLLECTORS = {
     "sk": collect_sk,
     "kt": collect_kt,
@@ -396,6 +428,7 @@ COLLECTORS = {
     "hanwha": collect_hanwha,
     "doosan": collect_doosan,
     "recruiter": collect_recruiter,
+    "recruiter_classic": collect_recruiter_classic,
 }
 
 
@@ -407,6 +440,6 @@ def collect(kind: str, site: str, fetcher, skip_companies=(), today: str | None 
     today = today or datetime.now(KST).strftime("%Y-%m-%d")
     skip = {c.replace(" ", "").lower() for c in skip_companies}
     return [
-        j for j in (COLLECTORS[kind](site.rstrip("/"), fetcher, company) if kind == "recruiter" else COLLECTORS[kind](site.rstrip("/"), fetcher))
+        j for j in (COLLECTORS[kind](site.rstrip("/"), fetcher, company) if kind.startswith("recruiter") else COLLECTORS[kind](site.rstrip("/"), fetcher))
         if j.company.replace(" ", "").lower() not in skip and not (j.due_date and j.due_date < today)
     ]

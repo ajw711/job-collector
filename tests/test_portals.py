@@ -206,3 +206,18 @@ def test_recruiter_uses_prefix_header_and_keeps_open_submissions():
         ("GS리테일", "https://gsretail.recruiter.co.kr/career/jobs/1", ["경력"], "2026-12-29"),
         ("GS리테일", "https://gsretail.recruiter.co.kr/career/jobs/3", ["경력무관"], ""),
     ]
+
+
+def test_recruiter_classic_reads_main_view():
+    index = '<input type="hidden" id="appsiteSn" value="8190"/><input type="hidden" id="settingType" value="B"/>'
+    view = {"menuList": [], "jobnoticeInProgressList": [
+        {"jobnoticeSn": 274587, "jobnoticeName": "DBA 경력직 수시채용", "receiptState": "접수중", "systemKindCode": "MRS2",
+         "recruitTypeCode": "GENERAL", "applyStartDate": "2026-12-04 14:00:00", "applyEndDate": "2026-12-31 23:59:59"},
+        {"jobnoticeSn": 2, "jobnoticeName": "마감", "receiptState": "접수마감", "recruitTypeCode": "GENERAL"},
+        {"jobnoticeSn": 3, "jobnoticeName": "추천 전형", "receiptState": "접수중", "recruitTypeCode": "RECOMMEND"},
+    ]}
+    f = FakeFetcher(gets={"/appsite/company/index": index}, posts={"/appsite/company/getMainView": json.dumps(view)})
+    jobs = portals.collect("recruiter_classic", "https://shinhands.recruiter.co.kr", f, today=TODAY, company="신한DS")
+    assert [(j.company, j.careers, j.url, j.due_date) for j in jobs] == [
+        ("신한DS", ["경력"], "https://shinhands.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=274587", "2026-12-31")]
+    assert f.calls[1][2] == {"appsiteSn": "8190", "settingType": "B"}

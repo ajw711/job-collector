@@ -63,6 +63,7 @@ collector/run.py         수집 실행, 어제 상태와 비교(새 공고/마�
 | HD현대 `recruit.hd.com` | `GET /api/v1/jobda/getRecruitNoticeList` | 지난 공고까지 오므로 날짜로 거름 |
 | 두산 `career.doosan.com` | `GET /dsp/sa/RecList.jsp` (HTML) | 상세는 폼 전송이라 목록 주소로 연결 |
 | 마이다스 `{회사}.recruiter.co.kr` | `POST api-recruiter.recruiter.co.kr/position/v1/jobflex` | `prefix` 헤더로 회사 구분, 접수 중 공고만 |
+| 마이다스 구형 `{회사}.recruiter.co.kr/appsite` | `POST /appsite/company/getMainView` | robots.txt가 `/appsite/`만 허용 |
 
 - 마감일이 지난 공고는 포털이 진행 중으로 내려줘도 뺀다.
 - 현대오토에버는 그리팅 전용 도메인이라 그리팅 수집기로 모은다.
