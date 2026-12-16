@@ -532,6 +532,16 @@
    "korea_count": 55
   },
   {
+   "source": "greeting",
+   "company": "GS ITM",
+   "site": "https://gsitm.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "GS ITM",
+   "count": 11,
+   "korea_count": 11
+  },
+  {
    "source": "greenhouse",
    "company": "쿠팡",
    "site": "https://boards.greenhouse.io/coupang",
@@ -785,11 +795,11 @@
    "source": "portal",
    "company": "카카오",
    "site": "https://careers.kakao.com",
-   "ok": false,
-   "error": "접속 실패(ConnectTimeout)",
+   "ok": true,
+   "error": "",
    "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "count": 27,
+   "korea_count": 27
   },
   {
    "source": "portal",
@@ -805,11 +815,11 @@
    "source": "portal",
    "company": "HD현대그룹",
    "site": "https://recruit.hd.com",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "접속 실패(403)",
    "workspace": "",
-   "count": 17,
-   "korea_count": 17
+   "count": 0,
+   "korea_count": 0
   },
   {
    "source": "portal",
@@ -820,6 +830,106 @@
    "workspace": "",
    "count": 33,
    "korea_count": 33
+  },
+  {
+   "source": "portal",
+   "company": "신세계I&C",
+   "site": "https://shinsegaeinc.recruiter.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 0,
+   "korea_count": 0
+  },
+  {
+   "source": "portal",
+   "company": "LS ITC",
+   "site": "https://lsitc.recruiter.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 1,
+   "korea_count": 1
+  },
+  {
+   "source": "portal",
+   "company": "GS리테일",
+   "site": "https://gsretail.recruiter.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 9,
+   "korea_count": 9
+  },
+  {
+   "source": "portal",
+   "company": "GS건설",
+   "site": "https://gsenc.recruiter.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 2,
+   "korea_count": 2
+  },
+  {
+   "source": "portal",
+   "company": "신한은행",
+   "site": "https://shinhan.recruiter.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 1,
+   "korea_count": 1
+  },
+  {
+   "source": "portal",
+   "company": "대한항공",
+   "site": "https://koreanair.recruiter.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 2,
+   "korea_count": 2
+  },
+  {
+   "source": "portal",
+   "company": "DL이앤씨",
+   "site": "https://dlenc.recruiter.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 12,
+   "korea_count": 12
+  },
+  {
+   "source": "portal",
+   "company": "태광그룹",
+   "site": "https://taekwang.recruiter.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 18,
+   "korea_count": 18
+  },
+  {
+   "source": "portal",
+   "company": "BNK시스템",
+   "site": "https://bnksys.recruiter.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 0,
+   "korea_count": 0
+  },
+  {
+   "source": "portal",
+   "company": "윈스",
+   "site": "https://wins21.recruiter.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 4,
+   "korea_count": 4
   }
  ]
 }
