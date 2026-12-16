@@ -11670,6 +11670,2069 @@
  },
  {
   "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "247827",
+  "title": "AI Agent Engineer (전문연구요원 가능)",
+  "url": "https://bucketplace.career.greetinghr.com/o/247827",
+  "fields": [],
+  "occupations": [
+   "개발"
+  ],
+  "careers": [
+   "경력 3년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-12-08",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:247827",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "개발",
+  "job_role": "소프트웨어·R&D 일반",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 3
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "234818",
+  "title": "AI Solutions Engineer (전문연구요원 가능)",
+  "url": "https://bucketplace.career.greetinghr.com/o/234818",
+  "fields": [],
+  "occupations": [
+   "개발"
+  ],
+  "careers": [
+   "경력 2년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-08-27",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:234818",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "개발",
+  "job_role": "소프트웨어·R&D 일반",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 2
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "245818",
+  "title": "AI 보안전문가(Red)",
+  "url": "https://bucketplace.career.greetinghr.com/o/245818",
+  "fields": [],
+  "occupations": [
+   "보안"
+  ],
+  "careers": [
+   "경력 5년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-20",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:245818",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "개발",
+  "job_role": "보안",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 5
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "94033",
+  "title": "B2B 영업 매니저 (O2O서비스)",
+  "url": "https://bucketplace.career.greetinghr.com/o/94033",
+  "fields": [],
+  "occupations": [
+   "O2O서비스"
+  ],
+  "careers": [
+   "경력 3년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:94033",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "영업·사업",
+  "job_role": "영업·세일즈",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 3
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "247385",
+  "title": "B2B 영업 매니저 (O2O서비스) (호남권)",
+  "url": "https://bucketplace.career.greetinghr.com/o/247385",
+  "fields": [],
+  "occupations": [
+   "O2O서비스"
+  ],
+  "careers": [
+   "경력 3년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-12-03",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:247385",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "영업·사업",
+  "job_role": "영업·세일즈",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 3
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "168634",
+  "title": "Backend Engineer, Ads (전문연구요원 가능)",
+  "url": "https://bucketplace.career.greetinghr.com/o/168634",
+  "fields": [],
+  "occupations": [
+   "개발"
+  ],
+  "careers": [
+   "경력 1년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-09-02",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:168634",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "개발",
+  "job_role": "백엔드",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 1
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "245812",
+  "title": "Backend Engineer, Commerce Foundation",
+  "url": "https://bucketplace.career.greetinghr.com/o/245812",
+  "fields": [],
+  "occupations": [
+   "Backend Developer"
+  ],
+  "careers": [
+   "경력 3년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-20",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:245812",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "개발",
+  "job_role": "백엔드",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 3
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "195451",
+  "title": "Backend Engineer, Content",
+  "url": "https://bucketplace.career.greetinghr.com/o/195451",
+  "fields": [],
+  "occupations": [
+   "개발"
+  ],
+  "careers": [
+   "경력 2년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-04-21",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:195451",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "개발",
+  "job_role": "백엔드",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 2
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "195786",
+  "title": "Backend Engineer, Core Platform",
+  "url": "https://bucketplace.career.greetinghr.com/o/195786",
+  "fields": [],
+  "occupations": [
+   "개발"
+  ],
+  "careers": [
+   "경력 3년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2025-12-24",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:195786",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "개발",
+  "job_role": "백엔드",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 3
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "199336",
+  "title": "Backend Engineer, Interior & Life",
+  "url": "https://bucketplace.career.greetinghr.com/o/199336",
+  "fields": [],
+  "occupations": [
+   "개발"
+  ],
+  "careers": [
+   "경력 4년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-01-21",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:199336",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "개발",
+  "job_role": "백엔드",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 4
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "217970",
+  "title": "Backend Engineer, Payment",
+  "url": "https://bucketplace.career.greetinghr.com/o/217970",
+  "fields": [],
+  "occupations": [
+   "개발"
+  ],
+  "careers": [
+   "경력 2년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-08-26",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:217970",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "개발",
+  "job_role": "백엔드",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 2
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "242810",
+  "title": "Brand Designer",
+  "url": "https://bucketplace.career.greetinghr.com/o/242810",
+  "fields": [],
+  "occupations": [
+   "디자인"
+  ],
+  "careers": [
+   "경력 6년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-02",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:242810",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "디자인",
+  "job_role": "그래픽·브랜드·영상",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 6
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "217148",
+  "title": "Brand Marketer",
+  "url": "https://bucketplace.career.greetinghr.com/o/217148",
+  "fields": [],
+  "occupations": [
+   "마케팅"
+  ],
+  "careers": [
+   "경력 5년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-09-04",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:217148",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "마케팅",
+  "job_role": "마케팅",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 5
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "206289",
+  "title": "Category Manager",
+  "url": "https://bucketplace.career.greetinghr.com/o/206289",
+  "fields": [],
+  "occupations": [
+   "Global"
+  ],
+  "careers": [
+   "경력 2~4년"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "Bucketplace US Office"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-09-23",
+  "due_date": "",
+  "korea": false,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:206289",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "MD·커머스",
+  "job_role": "MD·커머스",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 2
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "186811",
+  "title": "Cloud Engineer",
+  "url": "https://bucketplace.career.greetinghr.com/o/186811",
+  "fields": [],
+  "occupations": [
+   "개발"
+  ],
+  "careers": [
+   "경력 3년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-01-15",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:186811",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "개발",
+  "job_role": "DevOps·인프라",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 3
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "244282",
+  "title": "Content Operations Manager",
+  "url": "https://bucketplace.career.greetinghr.com/o/244282",
+  "fields": [],
+  "occupations": [
+   "콘텐츠"
+  ],
+  "careers": [
+   "경력 2년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-10",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:244282",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "운영·CS",
+  "job_role": "운영·CS",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 2
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "238001",
+  "title": "Contents Service Growth Manager",
+  "url": "https://bucketplace.career.greetinghr.com/o/238001",
+  "fields": [],
+  "occupations": [
+   "콘텐츠"
+  ],
+  "careers": [
+   "경력 3년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-09-21",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:238001",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "마케팅",
+  "job_role": "마케팅",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 3
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "243727",
+  "title": "Corporate Development Manager",
+  "url": "https://bucketplace.career.greetinghr.com/o/243727",
+  "fields": [],
+  "occupations": [
+   "경영지원"
+  ],
+  "careers": [
+   "경력 3년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-06",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:243727",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "영업·사업",
+  "job_role": "사업개발·전략",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 3
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "236343",
+  "title": "Creator Branding Manager",
+  "url": "https://bucketplace.career.greetinghr.com/o/236343",
+  "fields": [],
+  "occupations": [
+   "콘텐츠"
+  ],
+  "careers": [
+   "경력 3년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-09-09",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:236343",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "콘텐츠",
+  "job_role": "콘텐츠·에디터",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 3
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "225844",
+  "title": "Data Analyst (Finance)",
+  "url": "https://bucketplace.career.greetinghr.com/o/225844",
+  "fields": [],
+  "occupations": [
+   "경영지원"
+  ],
+  "careers": [
+   "경력 3년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-06-30",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:225844",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "데이터·AI",
+  "job_role": "데이터 분석·사이언스",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 3
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "237958",
+  "title": "Data Analytics Engineer",
+  "url": "https://bucketplace.career.greetinghr.com/o/237958",
+  "fields": [],
+  "occupations": [
+   "개발"
+  ],
+  "careers": [
+   "경력 4년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-09-21",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:237958",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "데이터·AI",
+  "job_role": "데이터 분석·사이언스",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 4
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "244581",
+  "title": "FP&A Manager",
+  "url": "https://bucketplace.career.greetinghr.com/o/244581",
+  "fields": [],
+  "occupations": [
+   "경영지원"
+  ],
+  "careers": [
+   "경력 5년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-12",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:244581",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "경영지원",
+  "job_role": "재무·회계·법무",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 5
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "247710",
+  "title": "Fulfillment Operation Manager(서부)",
+  "url": "https://bucketplace.career.greetinghr.com/o/247710",
+  "fields": [],
+  "occupations": [
+   "물류/배송"
+  ],
+  "careers": [
+   "경력 3~7년"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서부물류센터(경기 서부/인천권)"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-12-08",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:247710",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "운영·CS",
+  "job_role": "운영·CS",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 3
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "241159",
+  "title": "Fulfillment Operation Manager(여주)",
+  "url": "https://bucketplace.career.greetinghr.com/o/241159",
+  "fields": [],
+  "occupations": [
+   "물류/배송"
+  ],
+  "careers": [
+   "경력 5년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "여주물류센터"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-10-20",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:241159",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "운영·CS",
+  "job_role": "운영·CS",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 5
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "191869",
+  "title": "Fullstack Engineer, Payment",
+  "url": "https://bucketplace.career.greetinghr.com/o/191869",
+  "fields": [],
+  "occupations": [
+   "개발"
+  ],
+  "careers": [
+   "경력 3년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-08-26",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:191869",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "개발",
+  "job_role": "풀스택",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 3
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "235109",
+  "title": "IT 자산 운영 매니저 (계약직)",
+  "url": "https://bucketplace.career.greetinghr.com/o/235109",
+  "fields": [],
+  "occupations": [
+   "경영지원"
+  ],
+  "careers": [
+   "경력 1년+"
+  ],
+  "employments": [
+   "계약직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-08-31",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:235109",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "운영·CS",
+  "job_role": "운영·CS",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 1
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "206283",
+  "title": "Japan Commerce Lead",
+  "url": "https://bucketplace.career.greetinghr.com/o/206283",
+  "fields": [],
+  "occupations": [
+   "Global"
+  ],
+  "careers": [
+   "경력 5년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-03-12",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:206283",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "MD·커머스",
+  "job_role": "MD·커머스",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 5
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "247235",
+  "title": "Last Mile Operation Manager(서부)",
+  "url": "https://bucketplace.career.greetinghr.com/o/247235",
+  "fields": [],
+  "occupations": [
+   "물류/배송"
+  ],
+  "careers": [
+   "경력 ~5년"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서부물류센터(경기 서부/인천권)"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-12-02",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:247235",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "운영·CS",
+  "job_role": "운영·CS",
+  "classified_by": "title",
+  "entry_ok": true,
+  "min_years": 0
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "236183",
+  "title": "PB Design Lead",
+  "url": "https://bucketplace.career.greetinghr.com/o/236183",
+  "fields": [],
+  "occupations": [
+   "디자인"
+  ],
+  "careers": [
+   "경력 10년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-09-08",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:236183",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "디자인",
+  "job_role": "그래픽·브랜드·영상",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 10
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "243982",
+  "title": "Product Owner (Commerce Platform)",
+  "url": "https://bucketplace.career.greetinghr.com/o/243982",
+  "fields": [],
+  "occupations": [
+   "커머스"
+  ],
+  "careers": [
+   "경력 5년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-09",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:243982",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "기획·PM",
+  "job_role": "PM·PO",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 5
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "246191",
+  "title": "Product Owner (Partner Service)",
+  "url": "https://bucketplace.career.greetinghr.com/o/246191",
+  "fields": [],
+  "occupations": [
+   "프로덕트"
+  ],
+  "careers": [
+   "경력 5년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-25",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:246191",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "기획·PM",
+  "job_role": "PM·PO",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 5
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "219797",
+  "title": "Product Owner Lead (Commerce Platform)",
+  "url": "https://bucketplace.career.greetinghr.com/o/219797",
+  "fields": [],
+  "occupations": [
+   "프로덕트"
+  ],
+  "careers": [
+   "경력 7년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-06-11",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:219797",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "기획·PM",
+  "job_role": "PM·PO",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 7
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "216240",
+  "title": "Senior Backend Engineer, Commerce",
+  "url": "https://bucketplace.career.greetinghr.com/o/216240",
+  "fields": [],
+  "occupations": [
+   "개발"
+  ],
+  "careers": [
+   "경력 10년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-09-10",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:216240",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "개발",
+  "job_role": "백엔드",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 10
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "235880",
+  "title": "Senior Backend Engineer, Payment",
+  "url": "https://bucketplace.career.greetinghr.com/o/235880",
+  "fields": [],
+  "occupations": [
+   "개발"
+  ],
+  "careers": [
+   "경력 7년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-09-04",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:235880",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "개발",
+  "job_role": "백엔드",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 7
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "198761",
+  "title": "Senior Machine Learning Engineer, Search",
+  "url": "https://bucketplace.career.greetinghr.com/o/198761",
+  "fields": [],
+  "occupations": [
+   "개발"
+  ],
+  "careers": [
+   "경력 6년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-01-16",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:198761",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "데이터·AI",
+  "job_role": "ML·AI 엔지니어",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 6
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "233719",
+  "title": "Senior Marketing Designer",
+  "url": "https://bucketplace.career.greetinghr.com/o/233719",
+  "fields": [],
+  "occupations": [
+   "디자인"
+  ],
+  "careers": [
+   "경력 6년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-08-20",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:233719",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "디자인",
+  "job_role": "그래픽·브랜드·영상",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 6
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "239039",
+  "title": "Senior SCM Manager",
+  "url": "https://bucketplace.career.greetinghr.com/o/239039",
+  "fields": [],
+  "occupations": [
+   "물류/배송"
+  ],
+  "careers": [
+   "경력 8년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-09-30",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:239039",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "운영·CS",
+  "job_role": "운영·CS",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 8
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "159524",
+  "title": "Tax Manager",
+  "url": "https://bucketplace.career.greetinghr.com/o/159524",
+  "fields": [],
+  "occupations": [
+   "경영지원"
+  ],
+  "careers": [
+   "경력 5년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2025-06-02",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:159524",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "경영지원",
+  "job_role": "인사·총무",
+  "classified_by": "occupation",
+  "entry_ok": false,
+  "min_years": 5
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "170380",
+  "title": "Technical Security Engineer (Cloud & Threat Response)",
+  "url": "https://bucketplace.career.greetinghr.com/o/170380",
+  "fields": [],
+  "occupations": [
+   "개발"
+  ],
+  "careers": [
+   "경력 7년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2025-08-14",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:170380",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "개발",
+  "job_role": "보안",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 7
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "240429",
+  "title": "[오늘의집페이] Finance & Settlement manager",
+  "url": "https://bucketplace.career.greetinghr.com/o/240429",
+  "fields": [],
+  "occupations": [
+   "경영지원"
+  ],
+  "careers": [
+   "경력 5년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-10-14",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:240429",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "경영지원",
+  "job_role": "재무·회계·법무",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 5
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "243297",
+  "title": "가구 직매입 AMD (계약직)",
+  "url": "https://bucketplace.career.greetinghr.com/o/243297",
+  "fields": [],
+  "occupations": [
+   "커머스"
+  ],
+  "careers": [
+   "경력 1년+"
+  ],
+  "employments": [
+   "계약직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-04",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:243297",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "MD·커머스",
+  "job_role": "MD·커머스",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 1
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "235934",
+  "title": "가구 직매입 MD",
+  "url": "https://bucketplace.career.greetinghr.com/o/235934",
+  "fields": [],
+  "occupations": [
+   "MD"
+  ],
+  "careers": [
+   "경력 3년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-09-07",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:235934",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "MD·커머스",
+  "job_role": "MD·커머스",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 3
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "239817",
+  "title": "검색/추천 운영 매니저 (계약직)",
+  "url": "https://bucketplace.career.greetinghr.com/o/239817",
+  "fields": [],
+  "occupations": [
+   "프로덕트"
+  ],
+  "careers": [
+   "경력 1년+"
+  ],
+  "employments": [
+   "계약직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-10-08",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:239817",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "운영·CS",
+  "job_role": "운영·CS",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 1
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "228650",
+  "title": "광고 운영 담당자 (계약직)",
+  "url": "https://bucketplace.career.greetinghr.com/o/228650",
+  "fields": [],
+  "occupations": [
+   "커머스"
+  ],
+  "careers": [
+   "신입"
+  ],
+  "employments": [
+   "계약직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-07-20",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:228650",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "운영·CS",
+  "job_role": "운영·CS",
+  "classified_by": "title",
+  "entry_ok": true,
+  "min_years": 0
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "244578",
+  "title": "글로벌 가구 소싱 매니저 (계약직)",
+  "url": "https://bucketplace.career.greetinghr.com/o/244578",
+  "fields": [],
+  "occupations": [
+   "커머스"
+  ],
+  "careers": [
+   "경력 1년+"
+  ],
+  "employments": [
+   "계약직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-12",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:244578",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "MD·커머스",
+  "job_role": "MD·커머스",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 1
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "234330",
+  "title": "물류센터 총무 담당자 (계약직)",
+  "url": "https://bucketplace.career.greetinghr.com/o/234330",
+  "fields": [],
+  "occupations": [
+   "경영지원"
+  ],
+  "careers": [
+   "경력 1년+"
+  ],
+  "employments": [
+   "계약직"
+  ],
+  "locations": [
+   "여주물류센터"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-08-25",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:234330",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "경영지원",
+  "job_role": "인사·총무",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 1
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "238805",
+  "title": "바이너리샵 MD",
+  "url": "https://bucketplace.career.greetinghr.com/o/238805",
+  "fields": [],
+  "occupations": [
+   "MD"
+  ],
+  "careers": [
+   "경력 4년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-09-29",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:238805",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "MD·커머스",
+  "job_role": "MD·커머스",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 4
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "233385",
+  "title": "배송운영관리자 (칠곡TC) (계약직)",
+  "url": "https://bucketplace.career.greetinghr.com/o/233385",
+  "fields": [],
+  "occupations": [
+   "물류/배송"
+  ],
+  "careers": [
+   "경력 1년+"
+  ],
+  "employments": [
+   "계약직"
+  ],
+  "locations": [
+   "오늘의집 칠곡TC"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-08-18",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:233385",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "운영·CS",
+  "job_role": "운영·CS",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 1
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "246261",
+  "title": "서비스 운영 매니저 (계약직)",
+  "url": "https://bucketplace.career.greetinghr.com/o/246261",
+  "fields": [],
+  "occupations": [
+   "프로덕트"
+  ],
+  "careers": [
+   "경력 1년+"
+  ],
+  "employments": [
+   "계약직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-25",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:246261",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "운영·CS",
+  "job_role": "운영·CS",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 1
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "246724",
+  "title": "안전보건관리자",
+  "url": "https://bucketplace.career.greetinghr.com/o/246724",
+  "fields": [],
+  "occupations": [
+   "안전보건"
+  ],
+  "careers": [
+   "경력 5년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "여주물류센터"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-30",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:246724",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "생산·현장",
+  "job_role": "생산·품질·안전",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 5
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "244488",
+  "title": "오프라인 AMD (계약직)",
+  "url": "https://bucketplace.career.greetinghr.com/o/244488",
+  "fields": [],
+  "occupations": [
+   "영업"
+  ],
+  "careers": [
+   "경력 1년+"
+  ],
+  "employments": [
+   "계약직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-12",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:244488",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "MD·커머스",
+  "job_role": "MD·커머스",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 1
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "246193",
+  "title": "오프라인 AMD (인턴)",
+  "url": "https://bucketplace.career.greetinghr.com/o/246193",
+  "fields": [],
+  "occupations": [
+   "인턴"
+  ],
+  "careers": [
+   "신입"
+  ],
+  "employments": [
+   "인턴"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-25",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:246193",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "MD·커머스",
+  "job_role": "MD·커머스",
+  "classified_by": "title",
+  "entry_ok": true,
+  "min_years": 0
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "237008",
+  "title": "오프라인 MD",
+  "url": "https://bucketplace.career.greetinghr.com/o/237008",
+  "fields": [],
+  "occupations": [
+   "MD"
+  ],
+  "careers": [
+   "경력 7년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-09-14",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:237008",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "MD·커머스",
+  "job_role": "MD·커머스",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 7
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "235434",
+  "title": "이천물류센터 입출고 관리자 (전환형 인턴)",
+  "url": "https://bucketplace.career.greetinghr.com/o/235434",
+  "fields": [],
+  "occupations": [
+   "물류/배송"
+  ],
+  "careers": [
+   "경력무관"
+  ],
+  "employments": [
+   "인턴"
+  ],
+  "locations": [
+   "이천물류센터"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-09-02",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:235434",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "생산·현장",
+  "job_role": "생산·품질·안전",
+  "classified_by": "title",
+  "entry_ok": true,
+  "min_years": 0
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "245454",
+  "title": "일본 커머스 AMD (계약직)",
+  "url": "https://bucketplace.career.greetinghr.com/o/245454",
+  "fields": [],
+  "occupations": [
+   "커머스"
+  ],
+  "careers": [
+   "경력 1년+"
+  ],
+  "employments": [
+   "계약직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-18",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:245454",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "MD·커머스",
+  "job_role": "MD·커머스",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 1
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "208561",
+  "title": "입출고 관리자 (글로벌)",
+  "url": "https://bucketplace.career.greetinghr.com/o/208561",
+  "fields": [],
+  "occupations": [
+   "물류/배송"
+  ],
+  "careers": [
+   "경력 2년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "여주물류센터"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-03-25",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:208561",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "생산·현장",
+  "job_role": "생산·품질·안전",
+  "classified_by": "occupation",
+  "entry_ok": false,
+  "min_years": 2
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "233179",
+  "title": "정보보안·컴플라이언스 담당자",
+  "url": "https://bucketplace.career.greetinghr.com/o/233179",
+  "fields": [],
+  "occupations": [
+   "보안"
+  ],
+  "careers": [
+   "경력 6년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-08-26",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:233179",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "개발",
+  "job_role": "보안",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 6
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "240920",
+  "title": "캠페인 & 프로모션 마케터 (계약직)",
+  "url": "https://bucketplace.career.greetinghr.com/o/240920",
+  "fields": [],
+  "occupations": [
+   "마케팅"
+  ],
+  "careers": [
+   "경력 1년+"
+  ],
+  "employments": [
+   "계약직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-10-19",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:240920",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "디자인",
+  "job_role": "그래픽·브랜드·영상",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 1
+ },
+ {
+  "source": "greeting",
+  "site": "https://bucketplace.career.greetinghr.com",
+  "company": "버킷플레이스(오늘의집)",
+  "external_id": "245911",
+  "title": "커머스 콘텐츠 운영 담당자 (바이너리샵, ONLY) (계약직)",
+  "url": "https://bucketplace.career.greetinghr.com/o/245911",
+  "fields": [],
+  "occupations": [
+   "커머스"
+  ],
+  "careers": [
+   "경력 1년+"
+  ],
+  "employments": [
+   "계약직"
+  ],
+  "locations": [
+   "서울 오피스"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-24",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://bucketplace.career.greetinghr.com:245911",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "운영·CS",
+  "job_role": "운영·CS",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 1
+ },
+ {
+  "source": "greeting",
   "site": "https://bagelcode.career.greetinghr.com",
   "company": "베이글코드",
   "external_id": "224166",
@@ -19476,6 +21539,43 @@
   "source": "lever",
   "site": "https://jobs.lever.co/zoyi",
   "company": "채널코퍼레이션",
+  "external_id": "56ea1f23-744a-4998-a880-4ba0f78a4a54",
+  "title": "CISO (Chief Information Security Officer)",
+  "url": "https://jobs.lever.co/zoyi/56ea1f23-744a-4998-a880-4ba0f78a4a54",
+  "fields": [
+   "Korea(HQ)"
+  ],
+  "occupations": [
+   "Corporate"
+  ],
+  "careers": [
+   "경력 10년+ (본문)"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "Gangnam District, Seoul"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2023-05-02",
+  "due_date": "",
+  "korea": true,
+  "key": "lever:https://jobs.lever.co/zoyi:56ea1f23-744a-4998-a880-4ba0f78a4a54",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "개발",
+  "job_role": "보안",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 10
+ },
+ {
+  "source": "lever",
+  "site": "https://jobs.lever.co/zoyi",
+  "company": "채널코퍼레이션",
   "external_id": "b1527149-1f7c-439c-866b-936ea125aefa",
   "title": "CRMマーケティングスペシャリスト（CRM Marketing Specialist）",
   "url": "https://jobs.lever.co/zoyi/b1527149-1f7c-439c-866b-936ea125aefa",
@@ -19542,43 +21642,6 @@
   "closed_at": "",
   "job_group": "마케팅",
   "job_role": "마케팅",
-  "classified_by": "title",
-  "entry_ok": false,
-  "min_years": 5
- },
- {
-  "source": "lever",
-  "site": "https://jobs.lever.co/zoyi",
-  "company": "채널코퍼레이션",
-  "external_id": "56ea1f23-744a-4998-a880-4ba0f78a4a54",
-  "title": "Chief Information Security Officer",
-  "url": "https://jobs.lever.co/zoyi/56ea1f23-744a-4998-a880-4ba0f78a4a54",
-  "fields": [
-   "Korea(HQ)"
-  ],
-  "occupations": [
-   "Corporate"
-  ],
-  "careers": [
-   "경력 5년+ (본문)"
-  ],
-  "employments": [
-   "정규직"
-  ],
-  "locations": [
-   "Gangnam District, Seoul"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2023-05-02",
-  "due_date": "",
-  "korea": true,
-  "key": "lever:https://jobs.lever.co/zoyi:56ea1f23-744a-4998-a880-4ba0f78a4a54",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16",
-  "closed_at": "",
-  "job_group": "개발",
-  "job_role": "보안",
   "classified_by": "title",
   "entry_ok": false,
   "min_years": 5
@@ -22862,7 +24925,7 @@
   "key": "greeting:https://careers.kakaoenterprise.com:242494",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
-  "closed_at": "",
+  "closed_at": "2026-12-16",
   "job_group": "개발",
   "job_role": "소프트웨어·R&D 일반",
   "classified_by": "title",
@@ -26385,7 +28448,7 @@
   "key": "greenhouse:https://boards.greenhouse.io/coupang:8398833",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
-  "closed_at": "",
+  "closed_at": "2026-12-16",
   "job_group": "경영지원",
   "job_role": "재무·회계·법무",
   "classified_by": "title",
@@ -28395,7 +30458,7 @@
   "key": "greenhouse:https://boards.greenhouse.io/coupang:8138338",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
-  "closed_at": "",
+  "closed_at": "2026-12-16",
   "job_group": "경영지원",
   "job_role": "인사·총무",
   "classified_by": "title",
@@ -30210,40 +32273,6 @@
   "source": "greenhouse",
   "site": "https://boards.greenhouse.io/coupang",
   "company": "쿠팡",
-  "external_id": "8040821",
-  "title": "Principal, Program Management (Logistics Operation Center)",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8040821",
-  "fields": [
-   "Logistics (CLS)"
-  ],
-  "occupations": [],
-  "careers": [
-   "경력 8년+ (본문)"
-  ],
-  "employments": [],
-  "locations": [
-   "Taipei, Taiwan",
-   "Taipei"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-07-01",
-  "due_date": "",
-  "korea": false,
-  "key": "greenhouse:https://boards.greenhouse.io/coupang:8040821",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16",
-  "closed_at": "",
-  "job_group": "기획·PM",
-  "job_role": "PM·PO",
-  "classified_by": "title",
-  "entry_ok": false,
-  "min_years": 8
- },
- {
-  "source": "greenhouse",
-  "site": "https://boards.greenhouse.io/coupang",
-  "company": "쿠팡",
   "external_id": "8440128",
   "title": "Principal, Program Management (Logistics Operation Center)",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8440128",
@@ -30265,6 +32294,40 @@
   "due_date": "",
   "korea": false,
   "key": "greenhouse:https://boards.greenhouse.io/coupang:8440128",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "기획·PM",
+  "job_role": "PM·PO",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 8
+ },
+ {
+  "source": "greenhouse",
+  "site": "https://boards.greenhouse.io/coupang",
+  "company": "쿠팡",
+  "external_id": "8040821",
+  "title": "Principal, Program Management (Logistics Operation Center)",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8040821",
+  "fields": [
+   "Logistics (CLS)"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 8년+ (본문)"
+  ],
+  "employments": [],
+  "locations": [
+   "Taipei, Taiwan",
+   "Taipei"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-07-01",
+  "due_date": "",
+  "korea": false,
+  "key": "greenhouse:https://boards.greenhouse.io/coupang:8040821",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "closed_at": "",
@@ -32954,40 +35017,6 @@
   "source": "greenhouse",
   "site": "https://boards.greenhouse.io/coupang",
   "company": "쿠팡",
-  "external_id": "8344979",
-  "title": "Senior Principal/Director, Public Relations - Coupang Play",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8344979",
-  "fields": [
-   "Supernova"
-  ],
-  "occupations": [],
-  "careers": [
-   "경력 10년+ (본문)"
-  ],
-  "employments": [],
-  "locations": [
-   "Seoul, South Korea",
-   "Seoul"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-11-26",
-  "due_date": "",
-  "korea": true,
-  "key": "greenhouse:https://boards.greenhouse.io/coupang:8344979",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16",
-  "closed_at": "",
-  "job_group": "마케팅",
-  "job_role": "마케팅",
-  "classified_by": "title",
-  "entry_ok": false,
-  "min_years": 10
- },
- {
-  "source": "greenhouse",
-  "site": "https://boards.greenhouse.io/coupang",
-  "company": "쿠팡",
   "external_id": "8375920",
   "title": "Senior Principal/Director, Public Relations - Coupang Play",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8375920",
@@ -33009,6 +35038,40 @@
   "due_date": "",
   "korea": true,
   "key": "greenhouse:https://boards.greenhouse.io/coupang:8375920",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "마케팅",
+  "job_role": "마케팅",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 10
+ },
+ {
+  "source": "greenhouse",
+  "site": "https://boards.greenhouse.io/coupang",
+  "company": "쿠팡",
+  "external_id": "8344979",
+  "title": "Senior Principal/Director, Public Relations - Coupang Play",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8344979",
+  "fields": [
+   "Supernova"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 10년+ (본문)"
+  ],
+  "employments": [],
+  "locations": [
+   "Seoul, South Korea",
+   "Seoul"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-26",
+  "due_date": "",
+  "korea": true,
+  "key": "greenhouse:https://boards.greenhouse.io/coupang:8344979",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "closed_at": "",
@@ -33254,40 +35317,6 @@
   "source": "greenhouse",
   "site": "https://boards.greenhouse.io/coupang",
   "company": "쿠팡",
-  "external_id": "8455793",
-  "title": "Senior Product Manager (Fraud Detection)",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8455793",
-  "fields": [
-   "eCommerce Product"
-  ],
-  "occupations": [],
-  "careers": [
-   "경력 6년+ (본문)"
-  ],
-  "employments": [],
-  "locations": [
-   "Taipei, Taiwan",
-   "Taipei"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-12-10",
-  "due_date": "",
-  "korea": false,
-  "key": "greenhouse:https://boards.greenhouse.io/coupang:8455793",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16",
-  "closed_at": "",
-  "job_group": "기획·PM",
-  "job_role": "PM·PO",
-  "classified_by": "title",
-  "entry_ok": false,
-  "min_years": 6
- },
- {
-  "source": "greenhouse",
-  "site": "https://boards.greenhouse.io/coupang",
-  "company": "쿠팡",
   "external_id": "8455803",
   "title": "Senior Product Manager (Fraud Detection)",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8455803",
@@ -33309,6 +35338,40 @@
   "due_date": "",
   "korea": false,
   "key": "greenhouse:https://boards.greenhouse.io/coupang:8455803",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "기획·PM",
+  "job_role": "PM·PO",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 6
+ },
+ {
+  "source": "greenhouse",
+  "site": "https://boards.greenhouse.io/coupang",
+  "company": "쿠팡",
+  "external_id": "8455793",
+  "title": "Senior Product Manager (Fraud Detection)",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8455793",
+  "fields": [
+   "eCommerce Product"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 6년+ (본문)"
+  ],
+  "employments": [],
+  "locations": [
+   "Taipei, Taiwan",
+   "Taipei"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-12-10",
+  "due_date": "",
+  "korea": false,
+  "key": "greenhouse:https://boards.greenhouse.io/coupang:8455793",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "closed_at": "",
@@ -34128,40 +36191,6 @@
   "source": "greenhouse",
   "site": "https://boards.greenhouse.io/coupang",
   "company": "쿠팡",
-  "external_id": "7438944",
-  "title": "Senior Staff Backend Engineer - Cloud Infrastructure",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=7438944",
-  "fields": [
-   "zz-Evergreen Requisition"
-  ],
-  "occupations": [],
-  "careers": [
-   "경력 7년+ (본문)"
-  ],
-  "employments": [],
-  "locations": [
-   "Seattle, USA",
-   "Mountain View"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-05-27",
-  "due_date": "",
-  "korea": false,
-  "key": "greenhouse:https://boards.greenhouse.io/coupang:7438944",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16",
-  "closed_at": "",
-  "job_group": "개발",
-  "job_role": "백엔드",
-  "classified_by": "title",
-  "entry_ok": false,
-  "min_years": 7
- },
- {
-  "source": "greenhouse",
-  "site": "https://boards.greenhouse.io/coupang",
-  "company": "쿠팡",
   "external_id": "7962133",
   "title": "Senior Staff Backend Engineer - Cloud Infrastructure",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=7962133",
@@ -34183,6 +36212,40 @@
   "due_date": "",
   "korea": false,
   "key": "greenhouse:https://boards.greenhouse.io/coupang:7962133",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "개발",
+  "job_role": "백엔드",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 7
+ },
+ {
+  "source": "greenhouse",
+  "site": "https://boards.greenhouse.io/coupang",
+  "company": "쿠팡",
+  "external_id": "7438944",
+  "title": "Senior Staff Backend Engineer - Cloud Infrastructure",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=7438944",
+  "fields": [
+   "zz-Evergreen Requisition"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 7년+ (본문)"
+  ],
+  "employments": [],
+  "locations": [
+   "Seattle, USA",
+   "Mountain View"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-05-27",
+  "due_date": "",
+  "korea": false,
+  "key": "greenhouse:https://boards.greenhouse.io/coupang:7438944",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "closed_at": "",
@@ -34331,6 +36394,38 @@
   "source": "greenhouse",
   "site": "https://boards.greenhouse.io/coupang",
   "company": "쿠팡",
+  "external_id": "8048155",
+  "title": "Senior Staff Data Scientist",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8048155",
+  "fields": [
+   "Eats Tech"
+  ],
+  "occupations": [],
+  "careers": [],
+  "employments": [],
+  "locations": [
+   "Seoul, South Korea",
+   "Seoul"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-08-11",
+  "due_date": "",
+  "korea": true,
+  "key": "greenhouse:https://boards.greenhouse.io/coupang:8048155",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "데이터·AI",
+  "job_role": "데이터 분석·사이언스",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": null
+ },
+ {
+  "source": "greenhouse",
+  "site": "https://boards.greenhouse.io/coupang",
+  "company": "쿠팡",
   "external_id": "8239021",
   "title": "Senior Staff Data Scientist",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8239021",
@@ -34360,38 +36455,6 @@
   "classified_by": "title",
   "entry_ok": false,
   "min_years": 10
- },
- {
-  "source": "greenhouse",
-  "site": "https://boards.greenhouse.io/coupang",
-  "company": "쿠팡",
-  "external_id": "8048155",
-  "title": "Senior Staff Data Scientist",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8048155",
-  "fields": [
-   "Eats Tech"
-  ],
-  "occupations": [],
-  "careers": [],
-  "employments": [],
-  "locations": [
-   "Seoul, South Korea",
-   "Seoul"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-08-11",
-  "due_date": "",
-  "korea": true,
-  "key": "greenhouse:https://boards.greenhouse.io/coupang:8048155",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16",
-  "closed_at": "",
-  "job_group": "데이터·AI",
-  "job_role": "데이터 분석·사이언스",
-  "classified_by": "title",
-  "entry_ok": false,
-  "min_years": null
  },
  {
   "source": "greenhouse",
@@ -36349,40 +38412,6 @@
   "source": "greenhouse",
   "site": "https://boards.greenhouse.io/coupang",
   "company": "쿠팡",
-  "external_id": "8236155",
-  "title": "Staff Back-end Engineer (Rocket Pay)",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8236155",
-  "fields": [
-   "Supernova"
-  ],
-  "occupations": [],
-  "careers": [
-   "경력 10년+ (본문)"
-  ],
-  "employments": [],
-  "locations": [
-   "Seoul, South Korea",
-   "Seoul"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-09-28",
-  "due_date": "",
-  "korea": true,
-  "key": "greenhouse:https://boards.greenhouse.io/coupang:8236155",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16",
-  "closed_at": "",
-  "job_group": "개발",
-  "job_role": "백엔드",
-  "classified_by": "title",
-  "entry_ok": false,
-  "min_years": 10
- },
- {
-  "source": "greenhouse",
-  "site": "https://boards.greenhouse.io/coupang",
-  "company": "쿠팡",
   "external_id": "8345259",
   "title": "Staff Back-end Engineer (Rocket Pay)",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8345259",
@@ -36412,6 +38441,40 @@
   "classified_by": "title",
   "entry_ok": false,
   "min_years": 8
+ },
+ {
+  "source": "greenhouse",
+  "site": "https://boards.greenhouse.io/coupang",
+  "company": "쿠팡",
+  "external_id": "8236155",
+  "title": "Staff Back-end Engineer (Rocket Pay)",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8236155",
+  "fields": [
+   "Supernova"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 10년+ (본문)"
+  ],
+  "employments": [],
+  "locations": [
+   "Seoul, South Korea",
+   "Seoul"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-09-28",
+  "due_date": "",
+  "korea": true,
+  "key": "greenhouse:https://boards.greenhouse.io/coupang:8236155",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "개발",
+  "job_role": "백엔드",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 10
  },
  {
   "source": "greenhouse",
@@ -39610,40 +41673,6 @@
   "source": "greenhouse",
   "site": "https://boards.greenhouse.io/coupang",
   "company": "쿠팡",
-  "external_id": "8348656",
-  "title": "[CLS]RNS Specialist (RNS Supply and Equipment)",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8348656",
-  "fields": [
-   "Logistics (CLS)"
-  ],
-  "occupations": [],
-  "careers": [
-   "경력 4년+ (본문)"
-  ],
-  "employments": [],
-  "locations": [
-   "Taoyuan, Taiwan",
-   "Taoyuan"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-11-16",
-  "due_date": "",
-  "korea": false,
-  "key": "greenhouse:https://boards.greenhouse.io/coupang:8348656",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16",
-  "closed_at": "",
-  "job_group": "생산·현장",
-  "job_role": "생산·품질·안전",
-  "classified_by": "field",
-  "entry_ok": false,
-  "min_years": 4
- },
- {
-  "source": "greenhouse",
-  "site": "https://boards.greenhouse.io/coupang",
-  "company": "쿠팡",
   "external_id": "8260912",
   "title": "[CLS]RNS Specialist (RNS Supply and Equipment)",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8260912",
@@ -39698,6 +41727,40 @@
   "due_date": "",
   "korea": true,
   "key": "greenhouse:https://boards.greenhouse.io/coupang:8348658",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "생산·현장",
+  "job_role": "생산·품질·안전",
+  "classified_by": "field",
+  "entry_ok": false,
+  "min_years": 4
+ },
+ {
+  "source": "greenhouse",
+  "site": "https://boards.greenhouse.io/coupang",
+  "company": "쿠팡",
+  "external_id": "8348656",
+  "title": "[CLS]RNS Specialist (RNS Supply and Equipment)",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8348656",
+  "fields": [
+   "Logistics (CLS)"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 4년+ (본문)"
+  ],
+  "employments": [],
+  "locations": [
+   "Taoyuan, Taiwan",
+   "Taoyuan"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-16",
+  "due_date": "",
+  "korea": false,
+  "key": "greenhouse:https://boards.greenhouse.io/coupang:8348656",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "closed_at": "",
@@ -40825,40 +42888,6 @@
   "source": "greenhouse",
   "site": "https://boards.greenhouse.io/coupang",
   "company": "쿠팡",
-  "external_id": "8176507",
-  "title": "[RFC] Principal, Financial Planning & Analysis",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8176507",
-  "fields": [
-   "RFC Finance"
-  ],
-  "occupations": [],
-  "careers": [
-   "경력 6년+ (본문)"
-  ],
-  "employments": [],
-  "locations": [
-   "Taoyuan, Taiwan",
-   "Taoyuan"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-10-25",
-  "due_date": "",
-  "korea": false,
-  "key": "greenhouse:https://boards.greenhouse.io/coupang:8176507",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16",
-  "closed_at": "",
-  "job_group": "경영지원",
-  "job_role": "재무·회계·법무",
-  "classified_by": "title",
-  "entry_ok": false,
-  "min_years": 6
- },
- {
-  "source": "greenhouse",
-  "site": "https://boards.greenhouse.io/coupang",
-  "company": "쿠팡",
   "external_id": "8222251",
   "title": "[RFC] Principal, Financial Planning & Analysis",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8222251",
@@ -40888,6 +42917,40 @@
   "classified_by": "title",
   "entry_ok": false,
   "min_years": 7
+ },
+ {
+  "source": "greenhouse",
+  "site": "https://boards.greenhouse.io/coupang",
+  "company": "쿠팡",
+  "external_id": "8176507",
+  "title": "[RFC] Principal, Financial Planning & Analysis",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8176507",
+  "fields": [
+   "RFC Finance"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 6년+ (본문)"
+  ],
+  "employments": [],
+  "locations": [
+   "Taoyuan, Taiwan",
+   "Taoyuan"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-10-25",
+  "due_date": "",
+  "korea": false,
+  "key": "greenhouse:https://boards.greenhouse.io/coupang:8176507",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "job_group": "경영지원",
+  "job_role": "재무·회계·법무",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 6
  },
  {
   "source": "greenhouse",
@@ -42363,8 +44426,8 @@
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "closed_at": "",
-  "job_group": "운영·CS",
-  "job_role": "운영·CS",
+  "job_group": "MD·커머스",
+  "job_role": "MD·커머스",
   "classified_by": "title",
   "entry_ok": false,
   "min_years": 10
