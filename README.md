@@ -59,11 +59,17 @@ collector/run.py         수집 실행, 어제 상태와 비교(새 공고/마�
 | CJ `recruit.cj.net` | `POST …/searchNewGonggoList.fo` | `zz_close_yn=Y` 제외 |
 | 네이버 `recruit.navercorp.com` | `GET /rcrt/loadJobList.do` 10건씩 | 웹툰·클라우드·스노우 포함 |
 | 카카오 `careers.kakao.com` | `GET /public/api/job-list?company=ALL` | 그리팅으로 모으는 계열사는 `skip_companies`로 뺌 |
+| 한화 `hanwhain.com` | `POST hwadm.hanwhain.com/…/search-rcrt` (JSON) | 신입·경력·인턴 구분은 필터별 조회로 붙임 |
+| HD현대 `recruit.hd.com` | `GET /api/v1/jobda/getRecruitNoticeList` | 지난 공고까지 오므로 날짜로 거름 |
+| 두산 `career.doosan.com` | `GET /dsp/sa/RecList.jsp` (HTML) | 상세는 폼 전송이라 목록 주소로 연결 |
+| 마이다스 `{회사}.recruiter.co.kr` | `POST api-recruiter.recruiter.co.kr/position/v1/jobflex` | `prefix` 헤더로 회사 구분, 접수 중 공고만 |
 
 - 마감일이 지난 공고는 포털이 진행 중으로 내려줘도 뺀다.
 - 현대오토에버는 그리팅 전용 도메인이라 그리팅 수집기로 모은다.
-- **수집하지 않는 곳**: LG(Cloudflare 봇 확인), 롯데(봇 차단 토큰) — 차단을 우회하지 않는다.
-  한화(별도 API 서버·대기열)와 신세계(요청 토큰)는 아직 안 붙였다. 포스코는 채용 사이트 접속이 안 됐다.
+- **수집하지 않는 곳** (차단·제한을 우회하지 않는다): LG·LG CNS(Cloudflare 봇 확인), 롯데(봇 차단 토큰),
+  신세계 그룹 포털(인증 토큰 — 신세계I&C는 recruiter.co.kr로 수집), 포스코·포스코DX(robots.txt 전체 차단),
+  현대차그룹 포털(접속 대기열 — 현대오토에버는 그리팅으로 수집).
+- IT 계열사 중 채용 사이트를 모르는 곳은 `companies.yaml`에 넣어 ATS 판별(`ats-survey`)로 찾는다.
 
 ### Greenhouse·Lever 수집 방식
 

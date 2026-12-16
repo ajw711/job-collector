@@ -310,3 +310,35 @@ companies:
   - {name: 데이터라이즈, cat: B2B SaaS, domain: datarize.ai}
   - {name: 패스트파이브, cat: 프롭테크, domain: fastfive.co.kr}
   - {name: 스파크플러스, cat: 프롭테크, domain: sparkplus.co}
+
+  # ── 대기업·금융 IT 계열사 (사용자 요청: 계열사·자회사 IT는 전부) ─────────────
+  - {name: 농심NDS, cat: 대기업 IT, domain: nongshimnds.co.kr, slugs: [nongshimnds, nds]}
+  - {name: 효성ITX, cat: 대기업 IT, domain: hyosungitx.com, slugs: [hyosungitx]}
+  - {name: 코오롱베니트, cat: 대기업 IT, domain: kolonbenit.com, slugs: [kolonbenit, benit]}
+  - {name: 한진정보통신, cat: 대기업 IT, domain: hist.co.kr, slugs: [hist, hanjinis]}
+  - {name: 아시아나IDT, cat: 대기업 IT, domain: asianaidt.com, slugs: [asianaidt]}
+  - {name: DB Inc., cat: 대기업 IT, domain: dbinc.co.kr, slugs: [dbinc]}
+  - {name: 이랜드이노플, cat: 대기업 IT, domain: elandinnople.com, slugs: [elandinnople, innople]}
+  - {name: 현대IT&E, cat: 대기업 IT, domain: hyundai-ite.com, slugs: [hyundaiite]}
+  - {name: 롯데이노베이트, cat: 대기업 IT, domain: lotteinnovate.com, slugs: [lotteinnovate]}
+  - {name: 포스코DX, cat: 대기업 IT, domain: poscodx.com, slugs: [poscodx]}
+  - {name: LG CNS, cat: 대기업 IT, domain: lgcns.com, careers: "https://www.lgcns.com/careers/recruit-info/"}
+  - {name: 삼성SDS, cat: 대기업 IT, domain: samsungsds.com, slugs: [samsungsds]}
+  - {name: SK AX, cat: 대기업 IT, domain: skax.co.kr, slugs: [skax]}
+  - {name: KCC정보통신, cat: 대기업 IT, domain: kcc.co.kr, slugs: [kccitc]}
+  - {name: 동국시스템즈, cat: 대기업 IT, domain: dongkuksystems.com, slugs: [dongkuksystems]}
+  - {name: 메타넷디티에스(구 대우정보시스템), cat: 대기업 IT, domain: metanetdts.com, slugs: [metanetdts, metanet]}
+  - {name: 한전KDN, cat: 공기업 IT, domain: kdn.com, slugs: [kdn]}
+  - {name: 신한DS, cat: 금융 IT, domain: shinhands.co.kr, slugs: [shinhands]}
+  - {name: KB데이타시스템, cat: 금융 IT, domain: kbds.co.kr, slugs: [kbds]}
+  - {name: 하나금융티아이, cat: 금융 IT, domain: hanati.co.kr, slugs: [hanati]}
+  - {name: 우리FIS, cat: 금융 IT, domain: woorifis.com, slugs: [woorifis]}
+  - {name: NH농협정보시스템, cat: 금융 IT, domain: nhis.co.kr, slugs: [nhis]}
+  - {name: 교보DTS, cat: 금융 IT, domain: kyobodts.co.kr, slugs: [kyobodts]}
+  - {name: 삼성생명·화재 IT(삼성SDS 위탁), cat: 금융 IT, domain: samsunglife.com}
+  - {name: 쓱닷컴(SSG.COM), cat: 대기업 IT, domain: ssg.com, slugs: [ssg, ssgcom]}
+  - {name: 롯데온, cat: 대기업 IT, domain: lotteon.com, slugs: [lotteon]}
+  - {name: 현대백화점 IT(현대IT&E), cat: 대기업 IT, domain: ehyundai.com}
+  - {name: LG유플러스, cat: 대기업 IT, domain: lguplus.com, slugs: [lguplus]}
+  - {name: SK브로드밴드, cat: 대기업 IT, domain: skbroadband.com, slugs: [skbroadband]}
+  - {name: 11번가, cat: 대기업 IT, domain: 11st.co.kr, slugs: [11st]}

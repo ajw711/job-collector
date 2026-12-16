@@ -182,3 +182,27 @@ def test_doosan():
     jobs = portals.collect("doosan", "https://career.doosan.com", FakeFetcher(gets={"/dsp/sa/RecList.jsp": DOOSAN}), today=TODAY)
     assert [(j.company, j.external_id, j.title, j.careers, j.open_date, j.due_date) for j in jobs] == [
         ("두산-디지털이노베이션", "1000368054", "SAP ERP 분야별 경력채용", ["경력"], "2026-12-10", "2026-12-27")]
+
+
+def test_recruiter_uses_prefix_header_and_keeps_open_submissions():
+    seen = []
+
+    class F(FakeFetcher):
+        def post(self, url, data=None, headers=None, max_bytes=0, json_body=None):
+            seen.append(headers["prefix"])
+            return super().post(url, data, headers, max_bytes, json_body)
+
+    rows = [
+        {"positionSn": 1, "title": "[GS리테일] 데이터 엔지니어 경력 채용", "submissionStatus": "IN_SUBMISSION", "openStatus": "OPEN",
+         "careerType": "CAREER", "startDateTime": "2026-12-16T14:30:00", "endDateTime": "2026-12-29T23:59:59"},
+        {"positionSn": 2, "title": "지난 공고", "submissionStatus": "POST_SUBMISSION", "openStatus": "OPEN", "careerType": "NEW"},
+        {"positionSn": 3, "title": "인재 상시 등록", "submissionStatus": "IN_SUBMISSION", "openStatus": "OPEN", "careerType": "ANY",
+         "startDateTime": "2024-01-01T00:00:00", "endDateTime": "2099-12-31T00:00:00"},
+    ]
+    f = F(posts={"/position/v1/jobflex": json.dumps({"pagination": {"totalPages": 1}, "list": rows})})
+    jobs = portals.collect("recruiter", "https://gsretail.recruiter.co.kr", f, today=TODAY, company="GS리테일")
+    assert seen == ["gsretail.recruiter.co.kr"]
+    assert [(j.company, j.url, j.careers, j.due_date) for j in jobs] == [
+        ("GS리테일", "https://gsretail.recruiter.co.kr/career/jobs/1", ["경력"], "2026-12-29"),
+        ("GS리테일", "https://gsretail.recruiter.co.kr/career/jobs/3", ["경력무관"], ""),
+    ]

@@ -167,7 +167,7 @@ def collect_one(s: dict, fetcher, st: dict, known: dict[str, dict] | None = None
     if s["source"] == "lever":
         return lever.collect(s["id"], s["company"], fetcher)
     if s["source"] == "portal":
-        return portals.collect(s["id"], s["site"], fetcher, s.get("skip_companies") or ())
+        return portals.collect(s["id"], s["site"], fetcher, s.get("skip_companies") or (), company=s["company"])
     raise SourceError(f"모르는 소스: {s['source']}")
 
 

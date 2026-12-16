@@ -352,6 +352,39 @@ def collect_doosan(site: str, fetcher) -> list[Job]:
     return jobs
 
 
+# ── 마이다스 recruiter.co.kr (잡플렉스): {회사}.recruiter.co.kr 채용 사이트들이 같은 공개 API를 쓴다.
+# 회사 구분은 prefix 헤더(사이트 호스트)로 한다. 접수 중(IN_SUBMISSION) 공고만 쓴다.
+RECRUITER_API = "https://api-recruiter.recruiter.co.kr/position/v1/jobflex"
+RECRUITER_CAREER = {"NEW": "신입", "CAREER": "경력", "NEW_CAREER": "신입 경력", "ANY": "무관"}
+
+
+def collect_recruiter(site: str, fetcher, company: str = "") -> list[Job]:
+    host = site.split("//", 1)[-1].split("/", 1)[0]
+    jobs: list[Job] = []
+    for n in range(1, MAX_PAGES + 1):
+        data = _json(fetcher.post(RECRUITER_API, headers={"prefix": host}, max_bytes=API_MAX_BYTES,
+                                  json_body={"pageableRq": {"page": n, "size": 100}, "filter": {}}))
+        if not isinstance(data, dict) or "list" not in data:
+            raise SourceError(f"목록 응답 형식이 다름: {str(data)[:80]}")
+        for d in data["list"]:
+            if d.get("submissionStatus") != "IN_SUBMISSION" or d.get("openStatus") not in (None, "OPEN"):
+                continue
+            title = d.get("title") or ""
+            kind = RECRUITER_CAREER.get(d.get("careerType") or "", d.get("classificationCode") or "")
+            due = ymd(d.get("endDateTime"))
+            jobs.append(_job(
+                "portal", site,
+                company=_bracket_company(title) or company or host.split(".")[0], external_id=str(d["positionSn"]), title=title,
+                url=f"{site}/career/jobs/{d['positionSn']}",
+                careers=career_labels(kind, title),
+                employments=["인턴"] if "인턴" in title else (["계약직"] if re.search("계약|기간제", title) else []),
+                open_date=ymd(d.get("startDateTime")), due_date="" if due >= "2090" else due,
+            ))
+        if n >= int((data.get("pagination") or {}).get("totalPages") or 1):
+            return jobs
+    raise SourceError("쪽수가 너무 많음")
+
+
 COLLECTORS = {
     "sk": collect_sk,
     "kt": collect_kt,
@@ -362,10 +395,11 @@ COLLECTORS = {
     "hd": collect_hd,
     "hanwha": collect_hanwha,
     "doosan": collect_doosan,
+    "recruiter": collect_recruiter,
 }
 
 
-def collect(kind: str, site: str, fetcher, skip_companies=(), today: str | None = None) -> list[Job]:
+def collect(kind: str, site: str, fetcher, skip_companies=(), today: str | None = None, company: str = "") -> list[Job]:
     """skip_companies: 다른 소스(그리팅 등)로 이미 모으는 계열사. 같은 공고가 두 번 나오지 않게 뺀다.
     마감일이 지난 공고는 포털이 '진행 중'으로 내려줘도 뺀다 (KT처럼 채용 시 마감 공고가 오래 남는 곳이 있음)."""
     if kind not in COLLECTORS:
@@ -373,6 +407,6 @@ def collect(kind: str, site: str, fetcher, skip_companies=(), today: str | None 
     today = today or datetime.now(KST).strftime("%Y-%m-%d")
     skip = {c.replace(" ", "").lower() for c in skip_companies}
     return [
-        j for j in COLLECTORS[kind](site.rstrip("/"), fetcher)
+        j for j in (COLLECTORS[kind](site.rstrip("/"), fetcher, company) if kind == "recruiter" else COLLECTORS[kind](site.rstrip("/"), fetcher))
         if j.company.replace(" ", "").lower() not in skip and not (j.due_date and j.due_date < today)
     ]

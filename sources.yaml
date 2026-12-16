@@ -62,6 +62,7 @@ greeting:
   - {company: 스마트스코어, site: "https://smartscore.career.greetinghr.com"}
   - {company: 짐싸, site: "https://zimssa.career.greetinghr.com"}
   - {company: 현대오토에버, site: "https://career.hyundai-autoever.com"}  # 그리팅 전용 도메인
+  - {company: GS ITM, site: "https://gsitm.career.greetinghr.com"}  # GS그룹 IT 계열사
 
 # greenhouse: Greenhouse 채용 게시판. token은 boards.greenhouse.io/{token} 의 마지막 부분.
 # 해외 법인 공고가 섞여 있어도 그대로 모으고, 근무지로 국내 여부(korea)를 표시한다.
@@ -110,3 +111,14 @@ portal:
   - {company: 한화그룹, kind: hanwha, site: "https://www.hanwhain.com"}
   - {company: HD현대그룹, kind: hd, site: "https://recruit.hd.com"}
   - {company: 두산그룹, kind: doosan, site: "https://career.doosan.com"}
+  # kind: recruiter — 마이다스 recruiter.co.kr 채용 사이트 (공개 API 하나에 회사별 prefix). KT·HD현대는 위 포털로 수집
+  - {company: 신세계I&C, kind: recruiter, site: "https://shinsegaeinc.recruiter.co.kr"}
+  - {company: LS ITC, kind: recruiter, site: "https://lsitc.recruiter.co.kr"}
+  - {company: GS리테일, kind: recruiter, site: "https://gsretail.recruiter.co.kr"}
+  - {company: GS건설, kind: recruiter, site: "https://gsenc.recruiter.co.kr"}
+  - {company: 신한은행, kind: recruiter, site: "https://shinhan.recruiter.co.kr"}
+  - {company: 대한항공, kind: recruiter, site: "https://koreanair.recruiter.co.kr"}
+  - {company: DL이앤씨, kind: recruiter, site: "https://dlenc.recruiter.co.kr"}
+  - {company: 태광그룹, kind: recruiter, site: "https://taekwang.recruiter.co.kr"}
+  - {company: BNK시스템, kind: recruiter, site: "https://bnksys.recruiter.co.kr"}
+  - {company: 윈스, kind: recruiter, site: "https://wins21.recruiter.co.kr"}
