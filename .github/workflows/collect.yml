@@ -10,6 +10,7 @@ on:
     paths:
       - sources.yaml
       - collector/**
+      - supabase/**
       - .github/workflows/collect.yml
 
 permissions:
