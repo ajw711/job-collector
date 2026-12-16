@@ -7,6 +7,20 @@ Supabase의 `open_jobs`·`collect_runs`를 읽어 보여 주는 Next.js 앱.
 - `/status` 수집 현황: 마지막 수집의 사이트별 결과.
 - 공고를 누르면 회사 원문 채용 페이지로 간다. 본문은 이 사이트에 없다.
 
+## MCP 서버 (`/api/mcp`)
+
+Claude 같은 AI 에이전트가 공고를 직접 검색하는 엔드포인트. 읽기 전용, 인증 없음.
+
+- 주소: `https://job-collector-three.vercel.app/api/mcp` (Streamable HTTP)
+- 도구
+  - `search_jobs`: 검색어, 직군/직무, 회사, 고용형태, 신입만, 최대 요구 연차, 특정 날짜 이후 새 공고, 해외 포함, 마감순, 페이지
+  - `list_filters`: 직군·직무·회사·고용형태 이름과 공고 수 (search_jobs에 넘길 정확한 이름)
+  - `get_collection_status`: 마지막 수집일, 사이트별 성공/실패
+
+연결 방법
+- Claude 웹/데스크톱: 설정 → 커넥터 → 커스텀 커넥터 추가 → 위 주소
+- Claude Code: `claude mcp add --transport http job-collector https://job-collector-three.vercel.app/api/mcp`
+
 ## 구조
 
 ```
@@ -16,6 +30,7 @@ app/page.tsx            목록. searchParams는 <Suspense> 안에서 읽는다 (
 app/status/page.tsx     수집 현황 (정적 생성, 1시간마다 갱신)
 components/FilterForm.tsx  필터 (선택을 바꾸면 바로 URL 변경)
 components/JobCard.tsx     공고 카드
+app/api/mcp/route.ts    MCP 서버 (mcp-handler, 웹과 같은 조회 함수 사용)
 ```
 
 NEW 표시는 마지막 수집일에 처음 본 공고에 붙는다. 첫 수집일에는 전부가 처음 본 공고라 붙이지 않는다.

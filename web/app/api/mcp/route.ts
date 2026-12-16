@@ -1,0 +1,169 @@
+import { createMcpHandler } from "mcp-handler";
+import { z } from "zod";
+import { getFacets, getFirstDay, getLatestRuns, queryJobs, type Job } from "@/lib/jobs";
+
+/**
+ * 채용공고 MCP 서버 (읽기 전용, 인증 없음).
+ * 주소: https://job-collector-three.vercel.app/api/mcp  (Streamable HTTP, stateless)
+ * 웹사이트와 같은 Supabase 데이터·같은 조회 코드를 쓴다.
+ */
+
+const SITE = "https://job-collector-three.vercel.app";
+
+const INSTRUCTIONS = `국내 테크 회사 채용공고 검색 서버. 매일 아침(KST 06:17) 회사 채용 페이지(그리팅·Greenhouse·Lever)에서 직접 모은 진행 중 공고를 조회한다.
+- 직무는 회사마다 다른 표기를 공통 분류(job_group / job_role)로 맞췄다. 정확한 이름은 list_filters로 확인한 뒤 search_jobs에 넘긴다.
+- 경력: entry_ok=true면 신입·인턴·경력무관 지원 가능, min_years는 요구 최소 연차(0=신입 가능, null=정보 없음).
+  careers에 '(본문)'이 붙은 값은 공고 본문의 자격 요건에서 추정한 값이라 원문 확인이 필요하다.
+- 기본은 국내 근무 공고만. 해외 법인 공고까지 보려면 include_overseas=true.
+- 공고 본문은 없다. 자세한 내용과 지원은 url(원문)에서.`;
+
+const LIMIT_MAX = 50;
+
+function compact(j: Job) {
+  return {
+    company: j.company,
+    title: j.title,
+    url: j.url,
+    job_group: j.job_group,
+    job_role: j.job_role,
+    careers: j.careers,
+    entry_ok: j.entry_ok,
+    min_years: j.min_years,
+    employments: j.employments,
+    locations: j.locations,
+    remote: j.remote,
+    korea: j.korea,
+    open_date: j.open_date,
+    due_date: j.due_date, // null = 상시채용·채용 시 마감
+    first_seen: j.first_seen,
+  };
+}
+
+const json = (value: unknown) => ({ content: [{ type: "text" as const, text: JSON.stringify(value) }] });
+
+const failure = (e: unknown) => ({
+  isError: true,
+  content: [{ type: "text" as const, text: `조회 실패: ${e instanceof Error ? e.message : String(e)}` }],
+});
+
+const READ_ONLY = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
+
+const handler = createMcpHandler(
+  (server) => {
+    server.registerTool(
+      "search_jobs",
+      {
+        title: "채용공고 검색",
+        description:
+          "진행 중인 국내 테크 채용공고를 조건으로 검색한다. 결과는 최신순(처음 수집된 날 기준). " +
+          "job_group·job_role·company·employment는 list_filters가 돌려주는 이름을 그대로 써야 한다.",
+        inputSchema: z.object({
+          query: z.string().max(50).optional().describe("제목·회사 이름에 들어간 단어 (예: 백엔드, Kotlin, 토스)"),
+          job_group: z.string().optional().describe("공통 직군 (예: 개발, 데이터·AI, 디자인, 기획·PM)"),
+          job_role: z.string().optional().describe("공통 직무 (예: 백엔드, 프론트엔드, ML·AI 엔지니어)"),
+          company: z.string().optional().describe("회사 이름 (정확히 일치)"),
+          employment: z.string().optional().describe("고용형태 (예: 정규직, 계약직, 인턴)"),
+          entry_only: z.boolean().optional().describe("true면 신입·인턴·경력무관 지원 가능 공고만"),
+          max_years: z.number().int().min(0).max(20).optional().describe("요구 최소 연차가 이 값 이하인 공고만 (연차 정보 없는 공고는 빠짐)"),
+          new_since: z
+            .string()
+            .regex(/^\d{4}-\d{2}-\d{2}$/)
+            .optional()
+            .describe("이 날짜(YYYY-MM-DD, KST) 이후 처음 수집된 공고만. 새 공고 확인용"),
+          include_overseas: z.boolean().optional().describe("해외 근무 공고도 포함 (기본 false)"),
+          sort: z.enum(["newest", "deadline"]).optional().describe("newest(기본) 또는 deadline(마감 임박순, 상시채용은 뒤로)"),
+          limit: z.number().int().min(1).max(LIMIT_MAX).optional().describe(`가져올 개수 (기본 20, 최대 ${LIMIT_MAX})`),
+          offset: z.number().int().min(0).max(5000).optional().describe("건너뛸 개수 (다음 페이지용)"),
+        }),
+        annotations: READ_ONLY,
+      },
+      async (a) => {
+        try {
+          const limit = a.limit ?? 20;
+          const offset = a.offset ?? 0;
+          const { jobs, total } = await queryJobs({
+            q: a.query,
+            group: a.job_group,
+            role: a.job_role,
+            company: a.company,
+            emp: a.employment,
+            entryOnly: a.entry_only,
+            maxYears: a.max_years,
+            newSince: a.new_since,
+            overseas: a.include_overseas,
+            sort: a.sort === "deadline" ? "due" : "new",
+            limit,
+            offset,
+          });
+          return json({
+            total,
+            returned: jobs.length,
+            next_offset: offset + jobs.length < total ? offset + jobs.length : null,
+            jobs: jobs.map(compact),
+          });
+        } catch (e) {
+          return failure(e);
+        }
+      },
+    );
+
+    server.registerTool(
+      "list_filters",
+      {
+        title: "직무·회사 목록",
+        description:
+          "search_jobs에 쓸 수 있는 공통 직군·직무, 회사, 고용형태 이름과 각각의 진행 중 공고 수를 돌려준다.",
+        inputSchema: z.object({
+          include_overseas: z.boolean().optional().describe("해외 근무 공고도 세기 (기본 false)"),
+        }),
+        annotations: READ_ONLY,
+      },
+      async (a) => {
+        try {
+          const f = await getFacets(a.include_overseas ?? false);
+          return json({
+            job_groups: f.groups.map((g) => ({ job_group: g.group, count: g.total, job_roles: g.roles.map((r) => ({ job_role: r.role, count: r.count })) })),
+            companies: f.companies,
+            employments: f.employments,
+          });
+        } catch (e) {
+          return failure(e);
+        }
+      },
+    );
+
+    server.registerTool(
+      "get_collection_status",
+      {
+        title: "수집 현황",
+        description: "마지막 수집 날짜, 사이트별 성공/실패와 공고 수. 데이터가 언제 기준인지 확인할 때 쓴다.",
+        inputSchema: z.object({}),
+        annotations: READ_ONLY,
+      },
+      async () => {
+        try {
+          const [runs, firstDay] = await Promise.all([getLatestRuns(), getFirstDay()]);
+          return json({
+            last_collected: runs[0]?.run_date ?? null,
+            first_collected: firstDay || null,
+            sites_ok: runs.filter((r) => r.ok).length,
+            sites_total: runs.length,
+            jobs_total: runs.reduce((n, r) => n + r.job_count, 0),
+            jobs_korea: runs.reduce((n, r) => n + r.korea_count, 0),
+            failed: runs.filter((r) => !r.ok).map((r) => ({ company: r.company, site: r.site, error: r.error })),
+            sites: runs.map((r) => ({ company: r.company, source: r.source, jobs: r.job_count, korea: r.korea_count, ok: r.ok })),
+            website: SITE,
+          });
+        } catch (e) {
+          return failure(e);
+        }
+      },
+    );
+  },
+  {
+    serverInfo: { name: "job-collector", version: "1.0.0" },
+    instructions: INSTRUCTIONS,
+  },
+);
+
+export { handler as GET, handler as POST };

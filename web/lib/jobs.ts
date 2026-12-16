@@ -75,36 +75,68 @@ export function toQuery(f: Filters, patch: Partial<Filters> = {}): string {
   return s ? `?${s}` : "";
 }
 
-export async function getJobs(f: Filters): Promise<{ jobs: Job[]; total: number }> {
+/** 사이트와 MCP가 함께 쓰는 공고 조회 조건 */
+export type JobQuery = {
+  q?: string;
+  group?: string;
+  role?: string;
+  company?: string;
+  emp?: string;
+  entryOnly?: boolean;
+  maxYears?: number; // 요구 최소 연차가 이 값 이하 (신입 가능 = 0)
+  overseas?: boolean; // 해외 근무 공고 포함
+  newSince?: string; // 이 날짜(YYYY-MM-DD) 이후 처음 수집된 공고만
+  sort?: "new" | "due";
+  limit: number;
+  offset: number;
+};
+
+export async function queryJobs(o: JobQuery): Promise<{ jobs: Job[]; total: number }> {
   "use cache";
   cacheLife("hours");
   cacheTag("jobs");
 
   let q = supabase.from("open_jobs").select(JOB_COLUMNS, { count: "exact" });
-  if (!f.overseas) q = q.eq("korea", true);
-  if (f.group) q = q.eq("job_group", f.group);
-  if (f.role) q = q.eq("job_role", f.role);
-  if (f.company) q = q.eq("company", f.company);
-  if (f.emp) q = q.contains("employments", [f.emp]);
+  if (!o.overseas) q = q.eq("korea", true);
+  if (o.group) q = q.eq("job_group", o.group);
+  if (o.role) q = q.eq("job_role", o.role);
+  if (o.company) q = q.eq("company", o.company);
+  if (o.emp) q = q.contains("employments", [o.emp]);
   // 신입 가능 공고는 min_years = 0 으로 저장돼 있다
-  if (f.level === "entry") q = q.eq("entry_ok", true);
-  if (f.level === "le3") q = q.lte("min_years", 3);
-  if (f.level === "le5") q = q.lte("min_years", 5);
+  if (o.entryOnly) q = q.eq("entry_ok", true);
+  if (o.maxYears !== undefined) q = q.lte("min_years", o.maxYears);
+  if (o.newSince) q = q.gte("first_seen", o.newSince);
   // PostgREST 필터 문법에 쓰이는 문자는 빼고 검색
-  const term = f.q.replace(/[,()*%\\:."']/g, " ").replace(/\s+/g, " ").trim();
+  const term = (o.q ?? "").replace(/[,()*%\\:."']/g, " ").replace(/\s+/g, " ").trim();
   if (term) q = q.or(`title.ilike.*${term}*,company.ilike.*${term}*`);
 
-  if (f.sort === "due") {
+  if (o.sort === "due") {
     q = q.order("due_date", { ascending: true, nullsFirst: false });
   }
   q = q
     .order("first_seen", { ascending: false })
     .order("open_date", { ascending: false, nullsFirst: false })
     .order("key");
-  const from = (f.page - 1) * PAGE_SIZE;
-  const { data, count, error } = await q.range(from, from + PAGE_SIZE - 1);
+  const { data, count, error } = await q.range(o.offset, o.offset + o.limit - 1);
   if (error) throw new Error(`공고를 불러오지 못했습니다: ${error.message}`);
   return { jobs: (data ?? []) as Job[], total: count ?? 0 };
+}
+
+/** 웹사이트 목록 필터 → 공통 조회 조건 */
+export function getJobs(f: Filters) {
+  return queryJobs({
+    q: f.q,
+    group: f.group,
+    role: f.role,
+    company: f.company,
+    emp: f.emp,
+    entryOnly: f.level === "entry",
+    maxYears: f.level === "le3" ? 3 : f.level === "le5" ? 5 : undefined,
+    overseas: f.overseas,
+    sort: f.sort,
+    limit: PAGE_SIZE,
+    offset: (f.page - 1) * PAGE_SIZE,
+  });
 }
 
 export type Facets = {
