@@ -133,6 +133,18 @@ portal:
   - {company: 전북은행, kind: recruiter, site: "https://jbbank.recruiter.co.kr"}
   - {company: 한미약품그룹, kind: recruiter, site: "https://hanmi.recruiter.co.kr"}
   - {company: 샘표, kind: recruiter, site: "https://sempio.recruiter.co.kr"}
+  - {company: 현대모비스, kind: recruiter, site: "https://mobis.recruiter.co.kr"}
+  - {company: 현대글로비스, kind: recruiter, site: "https://glovis.recruiter.co.kr"}
+  - {company: 금호타이어, kind: recruiter, site: "https://kumhotire.recruiter.co.kr"}
+  - {company: LS일렉트릭, kind: recruiter, site: "https://lselectric.recruiter.co.kr"}
+  - {company: LS엠트론, kind: recruiter, site: "https://lsmtron.recruiter.co.kr"}
+  - {company: 오리온, kind: recruiter, site: "https://orion.recruiter.co.kr"}
+  - {company: BGF리테일, kind: recruiter, site: "https://bgf.recruiter.co.kr"}
+  - {company: 현대해상, kind: recruiter, site: "https://hi.recruiter.co.kr"}
+  - {company: 유한양행, kind: recruiter, site: "https://yuhan.recruiter.co.kr"}
+  - {company: 대웅그룹, kind: recruiter, site: "https://daewoong.recruiter.co.kr"}
+  - {company: 한국타이어, kind: recruiter, site: "https://hankooktire.recruiter.co.kr"}
+  - {company: 셀트리온, kind: recruiter, site: "https://celltrion.recruiter.co.kr"}
   # kind: recruiter_classic — recruiter.co.kr 구형 사이트(/appsite/)
   - {company: 한진정보통신, kind: recruiter_classic, site: "https://hist.recruiter.co.kr"}  # 한진 IT 계열사
   - {company: 신한DS, kind: recruiter_classic, site: "https://shinhands.recruiter.co.kr"}  # 신한금융 IT 계열사
