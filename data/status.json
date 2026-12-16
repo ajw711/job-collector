@@ -95,11 +95,11 @@
    "source": "greeting",
    "company": "버킷플레이스(오늘의집)",
    "site": "https://bucketplace.career.greetinghr.com",
-   "ok": false,
-   "error": "공고 242810 접속 실패(403)",
+   "ok": true,
+   "error": "",
    "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "count": 59,
+   "korea_count": 58
   },
   {
    "source": "greeting",

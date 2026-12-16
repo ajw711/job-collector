@@ -1,13 +1,13 @@
 # 수집 리포트 (2026-12-16)
 
 - 진행 중 공고: **1719건** (국내 1341 · 해외 378) / 회사 56곳
-- 오늘 새로 뜬 공고: **1건**
+- 오늘 새로 뜬 공고: **0건**
 - 오늘 마감된 공고: 4건
-- 수집 실패 사이트: 1곳
+- 수집 실패 사이트: 0곳
 
 ## 새로 뜬 공고
 
-- 🌏 **쿠팡** [Staff Security Software Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8458480) · 보안 · 경력 8년+ (본문) · Bengaluru
+- 없음
 
 ## 마감된 공고
 
@@ -62,6 +62,7 @@
 | [컬리](https://kurly.career.greetinghr.com) | greeting | 69 | 69 | 정상 |
 | [크래프톤](https://boards.greenhouse.io/krafton) | greenhouse | 67 | 67 | 정상 |
 | [딥엑스](https://deepx.career.greetinghr.com) | greeting | 64 | 62 | 정상 |
+| [버킷플레이스(오늘의집)](https://bucketplace.career.greetinghr.com) | greeting | 59 | 58 | 정상 |
 | [몰로코](https://boards.greenhouse.io/moloco) | greenhouse | 50 | 11 | 정상 |
 | [퓨리오사AI](https://boards.greenhouse.io/furiosaai) | greenhouse | 46 | 42 | 정상 |
 | [키다리스튜디오](https://kstd-lezhin.career.greetinghr.com) | greeting | 42 | 42 | 정상 |
@@ -115,5 +116,4 @@
 | [그립컴퍼니](https://gripcorp.career.greetinghr.com) | greeting | 0 | 0 | 정상 |
 | [데브시스터즈](https://devsisters.career.greetinghr.com) | greeting | 0 | 0 | 정상 |
 | [똑닥(비브로스)](https://bbros.career.greetinghr.com) | greeting | 0 | 0 | 정상 |
-| [버킷플레이스(오늘의집)](https://bucketplace.career.greetinghr.com) | greeting | 0 | 0 | 실패: 공고 242810 접속 실패(403) |
 | [야놀자](https://careers.yanolja.co) | greeting | 0 | 0 | 정상 |
