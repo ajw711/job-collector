@@ -25,7 +25,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
+      # 실행을 일으킨 커밋이 아니라 최신 main에서 시작한다 (앞선 실행이 방금 올린 data/를 이어받도록)
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
@@ -61,6 +64,6 @@ jobs:
             echo "No changes"
           else
             git commit -m "data: collect jobs $(TZ=Asia/Seoul date +%F)"
-            git pull --rebase origin main
+            git pull --rebase -X theirs origin main  # data/가 겹치면 방금 수집한 결과를 쓴다
             git push origin HEAD:main
           fi
