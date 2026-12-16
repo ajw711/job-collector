@@ -1,0 +1,200 @@
+import { cacheLife, cacheTag } from "next/cache";
+import { supabase } from "./supabase";
+
+export const PAGE_SIZE = 40;
+
+export type Job = {
+  key: string;
+  company: string;
+  title: string;
+  url: string;
+  job_group: string;
+  job_role: string;
+  careers: string[];
+  employments: string[];
+  locations: string[];
+  remote: boolean;
+  korea: boolean;
+  entry_ok: boolean;
+  min_years: number | null;
+  open_date: string | null;
+  due_date: string | null;
+  first_seen: string;
+  source: string;
+};
+
+const JOB_COLUMNS =
+  "key,company,title,url,job_group,job_role,careers,employments,locations,remote,korea,entry_ok,min_years,open_date,due_date,first_seen,source";
+
+export type Filters = {
+  q: string;
+  group: string;
+  role: string;
+  company: string;
+  level: "" | "entry" | "le3" | "le5";
+  emp: string;
+  overseas: boolean;
+  sort: "new" | "due";
+  page: number;
+};
+
+type RawParams = { [key: string]: string | string[] | undefined };
+
+const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v) ?? "";
+
+export function parseFilters(sp: RawParams): Filters {
+  const level = one(sp.level);
+  const page = Number.parseInt(one(sp.page), 10);
+  return {
+    q: one(sp.q).trim().slice(0, 50),
+    group: one(sp.group),
+    role: one(sp.role),
+    company: one(sp.company),
+    level: level === "entry" || level === "le3" || level === "le5" ? level : "",
+    emp: one(sp.emp),
+    overseas: one(sp.overseas) === "1",
+    sort: one(sp.sort) === "due" ? "due" : "new",
+    page: Number.isFinite(page) && page > 0 ? Math.min(page, 200) : 1,
+  };
+}
+
+/** 필터를 URL 쿼리로. 기본값은 빼서 링크를 짧게 */
+export function toQuery(f: Filters, patch: Partial<Filters> = {}): string {
+  const m = { ...f, ...patch };
+  const p = new URLSearchParams();
+  if (m.q) p.set("q", m.q);
+  if (m.group) p.set("group", m.group);
+  if (m.role) p.set("role", m.role);
+  if (m.company) p.set("company", m.company);
+  if (m.level) p.set("level", m.level);
+  if (m.emp) p.set("emp", m.emp);
+  if (m.overseas) p.set("overseas", "1");
+  if (m.sort !== "new") p.set("sort", m.sort);
+  if (m.page > 1) p.set("page", String(m.page));
+  const s = p.toString();
+  return s ? `?${s}` : "";
+}
+
+export async function getJobs(f: Filters): Promise<{ jobs: Job[]; total: number }> {
+  "use cache";
+  cacheLife("hours");
+  cacheTag("jobs");
+
+  let q = supabase.from("open_jobs").select(JOB_COLUMNS, { count: "exact" });
+  if (!f.overseas) q = q.eq("korea", true);
+  if (f.group) q = q.eq("job_group", f.group);
+  if (f.role) q = q.eq("job_role", f.role);
+  if (f.company) q = q.eq("company", f.company);
+  if (f.emp) q = q.contains("employments", [f.emp]);
+  // 신입 가능 공고는 min_years = 0 으로 저장돼 있다
+  if (f.level === "entry") q = q.eq("entry_ok", true);
+  if (f.level === "le3") q = q.lte("min_years", 3);
+  if (f.level === "le5") q = q.lte("min_years", 5);
+  // PostgREST 필터 문법에 쓰이는 문자는 빼고 검색
+  const term = f.q.replace(/[,()*%\\:."']/g, " ").replace(/\s+/g, " ").trim();
+  if (term) q = q.or(`title.ilike.*${term}*,company.ilike.*${term}*`);
+
+  if (f.sort === "due") {
+    q = q.order("due_date", { ascending: true, nullsFirst: false });
+  }
+  q = q
+    .order("first_seen", { ascending: false })
+    .order("open_date", { ascending: false, nullsFirst: false })
+    .order("key");
+  const from = (f.page - 1) * PAGE_SIZE;
+  const { data, count, error } = await q.range(from, from + PAGE_SIZE - 1);
+  if (error) throw new Error(`공고를 불러오지 못했습니다: ${error.message}`);
+  return { jobs: (data ?? []) as Job[], total: count ?? 0 };
+}
+
+export type Facets = {
+  groups: { group: string; total: number; roles: { role: string; count: number }[] }[];
+  companies: { company: string; count: number }[];
+  employments: string[];
+};
+
+/** 필터 선택지와 개수. 진행 중 공고 전체를 1,000건씩 나눠 읽는다 (Supabase 한 번 응답 상한) */
+export async function getFacets(overseas: boolean): Promise<Facets> {
+  "use cache";
+  cacheLife("hours");
+  cacheTag("jobs");
+
+  const rows: { job_group: string; job_role: string; company: string; employments: string[] }[] = [];
+  for (let from = 0; ; from += 1000) {
+    let q = supabase.from("open_jobs").select("job_group,job_role,company,employments").order("key");
+    if (!overseas) q = q.eq("korea", true);
+    const { data, error } = await q.range(from, from + 999);
+    if (error) throw new Error(`필터 목록을 불러오지 못했습니다: ${error.message}`);
+    rows.push(...(data ?? []));
+    if (!data || data.length < 1000) break;
+  }
+
+  const groups = new Map<string, Map<string, number>>();
+  const companies = new Map<string, number>();
+  const emps = new Map<string, number>();
+  for (const r of rows) {
+    const g = groups.get(r.job_group) ?? new Map<string, number>();
+    g.set(r.job_role, (g.get(r.job_role) ?? 0) + 1);
+    groups.set(r.job_group, g);
+    companies.set(r.company, (companies.get(r.company) ?? 0) + 1);
+    for (const e of r.employments ?? []) emps.set(e, (emps.get(e) ?? 0) + 1);
+  }
+  const last = (g: string) => (g === "기타" || g === "미분류" ? 1 : 0);
+  return {
+    groups: [...groups.entries()]
+      .map(([group, roles]) => ({
+        group,
+        total: [...roles.values()].reduce((a, b) => a + b, 0),
+        roles: [...roles.entries()].map(([role, count]) => ({ role, count })).sort((a, b) => b.count - a.count),
+      }))
+      .sort((a, b) => last(a.group) - last(b.group) || b.total - a.total),
+    companies: [...companies.entries()]
+      .map(([company, count]) => ({ company, count }))
+      .sort((a, b) => a.company.localeCompare(b.company, "ko")),
+    employments: [...emps.entries()].filter(([, n]) => n >= 3).sort((a, b) => b[1] - a[1]).map(([e]) => e),
+  };
+}
+
+export type Run = {
+  run_date: string;
+  source: string;
+  site: string;
+  company: string;
+  ok: boolean;
+  job_count: number;
+  korea_count: number;
+  error: string;
+};
+
+/** 가장 최근 수집 날짜의 사이트별 결과 */
+export async function getLatestRuns(): Promise<Run[]> {
+  "use cache";
+  cacheLife("hours");
+  cacheTag("jobs");
+
+  const latest = await supabase.from("collect_runs").select("run_date").order("run_date", { ascending: false }).limit(1);
+  if (latest.error) throw new Error(`수집 기록을 불러오지 못했습니다: ${latest.error.message}`);
+  const day = latest.data?.[0]?.run_date;
+  if (!day) return [];
+  const { data, error } = await supabase
+    .from("collect_runs")
+    .select("run_date,source,site,company,ok,job_count,korea_count,error")
+    .eq("run_date", day)
+    .order("job_count", { ascending: false });
+  if (error) throw new Error(`수집 기록을 불러오지 못했습니다: ${error.message}`);
+  return (data ?? []) as Run[];
+}
+
+/** 첫 수집일. 이날 모은 공고는 '새 공고'가 아니라 처음 쌓은 목록이다 */
+export async function getFirstDay(): Promise<string> {
+  "use cache";
+  cacheLife("days");
+  const { data, error } = await supabase.from("jobs").select("first_seen").order("first_seen").limit(1);
+  if (error) throw new Error(`첫 수집일을 불러오지 못했습니다: ${error.message}`);
+  return data?.[0]?.first_seen ?? "";
+}
+
+/** 날짜 차이(일). 기준일은 마지막 수집일이라 렌더링이 현재 시각에 의존하지 않는다 */
+export function daysBetween(from: string, to: string): number {
+  return Math.round((Date.parse(to) - Date.parse(from)) / 86_400_000);
+}

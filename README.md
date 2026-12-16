@@ -144,5 +144,5 @@ python -m survey.detect_ats               # 전체
 
 1. ~~그리팅 수집기~~, ~~Greenhouse·Lever~~ (완료) → Ashby·Workable, 주요 대기업 자체 사이트 순으로 추가
 2. ~~Supabase(Postgres) 저장소~~ (코드 완료, 프로젝트 생성·시크릿 등록 필요)
-3. Vercel 웹사이트 (검색·필터)
+3. ~~Vercel 웹사이트~~ (`web/`, 코드 완료 · Vercel 연결 필요)
 4. Claude용 MCP 엔드포인트

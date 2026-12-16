@@ -1,0 +1,40 @@
+# 채용공고 웹사이트 (web/)
+
+Supabase의 `open_jobs`·`collect_runs`를 읽어 보여 주는 Next.js 앱.
+
+- `/` 공고 목록: 검색, 직군/직무, 경력(신입 가능·3년 이하·5년 이하), 고용형태, 회사, 해외 포함, 정렬.
+  필터는 URL에 남아 링크로 공유할 수 있다.
+- `/status` 수집 현황: 마지막 수집의 사이트별 결과.
+- 공고를 누르면 회사 원문 채용 페이지로 간다. 본문은 이 사이트에 없다.
+
+## 구조
+
+```
+lib/supabase.ts         Supabase 클라이언트 (공개 읽기 전용 publishable 키)
+lib/jobs.ts             조회 함수. 'use cache' + cacheLife('hours') → 같은 조건은 1시간 동안 DB를 다시 부르지 않음
+app/page.tsx            목록. searchParams는 <Suspense> 안에서 읽는다 (Cache Components 규칙)
+app/status/page.tsx     수집 현황 (정적 생성, 1시간마다 갱신)
+components/FilterForm.tsx  필터 (선택을 바꾸면 바로 URL 변경)
+components/JobCard.tsx     공고 카드
+```
+
+NEW 표시는 마지막 수집일에 처음 본 공고에 붙는다. 첫 수집일에는 전부가 처음 본 공고라 붙이지 않는다.
+마감 D-day도 현재 시각이 아니라 마지막 수집일 기준이다.
+
+## 로컬 실행
+
+```bash
+npm install
+npm run dev
+```
+
+Supabase 주소·키는 `lib/supabase.ts`에 기본값이 있다. 바꾸려면 환경 변수 `SUPABASE_URL`,
+`SUPABASE_PUBLISHABLE_KEY`를 쓴다 (secret 키는 절대 넣지 않는다).
+
+## Vercel 배포
+
+1. [vercel.com/new](https://vercel.com/new)에서 GitHub 저장소 `job-collector`를 Import
+2. **Root Directory**를 `web`으로 지정 (Framework: Next.js 자동 인식)
+3. 환경 변수는 필요 없음 → Deploy
+
+이후 main에 push하면 자동으로 다시 배포된다.
