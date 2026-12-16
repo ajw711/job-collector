@@ -1,14 +1,14 @@
 # 수집 리포트 (2026-12-16)
 
-- 진행 중 공고: **1890건** (국내 1510 · 해외 380) / 회사 68곳
-- 오늘 새로 뜬 공고: **0건**
+- 진행 중 공고: **1891건** (국내 1511 · 해외 380) / 회사 68곳
+- 오늘 새로 뜬 공고: **1건**
 - 오늘 마감된 공고: 11건 (어제·오늘 연속으로 안 보인 공고)
 - 마감 대기: 0건 (오늘 처음 안 보임, 내일도 없으면 마감)
-- 수집 실패 사이트: 1곳
+- 수집 실패 사이트: 0곳
 
 ## 새로 뜬 공고
 
-- 없음
+- **버킷플레이스(오늘의집)** [SCM Lead](https://bucketplace.career.greetinghr.com/o/236841) · 운영·CS · 경력 8~12년 · 서울 오피스
 
 ## 마감된 공고
 
@@ -57,7 +57,7 @@
 | 생산·현장 | 생산·품질·안전 | 65 | 6 |
 | 영업·사업 | 영업·세일즈 | 109 | 30 |
 | 영업·사업 | 사업개발·전략 | 96 | 16 |
-| 운영·CS | 운영·CS | 121 | 26 |
+| 운영·CS | 운영·CS | 122 | 26 |
 | 콘텐츠 | 콘텐츠·에디터 | 17 | 7 |
 | 기타 | 인재풀·비공고 | 49 | 18 |
 
@@ -70,6 +70,7 @@
 | [컬리](https://kurly.career.greetinghr.com) | greeting | 72 | 72 | 정상 |
 | [크래프톤](https://boards.greenhouse.io/krafton) | greenhouse | 67 | 67 | 정상 |
 | [딥엑스](https://deepx.career.greetinghr.com) | greeting | 64 | 62 | 정상 |
+| [버킷플레이스(오늘의집)](https://bucketplace.career.greetinghr.com) | greeting | 60 | 59 | 정상 |
 | [몰로코](https://boards.greenhouse.io/moloco) | greenhouse | 50 | 11 | 정상 |
 | [퓨리오사AI](https://boards.greenhouse.io/furiosaai) | greenhouse | 46 | 43 | 정상 |
 | [베스핀글로벌](https://bespinglobalrecruit.ninehire.site) | ninehire | 45 | 45 | 정상 |
@@ -135,6 +136,5 @@
 | [그립컴퍼니](https://gripcorp.career.greetinghr.com) | greeting | 0 | 0 | 정상 |
 | [데브시스터즈](https://devsisters.career.greetinghr.com) | greeting | 0 | 0 | 정상 |
 | [똑닥(비브로스)](https://bbros.career.greetinghr.com) | greeting | 0 | 0 | 정상 |
-| [버킷플레이스(오늘의집)](https://bucketplace.career.greetinghr.com) | greeting | 0 | 0 | 실패: 공고 236841 접속 실패(403) |
 | [비즈니스캔버스](https://businesscanvas.ninehire.site) | ninehire | 0 | 0 | 정상 |
 | [야놀자](https://careers.yanolja.co) | greeting | 0 | 0 | 정상 |
