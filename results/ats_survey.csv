@@ -2,7 +2,7 @@ name,category,domain,ats,confidence,careers_url,evidence,job_count,note
 네이버,대형 플랫폼,navercorp.com,self_hosted,,https://recruit.navercorp.com/,,,채용 페이지는 찾았지만 외부 채용 시스템 흔적 없음 (JS로 불러오는 경우 놓칠 수 있음)
 카카오,대형 플랫폼,kakaocorp.com,self_hosted,,https://careers.kakao.com/,,,채용 페이지는 찾았지만 외부 채용 시스템 흔적 없음 (JS로 불러오는 경우 놓칠 수 있음)
 라인플러스,대형 플랫폼,linepluscorp.com,self_hosted,,https://careers.linecorp.com/ko/,,,채용 페이지는 찾았지만 외부 채용 시스템 흔적 없음 (JS로 불러오는 경우 놓칠 수 있음)
-쿠팡,대형 플랫폼,coupang.com,greenhouse,high,https://www.coupang.jobs/kr/,https://boards.greenhouse.io/coupang,667,
+쿠팡,대형 플랫폼,coupang.com,greenhouse,high,https://www.coupang.jobs/kr/,https://boards.greenhouse.io/coupang,668,
 우아한형제들,대형 플랫폼,woowahan.com,self_hosted,,https://career.woowahan.com/,,,채용 페이지는 찾았지만 외부 채용 시스템 흔적 없음 (JS로 불러오는 경우 놓칠 수 있음)
 당근,대형 플랫폼,daangn.com,greeting,medium,https://careers.daangn.com/jobs/,https://daangnservice.career.greetinghr.com/ko/apply,,
 비바리퍼블리카(토스),핀테크,toss.im,self_hosted,,https://toss.im/career,,,채용 페이지는 찾았지만 외부 채용 시스템 흔적 없음 (JS로 불러오는 경우 놓칠 수 있음)
