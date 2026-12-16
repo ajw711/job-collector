@@ -78,8 +78,8 @@
    "ok": true,
    "error": "",
    "workspace": "컬리 채용(Kurly Talent)",
-   "count": 69,
-   "korea_count": 69
+   "count": 72,
+   "korea_count": 72
   },
   {
    "source": "greeting",
@@ -95,11 +95,11 @@
    "source": "greeting",
    "company": "버킷플레이스(오늘의집)",
    "site": "https://bucketplace.career.greetinghr.com",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "공고 247710 접속 실패(403)",
    "workspace": "",
-   "count": 59,
-   "korea_count": 58
+   "count": 0,
+   "korea_count": 0
   },
   {
    "source": "greeting",
@@ -138,8 +138,8 @@
    "ok": true,
    "error": "",
    "workspace": "마이리얼트립",
-   "count": 14,
-   "korea_count": 14
+   "count": 9,
+   "korea_count": 9
   },
   {
    "source": "greeting",
@@ -438,8 +438,8 @@
    "ok": true,
    "error": "",
    "workspace": "웅진씽크빅",
-   "count": 2,
-   "korea_count": 2
+   "count": 5,
+   "korea_count": 5
   },
   {
    "source": "greeting",
@@ -528,7 +528,7 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 669,
+   "count": 670,
    "korea_count": 371
   },
   {
@@ -580,6 +580,136 @@
    "workspace": "",
    "count": 3,
    "korea_count": 0
+  },
+  {
+   "source": "ninehire",
+   "company": "클로봇",
+   "site": "https://clobotroas-recruit.com",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 10,
+   "korea_count": 10
+  },
+  {
+   "source": "ninehire",
+   "company": "엔픽셀",
+   "site": "https://recruit.npixel.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 4,
+   "korea_count": 4
+  },
+  {
+   "source": "ninehire",
+   "company": "슈퍼캣",
+   "site": "https://apply.supercat.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 17,
+   "korea_count": 17
+  },
+  {
+   "source": "ninehire",
+   "company": "매드엔진",
+   "site": "https://recruit.madngine.com",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 18,
+   "korea_count": 18
+  },
+  {
+   "source": "ninehire",
+   "company": "닥터나우",
+   "site": "https://recruit.doctornow.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 3,
+   "korea_count": 3
+  },
+  {
+   "source": "ninehire",
+   "company": "패스트파이브",
+   "site": "https://recruit.fastfive.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 39,
+   "korea_count": 39
+  },
+  {
+   "source": "ninehire",
+   "company": "스파크플러스",
+   "site": "https://careers.sparkplus.co",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 5,
+   "korea_count": 5
+  },
+  {
+   "source": "ninehire",
+   "company": "미소",
+   "site": "https://miso.ninehire.site",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 21,
+   "korea_count": 21
+  },
+  {
+   "source": "ninehire",
+   "company": "베스핀글로벌",
+   "site": "https://bespinglobalrecruit.ninehire.site",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 45,
+   "korea_count": 45
+  },
+  {
+   "source": "ninehire",
+   "company": "티맥스소프트",
+   "site": "https://3nfm2i2z.ninehire.site",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 4,
+   "korea_count": 1
+  },
+  {
+   "source": "ninehire",
+   "company": "세탁특공대(워시스왓)",
+   "site": "https://washswat.ninehire.site",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 1,
+   "korea_count": 1
+  },
+  {
+   "source": "ninehire",
+   "company": "비즈니스캔버스",
+   "site": "https://businesscanvas.ninehire.site",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 0,
+   "korea_count": 0
+  },
+  {
+   "source": "ninehire",
+   "company": "티빙",
+   "site": "https://tving.ninehire.site",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 3,
+   "korea_count": 3
   },
   {
    "source": "lever",
