@@ -10,7 +10,7 @@
 - 진행 중 공고 표: [`data/jobs.csv`](data/jobs.csv)
 - 전체 상태 (처음 본 날, 마감일 포함): `data/jobs.json`
 
-수집 대상은 [`sources.yaml`](sources.yaml)에 있다. 지금은 **그리팅**, **Greenhouse**, **Lever**를 수집한다.
+수집 대상은 [`sources.yaml`](sources.yaml)에 있다. 지금은 **그리팅**, **나인하이어**, **Greenhouse**, **Lever**를 수집한다.
 
 - `korea` 열: 국내 근무 공고면 `True`. 쿠팡·몰로코처럼 해외 법인 공고가 섞인 회사가 있어서
   전부 모으되 근무지로 구분한다. 리포트의 직무별 표는 국내 공고만 센다.
@@ -33,6 +33,13 @@ collector/greeting.py    그리팅 페이지 파싱 → 공고 정규화
 collector/run.py         수집 실행, 어제 상태와 비교(새 공고/마감), data/ 저장
 .github/workflows/collect.yml   매일 실행 → data/ 커밋
 ```
+
+### 나인하이어 수집 방식
+
+목록 페이지의 `__NEXT_DATA__`에는 첫 페이지(10~25건)만 있고, robots.txt가 `/api/`와 `?page=`를 막는다.
+그래서 sitemap.xml에서 진행 중 공고 주소를 전부 얻고, 목록 첫 페이지에 없는 공고만 상세 페이지
+(`/job_posting/{id}`)를 1초 간격으로 읽는다. 상세 페이지에도 같은 구조화된 값이 있다.
+비활성(`jobPostingIsActive: false`)·`disabled` 공고는 뺀다. 본문은 저장하지 않는다.
 
 ### Greenhouse·Lever 수집 방식
 

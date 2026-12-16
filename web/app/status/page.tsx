@@ -3,7 +3,7 @@ import { getLatestRuns } from "@/lib/jobs";
 
 export const metadata: Metadata = { title: "수집 현황 · 채용공고 모아보기" };
 
-const SOURCE_LABEL: Record<string, string> = { greeting: "그리팅", greenhouse: "Greenhouse", lever: "Lever" };
+const SOURCE_LABEL: Record<string, string> = { greeting: "그리팅", greenhouse: "Greenhouse", lever: "Lever", ninehire: "나인하이어" };
 
 export default async function StatusPage() {
   const runs = await getLatestRuns();

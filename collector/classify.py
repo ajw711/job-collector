@@ -26,7 +26,7 @@ RULES: list[tuple[str, str, str]] = [
     ("데이터·AI", "AI 리서치", r"research\s*scientist|ai\s*research|ai\s*연구|딥러닝\s*연구|리서처|researcher"),
     ("데이터·AI", "ML·AI 엔지니어", r"machine\s*learning|\bML\b|mlops|머신\s*러닝|딥\s*러닝|\bAI\s*(엔지니어|engineer|개발)|\bLLM\b|inference|추론|경량화|model\s*optim|quantization|vision\s*ai|컴퓨터\s*비전|computer\s*vision|perception|자연어|\bNLP\b|\bDNN\b"),
     # ── 반도체·하드웨어 (Physical Design - Backend, NoC Design 같은 칩 설계 용어를 웹·디자인보다 먼저)
-    ("개발", "반도체·하드웨어", r"\bHW\b|\bRTL\b|\bFPGA\b|\bSoC\b|\bASIC\b|\bNPU\b|\bNoC\b|\bPCIe\b|\bDDR\b|\bSI/PI\b|반도체|하드웨어|hardware|회로|\bDV\b|design\s*(verification|validation)|physical\s*design|ip\s*design|subsystem|\bPCB\b|\bFAE\b|field\s*application|silicon|칩\s*설계|\bPHY\b|yield|foundry|파운드리|\brack\b|thermal|mechanical\s*engineer|power\s*engineer"),
+    ("개발", "반도체·하드웨어", r"\bHW\b|\bRTL\b|\bFPGA\b|\bSoC\b|\bASIC\b|\bNPU\b|\bNoC\b|\bPCIe\b|\bDDR\b|\bSI/PI\b|반도체|하드웨어|hardware|회로|\bDV\b|design\s*(verification|validation)|physical\s*design|ip\s*design|subsystem|\bPCB\b|\bFAE\b|field\s*application|silicon|칩\s*설계|\bPHY\b|yield|foundry|파운드리|\brack\b|thermal|mechanical\s*engineer|power\s*engineer|기구\s*설계"),
     # ── 개발: 구체적인 것부터
     ("개발", "QA·테스트", r"\bQA\b|\bSQA\b|\bSDET\b|test\s*engineer|테스트\s*엔지니어|품질\s*보증|quality\s*engineer|software\s*quality"),
     ("개발", "모바일", r"\biOS\b|android|안드로이드|모바일\s*(앱|개발|엔지니어)|mobile\s*(engineer|developer)|flutter|react\s*native"),
@@ -42,17 +42,17 @@ RULES: list[tuple[str, str, str]] = [
     ("디자인", "그래픽·브랜드·영상", r"graphic|그래픽|브랜드\s*디자|motion|모션|영상|video|애니메이|animat|일러스트|원화|\b[23]D\b|아트|\bart\b|디자이너|designer|디자인|design(?!\s*(engineer|verification|validation))"),
     # ── 기획·PM
     ("기획·PM", "PM·PO", r"product\s*(manager|owner)|프로덕트\s*(매니저|오너)|\bP[MO]\b|\bTPM\b|project\s*manager|program\s*manager|(product|program|project)\s*management|프로젝트\s*매니저|제품\s*기획|product\s*development"),
-    ("기획·PM", "서비스·게임 기획", r"서비스\s*기획|기획자|product\s*planner|planner|콘텐츠\s*기획|시스템\s*기획"),
+    ("기획·PM", "서비스·게임 기획", r"서비스\s*기획|기획자|기획\s*담당|product\s*planner|planner|콘텐츠\s*기획|시스템\s*기획"),
     # ── 비즈니스 (팀 이름 'Growth실'에 끌려가지 않게 영업·사업을 마케팅보다 먼저)
-    ("영업·사업", "영업·세일즈", r"sales|세일즈|영업|account\s*(manager|executive|management)|\bAE\b|key\s*account|고객\s*성공|customer\s*success|solutions?\s*architect|솔루션\s*아키텍트|consultant|컨설턴트|기술\s*영업"),
-    ("영업·사업", "사업개발·전략", r"business\s*development|\bBD\b|사업\s*개발|신사업|사업\s*기획|사업\s*전략|전략\s*기획|경영\s*기획|제휴|corporate\s*development|business\s*analyst|strategy|strategic|파트너십|partnership|\bCoS\b|chief\s*of\s*staff|deployment\s*strategist"),
+    ("영업·사업", "영업·세일즈", r"sales|세일즈|영업|account\s*(manager|executive|management)|\bAE\b|key\s*account|고객\s*성공|customer\s*success|solutions?\s*architect|솔루션즈?\s*아키텍트|consultant|컨설턴트|기술\s*영업"),
+    ("영업·사업", "사업개발·전략", r"business\s*development|\bBD\b|사업\s*개발|신사업|사업\s*기획|사업\s*전략|전략\s*기획|경영\s*기획|제휴|corporate\s*development|business\s*analyst|strategy|strategic|파트너십|partnership|\bCoS\b|chief\s*of\s*staff|deployment\s*strategist|entrepreneur\s*in\s*residence|\bEIR\b"),
     ("마케팅", "마케팅", r"마케터|마케팅|marketing|marketer|그로스|growth|\bCRM\b|브랜드\s*매니저|brand\s*manager|퍼포먼스|\bPR\b|public\s*relations|brand\s*management|홍보|커뮤니케이션|커뮤니티|community"),
     ("MD·커머스", "MD·커머스", r"\bA?MD\b|머천다이|상품\s*기획|바이어|buyer|카테고리\s*매니저|category\s*manager|소싱|sourcing|commerce\s*lead|커머스\s*리드"),
     ("경영지원", "재무·회계·법무", r"재무|회계|financ|accounting|FP&A|세무|\bIR\b|투자|investment|venture|법무|legal|compliance|컴플라이언스|\bAML\b|감사|audit|리스크|risk|변호사|counsel"),
     ("경영지원", "인사·총무", r"\bHR\b|인사|채용\s*(담당|스크리닝)|노무|employee\s*relation|\bER\b|executive\s*assist|리크루터|recruit|talent\s*acq|people|피플|총무|\bGA\b|admin|경영\s*지원|비서|assistant(?!\s*manager)|업무\s*(보조|지원)|헤드헌|compensation|payroll|급여"),
-    ("운영·CS", "운영·CS", r"\bCX\b|\bCS\b|고객\s*(지원|상담|경험|이슈)|customer\s*service|supply\s*(chain|planning)|\bSCM\b|상담|운영|operation|로컬라이|localiz|배차|모니터링|어드민|번역|통역|translat"),
+    ("운영·CS", "운영·CS", r"\bCX\b|\bCS\b|고객\s*(지원|상담|경험|이슈)|customer\s*service|supply\s*(chain|planning)|\bSCM\b|지점\s*관리|branch\s*manage|상담|운영|operation|로컬라이|localiz|배차|모니터링|어드민|번역|통역|translat"),
     ("콘텐츠", "콘텐츠·에디터", r"콘텐츠|컨텐츠|contents?|에디터|editor|작가|writer|크리에이터|creator|\bPD\b|웹툰|스토리"),
-    ("생산·현장", "생산·품질·안전", r"생산|제조|manufactur|품질\s*관리|quality|\bEHS\b|안전|safety|보건|물류|logistics|센터|약사|driver|드라이버|현장|시공|인테리어|설비|구매|purchas|procurement|조달|\bFC\b|풀필먼트|fulfil"),
+    ("생산·현장", "생산·품질·안전", r"생산|제조|manufactur|품질\s*관리|quality|\bEHS\b|안전|safety|보건|물류|logistics|센터|약사|driver|드라이버|현장|시공|인테리어|설계\s*관리|\bPCM\b|설비|구매|purchas|procurement|조달|\bFC\b|풀필먼트|fulfil"),
     ("경영지원", "연구기획·과제관리", r"연구\s*기획|과제|국책|R&D\s*project|정산"),
     ("교육", "강사·코칭", r"강사|선생님|코칭|tutor|교사|튜터"),
     ("영업·사업", "사업개발·전략", r"\bbusiness\b|\bbiz\b|사업|\bplanning\b"),

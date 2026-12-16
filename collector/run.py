@@ -22,7 +22,7 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
-from collector import greenhouse, greeting, lever
+from collector import greenhouse, greeting, lever, ninehire
 from collector.ats_common import SourceError
 from collector.models import Job
 from collector.classify import classify
@@ -135,6 +135,9 @@ def load_sources(config: dict) -> list[dict]:
                     "list_page": s.get("list_page")})
     for s in config.get("greenhouse") or []:
         out.append({"source": "greenhouse", "company": s["company"], "site": f"https://boards.greenhouse.io/{s['token']}", "id": s["token"]})
+    for s in config.get("ninehire") or []:
+        site = s["site"].rstrip("/")
+        out.append({"source": "ninehire", "company": s["company"], "site": site, "id": site, "list_path": s.get("list_path", "/")})
     for s in config.get("lever") or []:
         out.append({"source": "lever", "company": s["company"], "site": f"https://jobs.lever.co/{s['slug']}", "id": s["slug"]})
     return out
@@ -146,6 +149,9 @@ def collect_one(s: dict, fetcher, st: dict) -> list[Job]:
         return jobs
     if s["source"] == "greenhouse":
         return greenhouse.collect(s["id"], s["company"], fetcher)
+    if s["source"] == "ninehire":
+        jobs, _ = ninehire.collect(s["id"], s["company"], fetcher, s.get("list_path") or "/")
+        return jobs
     if s["source"] == "lever":
         return lever.collect(s["id"], s["company"], fetcher)
     raise SourceError(f"모르는 소스: {s['source']}")
@@ -170,7 +176,7 @@ def main(argv: list[str] | None = None) -> int:
         st = {"source": s["source"], "company": s["company"], "site": s["site"], "ok": True, "error": "", "workspace": ""}
         try:
             jobs = collect_one(s, fetcher, st)
-        except (greeting.NotGreetingSite, SourceError) as e:
+        except (greeting.NotGreetingSite, ninehire.NinehireError, SourceError) as e:
             jobs, st["ok"], st["error"] = [], False, str(e)
         st["count"] = len(jobs)
         st["korea_count"] = sum(j.korea for j in jobs)

@@ -40,6 +40,11 @@ from collector.classify import classify, classify_level, classify_role
         ("[인재풀] 핀다의 다음 여정에 미리 합류하세요", "기타", "인재풀·비공고"),  # 꼬리표에만 정보
         ("가구 직매입 AMD (계약직)", "MD·커머스", "MD·커머스"),
         ("글로벌 가구 소싱 매니저 (계약직)", "MD·커머스", "MD·커머스"),
+        # 나인하이어
+        ("[로아스] 로봇 기구설계 엔지니어", "개발", "반도체·하드웨어"),
+        ("솔루션즈 아키텍트(SA) 및 파트리더(경력)", "영업·사업", "영업·세일즈"),
+        ("AI 기획 담당자(경력)", "기획·PM", "서비스·게임 기획"),
+        ("지점관리 매니저 (Branch Management)", "운영·CS", "운영·CS"),
         # Greenhouse·Lever (영문 직함)
         ("Director, Product Management (Catalog)", "기획·PM", "PM·PO"),
         ("Senior Principal/Director, Public Relations - Coupang Play", "마케팅", "마케팅"),

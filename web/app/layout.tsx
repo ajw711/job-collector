@@ -26,7 +26,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </header>
         <main className="mx-auto w-full max-w-4xl flex-1 px-4 py-6">{children}</main>
         <footer className="border-t border-zinc-200 py-6 text-center text-xs leading-relaxed text-zinc-500">
-          매일 아침 각 회사 채용 페이지(그리팅·Greenhouse·Lever)에서 공고를 모읍니다. 공고 내용과 지원은 원문 페이지에서
+          매일 아침 각 회사 채용 페이지(그리팅·나인하이어·Greenhouse·Lever)에서 공고를 모읍니다. 공고 내용과 지원은 원문 페이지에서
           확인하세요.
           <br />
           <a href="https://github.com/ajw711/job-collector" className="underline hover:text-zinc-800">

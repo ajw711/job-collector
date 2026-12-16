@@ -77,3 +77,21 @@ greenhouse:
 lever:
   - {company: 채널코퍼레이션, slug: zoyi}
   - {company: 네오위즈, slug: neowiz}
+
+# ninehire: 나인하이어 채용 사이트. site는 '{회사}.ninehire.site' 또는 회사 전용 도메인.
+# list_path: 공고 목록이 있는 페이지 (기본 "/"). 나머지 공고는 sitemap → 상세 페이지로 채운다.
+# 제외: 티빙 전용 도메인(team.tving.com)은 노션으로 옮겨 감, 잡코리아는 나인하이어 링크만 있었음
+ninehire:
+  - {company: 클로봇, site: "https://clobotroas-recruit.com", list_path: /recruit}
+  - {company: 엔픽셀, site: "https://recruit.npixel.co.kr", list_path: /recruit}
+  - {company: 슈퍼캣, site: "https://apply.supercat.co.kr"}
+  - {company: 매드엔진, site: "https://recruit.madngine.com"}
+  - {company: 닥터나우, site: "https://recruit.doctornow.co.kr"}
+  - {company: 패스트파이브, site: "https://recruit.fastfive.co.kr", list_path: /recruit}
+  - {company: 스파크플러스, site: "https://careers.sparkplus.co"}
+  - {company: 미소, site: "https://miso.ninehire.site", list_path: /careerboard}
+  - {company: 베스핀글로벌, site: "https://bespinglobalrecruit.ninehire.site", list_path: /career}
+  - {company: 티맥스소프트, site: "https://3nfm2i2z.ninehire.site"}
+  - {company: 세탁특공대(워시스왓), site: "https://washswat.ninehire.site"}
+  - {company: 비즈니스캔버스, site: "https://businesscanvas.ninehire.site"}
+  - {company: 티빙, site: "https://tving.ninehire.site"}

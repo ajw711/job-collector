@@ -10,7 +10,7 @@ import { getFacets, getFirstDay, getLatestRuns, queryJobs, type Job } from "@/li
 
 const SITE = "https://job-collector-three.vercel.app";
 
-const INSTRUCTIONS = `국내 테크 회사 채용공고 검색 서버. 매일 아침(KST 06:17) 회사 채용 페이지(그리팅·Greenhouse·Lever)에서 직접 모은 진행 중 공고를 조회한다.
+const INSTRUCTIONS = `국내 테크 회사 채용공고 검색 서버. 매일 아침(KST 06:17) 회사 채용 페이지(그리팅·나인하이어·Greenhouse·Lever)에서 직접 모은 진행 중 공고를 조회한다.
 - 직무는 회사마다 다른 표기를 공통 분류(job_group / job_role)로 맞췄다. 정확한 이름은 list_filters로 확인한 뒤 search_jobs에 넘긴다.
 - 경력: entry_ok=true면 신입·인턴·경력무관 지원 가능, min_years는 요구 최소 연차(0=신입 가능, null=정보 없음).
   careers에 '(본문)'이 붙은 값은 공고 본문의 자격 요건에서 추정한 값이라 원문 확인이 필요하다.

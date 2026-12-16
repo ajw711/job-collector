@@ -241,7 +241,7 @@ class Fetcher:
             page.status = r.status_code
             page.final_url = r.url
             ctype = r.headers.get("content-type", "")
-            if "html" in ctype or "json" in ctype or not ctype:
+            if "html" in ctype or "json" in ctype or "xml" in ctype or not ctype:
                 page.html = r.raw.read(max_bytes, decode_content=True).decode(r.encoding or "utf-8", "replace")
             r.close()
         except requests.RequestException as e:
