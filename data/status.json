@@ -478,8 +478,8 @@
    "ok": true,
    "error": "",
    "workspace": "알스퀘어",
-   "count": 18,
-   "korea_count": 18
+   "count": 17,
+   "korea_count": 17
   },
   {
    "source": "greeting",
@@ -508,8 +508,8 @@
    "ok": true,
    "error": "",
    "workspace": "스마트스코어",
-   "count": 4,
-   "korea_count": 4
+   "count": 6,
+   "korea_count": 6
   },
   {
    "source": "greeting",
@@ -522,14 +522,24 @@
    "korea_count": 5
   },
   {
+   "source": "greeting",
+   "company": "현대오토에버",
+   "site": "https://career.hyundai-autoever.com",
+   "ok": true,
+   "error": "",
+   "workspace": "현대오토에버",
+   "count": 55,
+   "korea_count": 55
+  },
+  {
    "source": "greenhouse",
    "company": "쿠팡",
    "site": "https://boards.greenhouse.io/coupang",
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 670,
-   "korea_count": 371
+   "count": 667,
+   "korea_count": 373
   },
   {
    "source": "greenhouse",
@@ -702,16 +712,6 @@
    "korea_count": 0
   },
   {
-   "source": "ninehire",
-   "company": "티빙",
-   "site": "https://tving.ninehire.site",
-   "ok": true,
-   "error": "",
-   "workspace": "",
-   "count": 3,
-   "korea_count": 3
-  },
-  {
    "source": "lever",
    "company": "채널코퍼레이션",
    "site": "https://jobs.lever.co/zoyi",
@@ -730,6 +730,66 @@
    "workspace": "",
    "count": 16,
    "korea_count": 15
+  },
+  {
+   "source": "portal",
+   "company": "SK그룹",
+   "site": "https://www.skcareers.com",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 154,
+   "korea_count": 154
+  },
+  {
+   "source": "portal",
+   "company": "KT그룹",
+   "site": "https://recruit.kt.com",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 24,
+   "korea_count": 24
+  },
+  {
+   "source": "portal",
+   "company": "삼성그룹",
+   "site": "https://www.samsungcareers.com",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 3,
+   "korea_count": 3
+  },
+  {
+   "source": "portal",
+   "company": "CJ그룹",
+   "site": "https://recruit.cj.net",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 111,
+   "korea_count": 111
+  },
+  {
+   "source": "portal",
+   "company": "네이버",
+   "site": "https://recruit.navercorp.com",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 21,
+   "korea_count": 21
+  },
+  {
+   "source": "portal",
+   "company": "카카오",
+   "site": "https://careers.kakao.com",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 27,
+   "korea_count": 27
   }
  ]
 }
