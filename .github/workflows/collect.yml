@@ -10,6 +10,7 @@ on:
     paths:
       - sources.yaml
       - collector/**
+      - survey/detect_ats.py  # 수집기가 쓰는 Fetcher(robots.txt 판정 포함)
       - supabase/**
       - .github/workflows/collect.yml
 
