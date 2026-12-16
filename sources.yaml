@@ -3,6 +3,9 @@
 # greeting: 그리팅 채용 사이트. site는 '{회사}.career.greetinghr.com' 또는 회사 전용 도메인.
 # 처음 목록은 results/ats_survey.csv(채용 시스템 판별 결과)에서 만들었다.
 # 회사를 추가하려면 한 줄 추가하면 된다.
+#
+# 뺀 곳: 바로고 — 그리팅 주소는 없어졌고, 새 채용 사이트(career.barogo.com)가
+#        자동 접속에 '접근 제한' 페이지를 돌려준다 (robots.txt 포함). 막아 둔 곳이라 수집하지 않는다.
 
 greeting:
   - {company: 당근, site: "https://daangnservice.career.greetinghr.com"}
@@ -14,14 +17,14 @@ greeting:
   - {company: 포트원, site: "https://portone.career.greetinghr.com"}
   - {company: 컬리, site: "https://kurly.career.greetinghr.com"}
   - {company: 11번가, site: "https://11st.career.greetinghr.com"}
-  - {company: 버킷플레이스(오늘의집), site: "https://bucketplace.career.greetinghr.com"}
+  # 그리팅 첫 화면이 닫혀 있어 회사 채용 페이지(list_page)의 공고 링크를 따라 상세 페이지를 읽는다
+  - {company: 버킷플레이스(오늘의집), site: "https://bucketplace.career.greetinghr.com", list_page: "https://www.bucketplace.com/careers/"}
   - {company: 백패커(아이디어스), site: "https://team.backpac.kr"}
   - {company: 그립컴퍼니, site: "https://gripcorp.career.greetinghr.com"}
   - {company: 놀유니버스(인터파크트리플), site: "https://careers.nol-universe.com"}
   - {company: 마이리얼트립, site: "https://myrealtrip.career.greetinghr.com"}
   - {company: 여기어때컴퍼니, site: "https://gccompany.career.greetinghr.com"}
   - {company: 트립비토즈, site: "https://tripbtoz.career.greetinghr.com"}
-  - {company: 바로고, site: "https://barogo.career.greetinghr.com"}
   - {company: 로지스팟, site: "https://logispot.career.greetinghr.com"}
   - {company: 스트라드비젼, site: "https://stradvision.career.greetinghr.com"}
   - {company: 모빌린트, site: "https://mobilinthire.career.greetinghr.com"}

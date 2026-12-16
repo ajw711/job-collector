@@ -11,9 +11,11 @@ from __future__ import annotations
 
 import json
 import re
+import time
 from collector.models import Job, is_korea, uniq as _uniq
 
 ROOT_PATHS = ("/", "/ko/home", "/ko", "/ko/career", "/ko/intro")
+DETAIL_DELAY = 0.5  # 상세 페이지를 여러 장 읽을 때 사이 간격(초)
 NEXT_DATA = re.compile(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', re.S)
 
 CAREER_LABELS = {
@@ -109,8 +111,71 @@ def normalize(opening: dict, site: str, company: str) -> Job:
     )
 
 
-def collect(site: str, company: str, fetcher) -> tuple[list[Job], str]:
+def _next_data(html: str) -> dict:
+    m = NEXT_DATA.search(html)
+    if not m:
+        raise NotGreetingSite("__NEXT_DATA__ 없음")
+    try:
+        return json.loads(m.group(1))["props"]["pageProps"]
+    except (KeyError, TypeError, ValueError) as e:
+        raise NotGreetingSite(f"구조가 다름: {e!r}") from e
+
+
+def parse_opening_page(html: str) -> dict | None:
+    """공고 상세 페이지(/o/{id})에서 공고 하나를 목록과 같은 모양으로 꺼낸다. 마감된 공고면 None."""
+    props = _next_data(html)
+    for q in (props.get("dehydratedState") or {}).get("queries") or []:
+        key = q.get("queryKey") or []
+        if len(key) > 1 and key[1] == "getOpeningById":
+            data = ((q.get("state") or {}).get("data") or {}).get("data") or {}
+            info = data.get("openingsInfo") or {}
+            if not info.get("openingId") or info.get("status") not in (None, "OPEN"):
+                return None
+            positions = (data.get("jobPositionSetting") or {}).get("jobPositions") or []
+            opening = {k: v for k, v in info.items() if k != "detail"}  # 본문은 버린다
+            opening["openingJobPosition"] = {"openingJobPositions": positions}
+            return opening
+    raise NotGreetingSite("getOpeningById 없음")
+
+
+def opening_ids_in(html: str, site: str) -> list[str]:
+    """회사 자체 채용 페이지에 걸린 그리팅 공고 링크에서 공고 번호를 모은다."""
+    host = re.escape(site.split("://", 1)[-1])
+    return _uniq(re.findall(rf"https?://{host}/(?:[a-z]{{2}}/)?o/(\d+)", html))
+
+
+def collect_via_list_page(site: str, company: str, list_page: str, fetcher) -> list[Job]:
+    """그리팅 첫 화면이 닫혀 있고 공고 목록이 회사 자체 사이트에 있는 경우 (예: 오늘의집).
+
+    목록 페이지에서 공고 번호를 모은 뒤 공고 상세 페이지를 하나씩 읽는다.
+    상세 페이지 하나라도 못 읽으면 사이트 전체를 실패로 본다 (일부만 읽고 나머지를 마감 처리하지 않도록).
+    """
+    page = fetcher.get(list_page)
+    if page.error == "robots":
+        raise NotGreetingSite("목록 페이지 robots.txt가 수집을 막음")
+    if not page.ok:
+        raise NotGreetingSite(f"목록 페이지 접속 실패({page.status or page.error})")
+    ids = opening_ids_in(page.html, site)
+    if not ids:
+        raise NotGreetingSite("목록 페이지에 그리팅 공고 링크 없음")
+    jobs = []
+    for oid in ids:
+        detail = fetcher.get(f"{site}/ko/o/{oid}")
+        if detail.status == 404:
+            continue  # 목록에는 남았지만 이미 내려간 공고
+        if not detail.ok:
+            raise NotGreetingSite(f"공고 {oid} 접속 실패({detail.status or detail.error})")
+        opening = parse_opening_page(detail.html)
+        if opening:
+            jobs.append(normalize(opening, site, company))
+        time.sleep(DETAIL_DELAY)
+    return jobs
+
+
+def collect(site: str, company: str, fetcher, list_page: str | None = None) -> tuple[list[Job], str]:
     """사이트 한 곳의 공고를 모두 가져온다. (공고 목록, 워크스페이스 이름)"""
+    if list_page:
+        return collect_via_list_page(site, company, list_page, fetcher), ""
     # 첫 화면 주소가 회사마다 달라서 (/, /ko/home, …) 공고 목록이 나올 때까지 몇 개 시도한다.
     last_error = ""
     for path in ROOT_PATHS:

@@ -129,7 +129,8 @@ def load_sources(config: dict) -> list[dict]:
     """sources.yaml 을 (source, company, site, id) 목록으로 펼친다. site는 마감 판정 기준이 된다."""
     out = []
     for s in config.get("greeting") or []:
-        out.append({"source": "greeting", "company": s["company"], "site": s["site"].rstrip("/"), "id": s["site"].rstrip("/")})
+        out.append({"source": "greeting", "company": s["company"], "site": s["site"].rstrip("/"), "id": s["site"].rstrip("/"),
+                    "list_page": s.get("list_page")})
     for s in config.get("greenhouse") or []:
         out.append({"source": "greenhouse", "company": s["company"], "site": f"https://boards.greenhouse.io/{s['token']}", "id": s["token"]})
     for s in config.get("lever") or []:
@@ -139,7 +140,7 @@ def load_sources(config: dict) -> list[dict]:
 
 def collect_one(s: dict, fetcher, st: dict) -> list[Job]:
     if s["source"] == "greeting":
-        jobs, st["workspace"] = greeting.collect(s["id"], s["company"], fetcher)
+        jobs, st["workspace"] = greeting.collect(s["id"], s["company"], fetcher, s.get("list_page"))
         return jobs
     if s["source"] == "greenhouse":
         return greenhouse.collect(s["id"], s["company"], fetcher)

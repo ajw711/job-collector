@@ -38,6 +38,8 @@ from collector.classify import classify, classify_level, classify_role
         ("리테일 LM - 임대대행 / MD기획 (신입/경력)", "MD·커머스", "MD·커머스"),  # 한글에 붙은 MD
         ("물류센터 자동화 설비 구축 Project Assistant Manager (계약직)", "생산·현장", "생산·품질·안전"),  # Assistant Manager는 직급
         ("[인재풀] 핀다의 다음 여정에 미리 합류하세요", "기타", "인재풀·비공고"),  # 꼬리표에만 정보
+        ("가구 직매입 AMD (계약직)", "MD·커머스", "MD·커머스"),
+        ("글로벌 가구 소싱 매니저 (계약직)", "MD·커머스", "MD·커머스"),
         # Greenhouse·Lever (영문 직함)
         ("Director, Product Management (Catalog)", "기획·PM", "PM·PO"),
         ("Senior Principal/Director, Public Relations - Coupang Play", "마케팅", "마케팅"),

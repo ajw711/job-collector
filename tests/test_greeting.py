@@ -134,3 +134,60 @@ def test_merge_drops_old_closed():
     day2 = merge(day1, [], {SITE}, "2026-01-02")
     later = merge(day2, [], {SITE}, "2026-06-01")
     assert later == {}
+
+
+# ── 첫 화면이 닫히고 공고 목록이 회사 자체 사이트에 있는 경우 (오늘의집)
+def opening_page(oid, title, status="OPEN"):
+    o = opening(oid, title)
+    data = {
+        "openingsInfo": {k: v for k, v in o.items() if k != "openingJobPosition"} | {"status": status, "detail": "<p>본문</p>"},
+        "jobPositionSetting": {"jobPositions": o["openingJobPosition"]["openingJobPositions"]},
+    }
+    q = {"queryKey": ["career", "getOpeningById", {"openingId": oid}], "state": {"status": "success", "data": {"success": True, "data": data}}}
+    nd = {"props": {"pageProps": {"dehydratedState": {"queries": [q]}}}}
+    return f'<script id="__NEXT_DATA__" type="application/json">{json.dumps(nd)}</script>'
+
+
+LIST_URL = "https://www.acme.com/careers/"
+
+
+class ListFetcher(FakeFetcher):
+    def get(self, url):
+        if url == LIST_URL:
+            from survey.detect_ats import Page
+
+            self.calls.append(url)
+            html = self.pages.get(url)
+            return Page(url, url, 200 if html else 404, html or "")
+        return super().get(url)
+
+
+def test_collect_via_list_page(monkeypatch):
+    monkeypatch.setattr(greeting, "DETAIL_DELAY", 0)
+    links = "".join(f'<a href="{SITE}/ko/o/{i}">x</a>' for i in (1, 2, 3, 1)) + '<a href="https://other.career.greetinghr.com/o/9">y</a>'
+    f = ListFetcher({
+        LIST_URL: links,
+        "/ko/o/1": opening_page(1, "백엔드 개발자"),
+        "/ko/o/2": opening_page(2, "마감된 공고", status="CLOSED"),
+        # 3번은 404 → 이미 내려간 공고
+    })
+    jobs, _ = greeting.collect(SITE, "에이씨미", f, list_page=LIST_URL)
+    assert [(j.external_id, j.title) for j in jobs] == [("1", "백엔드 개발자")]
+    assert jobs[0].careers == ["경력 3년+"] and jobs[0].url == f"{SITE}/o/1"
+    assert SITE + "/" not in f.calls  # 닫힌 첫 화면은 시도하지 않음
+
+
+def test_collect_via_list_page_fails_whole_site_on_error(monkeypatch):
+    from survey.detect_ats import Page
+
+    monkeypatch.setattr(greeting, "DETAIL_DELAY", 0)
+
+    class Broken(ListFetcher):
+        def get(self, url):
+            if url.endswith("/o/2"):
+                return Page(url, url, 503, "")
+            return super().get(url)
+
+    f = Broken({LIST_URL: f'<a href="{SITE}/o/1"></a><a href="{SITE}/o/2"></a>', "/ko/o/1": opening_page(1, "QA")})
+    with pytest.raises(greeting.NotGreetingSite, match="503"):
+        greeting.collect(SITE, "에이씨미", f, list_page=LIST_URL)

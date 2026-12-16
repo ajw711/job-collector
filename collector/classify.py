@@ -47,7 +47,7 @@ RULES: list[tuple[str, str, str]] = [
     ("영업·사업", "영업·세일즈", r"sales|세일즈|영업|account\s*(manager|executive|management)|\bAE\b|key\s*account|고객\s*성공|customer\s*success|solutions?\s*architect|솔루션\s*아키텍트|consultant|컨설턴트|기술\s*영업"),
     ("영업·사업", "사업개발·전략", r"business\s*development|\bBD\b|사업\s*개발|신사업|사업\s*기획|사업\s*전략|전략\s*기획|경영\s*기획|제휴|corporate\s*development|business\s*analyst|strategy|strategic|파트너십|partnership|\bCoS\b|chief\s*of\s*staff|deployment\s*strategist"),
     ("마케팅", "마케팅", r"마케터|마케팅|marketing|marketer|그로스|growth|\bCRM\b|브랜드\s*매니저|brand\s*manager|퍼포먼스|\bPR\b|public\s*relations|brand\s*management|홍보|커뮤니케이션|커뮤니티|community"),
-    ("MD·커머스", "MD·커머스", r"\bMD\b|머천다이|상품\s*기획|바이어|buyer|카테고리\s*매니저"),
+    ("MD·커머스", "MD·커머스", r"\bA?MD\b|머천다이|상품\s*기획|바이어|buyer|카테고리\s*매니저|category\s*manager|소싱|sourcing|commerce\s*lead|커머스\s*리드"),
     ("경영지원", "재무·회계·법무", r"재무|회계|financ|accounting|FP&A|세무|\bIR\b|투자|investment|venture|법무|legal|compliance|컴플라이언스|\bAML\b|감사|audit|리스크|risk|변호사|counsel"),
     ("경영지원", "인사·총무", r"\bHR\b|인사|채용\s*(담당|스크리닝)|노무|employee\s*relation|\bER\b|executive\s*assist|리크루터|recruit|talent\s*acq|people|피플|총무|\bGA\b|admin|경영\s*지원|비서|assistant(?!\s*manager)|업무\s*(보조|지원)|헤드헌|compensation|payroll|급여"),
     ("운영·CS", "운영·CS", r"\bCX\b|\bCS\b|고객\s*(지원|상담|경험|이슈)|customer\s*service|supply\s*(chain|planning)|\bSCM\b|상담|운영|operation|로컬라이|localiz|배차|모니터링|어드민|번역|통역|translat"),
