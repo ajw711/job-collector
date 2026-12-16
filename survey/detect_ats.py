@@ -201,6 +201,14 @@ class Page:
         return 200 <= self.status < 400 and bool(self.html)
 
 
+def _longest_match_first(rp: robotparser.RobotFileParser) -> None:
+    """RFC 9309: 여러 규칙이 맞으면 가장 긴(구체적인) 경로 규칙을 따른다.
+    파이썬 robotparser는 먼저 나온 규칙을 쓰므로, 'Disallow: /' 다음 'Allow: /appsite/' 같은 파일을 잘못 읽는다.
+    규칙을 경로 길이 순(같으면 Allow 먼저)으로 다시 정렬해 표준대로 판정되게 한다."""
+    for entry in [*rp.entries, *([rp.default_entry] if rp.default_entry else [])]:
+        entry.rulelines.sort(key=lambda r: (-len(r.path), not r.allowance))
+
+
 class Fetcher:
     """robots.txt를 지키는 HTTP 클라이언트. 수집기도 같은 클래스를 다른 봇 이름으로 쓴다."""
 
@@ -223,6 +231,7 @@ class Fetcher:
                 r = self.session.get(origin + "/robots.txt", timeout=TIMEOUT)
                 if r.status_code == 200 and "text" in r.headers.get("content-type", "text"):
                     rp.parse(r.text.splitlines())
+                    _longest_match_first(rp)
                 else:
                     rp = None  # robots.txt 없음 → 허용
             except requests.RequestException:

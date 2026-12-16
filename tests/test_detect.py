@@ -93,3 +93,20 @@ def test_summary_has_coverage_table():
     assert "| 그리팅 | 2 | 50% |" in md
     assert "| 2 | Greenhouse | 1 | 75% |" in md
     assert "D(3)" in md
+
+
+def test_robots_longest_match_wins():
+    from urllib import robotparser
+
+    from survey.detect_ats import _longest_match_first
+
+    rp = robotparser.RobotFileParser()
+    rp.parse(["User-agent: *", "Disallow: /", "Allow: /appsite/", "Allow: /bbs/appsite/"])
+    _longest_match_first(rp)
+    assert rp.can_fetch("bot", "https://x.recruiter.co.kr/appsite/company/index")
+    assert not rp.can_fetch("bot", "https://x.recruiter.co.kr/app/jobnotice/view")
+    rp = robotparser.RobotFileParser()
+    rp.parse(["User-agent: *", "Allow: /", "Disallow: /hdcareerAdministrator/"])
+    _longest_match_first(rp)
+    assert not rp.can_fetch("bot", "https://recruit.hd.com/hdcareerAdministrator/x")
+    assert rp.can_fetch("bot", "https://recruit.hd.com/kr")
