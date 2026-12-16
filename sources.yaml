@@ -58,3 +58,19 @@ greeting:
   - {company: 크몽, site: "https://kmong.career.greetinghr.com"}
   - {company: 스마트스코어, site: "https://smartscore.career.greetinghr.com"}
   - {company: 짐싸, site: "https://zimssa.career.greetinghr.com"}
+
+# greenhouse: Greenhouse 채용 게시판. token은 boards.greenhouse.io/{token} 의 마지막 부분.
+# 해외 법인 공고가 섞여 있어도 그대로 모으고, 근무지로 국내 여부(korea)를 표시한다.
+# 제외: oasis(이름만 같은 미국 회사), gravity(공고 0건), teamblind(게시판 없음)
+greenhouse:
+  - {company: 쿠팡, token: coupang}
+  - {company: 퓨리오사AI, token: furiosaai}
+  - {company: 센드버드, token: sendbird}
+  - {company: 크래프톤, token: krafton}
+  - {company: 몰로코, token: moloco}
+  - {company: 눔, token: noomgrowth}  # 현재 미국 공고만 있음
+
+# lever: Lever 채용 게시판. slug는 jobs.lever.co/{slug} 의 첫 부분.
+lever:
+  - {company: 채널코퍼레이션, slug: zoyi}
+  - {company: 네오위즈, slug: neowiz}

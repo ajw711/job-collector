@@ -8,7 +8,10 @@
 - 진행 중 공고 표: [`data/jobs.csv`](data/jobs.csv)
 - 전체 상태 (처음 본 날, 마감일 포함): `data/jobs.json`
 
-수집 대상은 [`sources.yaml`](sources.yaml)에 있다. 지금은 **그리팅** 사이트만 수집한다.
+수집 대상은 [`sources.yaml`](sources.yaml)에 있다. 지금은 **그리팅**, **Greenhouse**, **Lever**를 수집한다.
+
+- `korea` 열: 국내 근무 공고면 `True`. 쿠팡·몰로코처럼 해외 법인 공고가 섞인 회사가 있어서
+  전부 모으되 근무지로 구분한다. 리포트의 직무별 표는 국내 공고만 센다.
 
 ### 그리팅 수집 방식
 
@@ -25,6 +28,27 @@
 collector/greeting.py    그리팅 페이지 파싱 → 공고 정규화
 collector/run.py         수집 실행, 어제 상태와 비교(새 공고/마감), data/ 저장
 .github/workflows/collect.yml   매일 실행 → data/ 커밋
+```
+
+### Greenhouse·Lever 수집 방식
+
+두 곳 모두 공개 API가 회사의 진행 중 공고 전체를 한 번에 준다 (robots.txt 허용 범위).
+
+- Greenhouse: `boards-api.greenhouse.io/v1/boards/{token}/jobs?content=true`
+- Lever: `api.lever.co/v0/postings/{slug}?mode=json`
+
+경력 조건이 구조화돼 있지 않아서 `collector/experience.py`가 본문에서 연차를 추정한다.
+
+- **'자격 요건' 구역만** 본다 ('우대 사항'의 연차는 무시). 그런 구역이 없으면 추정하지 않는다.
+- 한국어("경력 3년 이상"), 영어("5+ years"), 일본어("3年以上")와 제목의 "(5년 이상)"을 읽는다.
+- 결과는 `경력 3년+ (본문)`, `신입 가능 (본문)`처럼 표시해 그리팅의 구조화된 값과 구분한다.
+- 본문은 연차만 뽑고 버린다. 저장하지 않는다.
+
+```
+collector/greenhouse.py  Greenhouse API → 공고 정규화
+collector/lever.py       Lever API → 공고 정규화
+collector/experience.py  본문 '자격 요건'에서 요구 연차 추정
+collector/models.py      공통 Job 모델, 국내 근무 판정
 ```
 
 로컬 실행: `python -m collector.run --only 컬리 --out /tmp/data`
@@ -86,7 +110,7 @@ python -m survey.detect_ats               # 전체
 
 ## 다음 단계
 
-1. ~~그리팅 수집기~~ (완료) → Greenhouse·Lever, 주요 대기업 자체 사이트 순으로 추가
+1. ~~그리팅 수집기~~, ~~Greenhouse·Lever~~ (완료) → Ashby·Workable, 주요 대기업 자체 사이트 순으로 추가
 2. Supabase(Postgres)로 저장소 이전 (지금은 data/jobs.json)
 3. Vercel 웹사이트 (검색·필터)
 4. Claude용 MCP 엔드포인트

@@ -18,15 +18,15 @@ RULES: list[tuple[str, str, str]] = [
     # ── 실제 공고가 아닌 것
     ("기타", "인재풀·비공고", r"talent\s*pool|인재\s*(풀|pool|등록|DB)|상시\s*지원서|coffee\s*chat|커피\s*챗|티타임|employee\s*referral|사내\s*추천"),
     # ── 개발 중 다른 분야와 헷갈리기 쉬운 것부터 (보안 연구원 ≠ AI 연구, NPU 컴파일러 ≠ 하드웨어)
-    ("개발", "보안", r"보안|security|pentest|모의\s*해킹|침해|\bCERT\b|red\s*(team|ops)|취약점|정보\s*보호|exploit|리버싱|역공학|멀웨어|malware|위협\s*분석|threat|\bCTI\b"),
+    ("개발", "보안", r"보안|security|pentest|모의\s*해킹|침해|\bCERT\b|red\s*(team|ops)|취약점|정보\s*보호|exploit|리버싱|역공학|멀웨어|malware|위협\s*분석|threat|\bCTI\b|data\s*protection|개인\s*정보"),
     ("개발", "임베디드·시스템SW", r"임베디드|embedded|firmware|펌웨어|compiler|컴파일러|kernel|커널|driver\s*(개발|engineer)|드라이버\s*개발|runtime|런타임|system\s*software|시스템\s*소프트웨어|\bSDK\b|\bBSP\b"),
     # ── 데이터·AI
-    ("데이터·AI", "데이터 엔지니어", r"data\s*engineer|데이터\s*엔지니어|데이터\s*플랫폼|data\s*platform|\bDBA\b"),
-    ("데이터·AI", "데이터 분석·사이언스", r"data\s*(analyst|scien|analytics)|데이터\s*(분석|사이언)|\bBI\b|analytics\s*engineer"),
+    ("데이터·AI", "데이터 엔지니어", r"data\s*engineer|data\s*pipeline|데이터\s*엔지니어|데이터\s*플랫폼|data\s*platform|\bDBA\b"),
+    ("데이터·AI", "데이터 분석·사이언스", r"data\s*(analyst|scien|analytics|&\s*analytics)|applied\s*scien|데이터\s*(분석|사이언)|\bBI\b|analytics\s*engineer"),
     ("데이터·AI", "AI 리서치", r"research\s*scientist|ai\s*research|ai\s*연구|딥러닝\s*연구|리서처|researcher"),
     ("데이터·AI", "ML·AI 엔지니어", r"machine\s*learning|\bML\b|mlops|머신\s*러닝|딥\s*러닝|\bAI\s*(엔지니어|engineer|개발)|\bLLM\b|inference|추론|경량화|model\s*optim|quantization|vision\s*ai|컴퓨터\s*비전|computer\s*vision|perception|자연어|\bNLP\b|\bDNN\b"),
     # ── 반도체·하드웨어 (Physical Design - Backend, NoC Design 같은 칩 설계 용어를 웹·디자인보다 먼저)
-    ("개발", "반도체·하드웨어", r"\bHW\b|\bRTL\b|\bFPGA\b|\bSoC\b|\bASIC\b|\bNPU\b|\bNoC\b|\bPCIe\b|\bDDR\b|\bSI/PI\b|반도체|하드웨어|hardware|회로|\bDV\b|design\s*(verification|validation)|physical\s*design|ip\s*design|subsystem|\bPCB\b|\bFAE\b|field\s*application|silicon|칩\s*설계|\bPHY\b|yield|foundry|파운드리"),
+    ("개발", "반도체·하드웨어", r"\bHW\b|\bRTL\b|\bFPGA\b|\bSoC\b|\bASIC\b|\bNPU\b|\bNoC\b|\bPCIe\b|\bDDR\b|\bSI/PI\b|반도체|하드웨어|hardware|회로|\bDV\b|design\s*(verification|validation)|physical\s*design|ip\s*design|subsystem|\bPCB\b|\bFAE\b|field\s*application|silicon|칩\s*설계|\bPHY\b|yield|foundry|파운드리|\brack\b|thermal|mechanical\s*engineer|power\s*engineer"),
     # ── 개발: 구체적인 것부터
     ("개발", "QA·테스트", r"\bQA\b|\bSQA\b|\bSDET\b|test\s*engineer|테스트\s*엔지니어|품질\s*보증|quality\s*engineer|software\s*quality"),
     ("개발", "모바일", r"\biOS\b|android|안드로이드|모바일\s*(앱|개발|엔지니어)|mobile\s*(engineer|developer)|flutter|react\s*native"),
@@ -36,26 +36,26 @@ RULES: list[tuple[str, str, str]] = [
     ("개발", "DevOps·인프라", r"devops|데브옵스|\bSRE\b|site\s*reliability|인프라|infra|cloud\s*(engineer|platform)|클라우드\s*엔지니어|네트워크\s*엔지니어|network\s*engineer|시스템\s*엔지니어|kubernetes|platform\s*engineer|플랫폼\s*엔지니어"),
     ("개발", "게임 클라이언트", r"\bunity\b|unreal|언리얼|유니티|클라이언트\s*(개발|프로그래머|엔지니어)|client\s*(developer|engineer|programmer)|게임\s*프로그래머"),
     # ── 기획 (레벨 디자인은 디자인보다 먼저)
-    ("기획·PM", "서비스·게임 기획", r"게임\s*기획|레벨\s*디자|game\s*director|게임\s*디렉터"),
+    ("기획·PM", "서비스·게임 기획", r"게임\s*기획|레벨\s*디자|(system|level|combat|game)\s*designer|game\s*director|게임\s*디렉터"),
     # ── 디자인
     ("디자인", "프로덕트 디자인", r"product\s*design|프로덕트\s*디자|UI\s*/?\s*UX|\bUX\b|\bUI\b\s*디자|서비스\s*디자|웹\s*디자|앱\s*디자"),
     ("디자인", "그래픽·브랜드·영상", r"graphic|그래픽|브랜드\s*디자|motion|모션|영상|video|애니메이|animat|일러스트|원화|\b[23]D\b|아트|\bart\b|디자이너|designer|디자인|design(?!\s*(engineer|verification|validation))"),
     # ── 기획·PM
-    ("기획·PM", "PM·PO", r"product\s*(manager|owner)|프로덕트\s*(매니저|오너)|\bP[MO]\b|\bTPM\b|project\s*manager|program\s*manager|프로젝트\s*매니저|제품\s*기획|product\s*development"),
+    ("기획·PM", "PM·PO", r"product\s*(manager|owner)|프로덕트\s*(매니저|오너)|\bP[MO]\b|\bTPM\b|project\s*manager|program\s*manager|(product|program|project)\s*management|프로젝트\s*매니저|제품\s*기획|product\s*development"),
     ("기획·PM", "서비스·게임 기획", r"서비스\s*기획|기획자|product\s*planner|planner|콘텐츠\s*기획|시스템\s*기획"),
     # ── 비즈니스 (팀 이름 'Growth실'에 끌려가지 않게 영업·사업을 마케팅보다 먼저)
     ("영업·사업", "영업·세일즈", r"sales|세일즈|영업|account\s*(manager|executive|management)|\bAE\b|key\s*account|고객\s*성공|customer\s*success|solutions?\s*architect|솔루션\s*아키텍트|consultant|컨설턴트|기술\s*영업"),
     ("영업·사업", "사업개발·전략", r"business\s*development|\bBD\b|사업\s*개발|신사업|사업\s*기획|사업\s*전략|전략\s*기획|경영\s*기획|제휴|corporate\s*development|business\s*analyst|strategy|strategic|파트너십|partnership|\bCoS\b|chief\s*of\s*staff|deployment\s*strategist"),
-    ("마케팅", "마케팅", r"마케터|마케팅|marketing|marketer|그로스|growth|\bCRM\b|브랜드\s*매니저|brand\s*manager|퍼포먼스|\bPR\b|홍보|커뮤니케이션|커뮤니티|community"),
+    ("마케팅", "마케팅", r"마케터|마케팅|marketing|marketer|그로스|growth|\bCRM\b|브랜드\s*매니저|brand\s*manager|퍼포먼스|\bPR\b|public\s*relations|brand\s*management|홍보|커뮤니케이션|커뮤니티|community"),
     ("MD·커머스", "MD·커머스", r"\bMD\b|머천다이|상품\s*기획|바이어|buyer|카테고리\s*매니저"),
-    ("경영지원", "재무·회계·법무", r"재무|회계|finance|accounting|FP&A|세무|\bIR\b|투자|법무|legal|compliance|컴플라이언스|\bAML\b|감사|audit|리스크|risk|변호사|counsel"),
-    ("경영지원", "인사·총무", r"\bHR\b|인사|채용\s*담당|리크루터|recruit|talent\s*acq|people|피플|총무|\bGA\b|admin|경영\s*지원|비서|assistant(?!\s*manager)|업무\s*(보조|지원)|헤드헌|compensation|payroll|급여"),
-    ("운영·CS", "운영·CS", r"\bCX\b|\bCS\b|고객\s*(지원|상담|경험)|상담|운영|operation|로컬라이|localiz|배차|모니터링|어드민|번역|통역|translat"),
+    ("경영지원", "재무·회계·법무", r"재무|회계|financ|accounting|FP&A|세무|\bIR\b|투자|investment|venture|법무|legal|compliance|컴플라이언스|\bAML\b|감사|audit|리스크|risk|변호사|counsel"),
+    ("경영지원", "인사·총무", r"\bHR\b|인사|채용\s*(담당|스크리닝)|노무|employee\s*relation|\bER\b|executive\s*assist|리크루터|recruit|talent\s*acq|people|피플|총무|\bGA\b|admin|경영\s*지원|비서|assistant(?!\s*manager)|업무\s*(보조|지원)|헤드헌|compensation|payroll|급여"),
+    ("운영·CS", "운영·CS", r"\bCX\b|\bCS\b|고객\s*(지원|상담|경험|이슈)|customer\s*service|supply\s*(chain|planning)|\bSCM\b|상담|운영|operation|로컬라이|localiz|배차|모니터링|어드민|번역|통역|translat"),
     ("콘텐츠", "콘텐츠·에디터", r"콘텐츠|컨텐츠|contents?|에디터|editor|작가|writer|크리에이터|creator|\bPD\b|웹툰|스토리"),
-    ("생산·현장", "생산·품질·안전", r"생산|제조|manufactur|품질\s*관리|quality|\bEHS\b|안전|보건|물류|logistics|센터|약사|driver|드라이버|현장|시공|인테리어|설비|구매|purchas|procurement|조달|\bFC\b|풀필먼트|fulfil"),
+    ("생산·현장", "생산·품질·안전", r"생산|제조|manufactur|품질\s*관리|quality|\bEHS\b|안전|safety|보건|물류|logistics|센터|약사|driver|드라이버|현장|시공|인테리어|설비|구매|purchas|procurement|조달|\bFC\b|풀필먼트|fulfil"),
     ("경영지원", "연구기획·과제관리", r"연구\s*기획|과제|국책|R&D\s*project|정산"),
     ("교육", "강사·코칭", r"강사|선생님|코칭|tutor|교사|튜터"),
-    ("영업·사업", "사업개발·전략", r"\bbusiness\b|\bbiz\b|사업"),
+    ("영업·사업", "사업개발·전략", r"\bbusiness\b|\bbiz\b|사업|\bplanning\b"),
     # ── 마지막: 개발 일반
     ("개발", "소프트웨어·R&D 일반", r"개발자|developer|engineer|엔지니어|programmer|프로그래머|소프트웨어|software|\bSW\b|개발|technical\s*staff|연구원|연구\s*요원|\bR&D\b"),
 ]
@@ -95,7 +95,7 @@ def classify_role(title: str, occupations: list[str], fields: list[str]) -> tupl
 
 
 def classify_level(title: str, careers: list[str], employments: list[str]) -> tuple[bool, int | None]:
-    entry = any(c in ("신입", "경력무관") for c in careers) or "인턴" in employments or bool(ENTRY_TITLE.search(title))
+    entry = any(c.startswith(("신입", "경력무관")) for c in careers) or "인턴" in employments or bool(ENTRY_TITLE.search(title))
     if any(c.startswith("경력 ~") for c in careers):  # "경력 ~2년" = 2년 이하 → 신입도 가능
         entry = True
     years = [int(m.group(1)) for c in careers if c.startswith("경력") and (m := YEARS.search(c))]

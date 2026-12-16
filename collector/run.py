@@ -22,7 +22,9 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
-from collector import greeting
+from collector import greenhouse, greeting, lever
+from collector.ats_common import SourceError
+from collector.models import Job
 from collector.classify import classify
 from survey.detect_ats import Fetcher
 
@@ -42,7 +44,7 @@ def load_state(path: Path) -> dict[str, dict]:
     return {r["key"]: r for r in json.loads(path.read_text(encoding="utf-8"))}
 
 
-def merge(prev: dict[str, dict], fetched: list[greeting.Job], ok_sites: set[str], today: str) -> dict[str, dict]:
+def merge(prev: dict[str, dict], fetched: list[Job], ok_sites: set[str], today: str) -> dict[str, dict]:
     state: dict[str, dict] = {}
     for job in fetched:
         old = prev.get(job.key)
@@ -75,12 +77,14 @@ def add_classification(state: dict[str, dict]) -> None:
 def write_outputs(state: dict[str, dict], prev: dict[str, dict], status: list[dict], out: Path, today: str) -> None:
     out.mkdir(parents=True, exist_ok=True)
     add_classification(state)
+    for rec in state.values():
+        rec.setdefault("korea", True)  # korea 필드가 생기기 전 기록 (그리팅, 전부 국내)
     records = sorted(state.values(), key=lambda r: (r["company"], r["title"]))
     (out / "jobs.json").write_text(json.dumps(records, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     open_jobs = [r for r in records if not r["closed_at"]]
-    cols = ["company", "title", "job_group", "job_role", "entry_ok", "min_years", "careers", "employments",
-            "locations", "remote", "open_date", "due_date", "first_seen", "url", "fields", "occupations"]
+    cols = ["company", "title", "korea", "job_group", "job_role", "entry_ok", "min_years", "careers", "employments",
+            "locations", "remote", "open_date", "due_date", "first_seen", "url", "fields", "occupations", "source"]
     with (out / "jobs.csv").open("w", newline="", encoding="utf-8-sig") as f:
         w = csv.writer(f)
         w.writerow(cols)
@@ -90,10 +94,12 @@ def write_outputs(state: dict[str, dict], prev: dict[str, dict], status: list[di
     new = [r for r in open_jobs if r["key"] not in prev]
     closed = [r for r in records if r["closed_at"] == today]
     failed = [s for s in status if not s["ok"]]
+    korea_jobs = [r for r in open_jobs if r["korea"]]
     lines = [
         f"# 수집 리포트 ({today})",
         "",
-        f"- 진행 중 공고: **{len(open_jobs)}건** / 회사 {len({r['company'] for r in open_jobs})}곳",
+        f"- 진행 중 공고: **{len(open_jobs)}건** (국내 {len(korea_jobs)} · 해외 {len(open_jobs) - len(korea_jobs)})"
+        f" / 회사 {len({r['company'] for r in open_jobs})}곳",
         f"- 오늘 새로 뜬 공고: **{len(new)}건**",
         f"- 오늘 마감된 공고: {len(closed)}건",
         f"- 수집 실패 사이트: {len(failed)}곳",
@@ -102,21 +108,44 @@ def write_outputs(state: dict[str, dict], prev: dict[str, dict], status: list[di
     if prev:  # 첫 실행이면 전부 '새 공고'라 목록은 생략
         lines += ["## 새로 뜬 공고", ""]
         lines += [
-            f"- **{r['company']}** [{r['title']}]({r['url']}) · {r['job_role']} · {' / '.join(r['careers'])} · {' / '.join(r['locations'])}"
+            f"- {'' if r['korea'] else '🌏 '}**{r['company']}** [{r['title']}]({r['url']}) · {r['job_role']} · {' / '.join(r['careers'])} · {' / '.join(r['locations'])}"
             for r in new
         ] or ["- 없음"]
         lines += ["", "## 마감된 공고", ""]
         lines += [f"- {r['company']} {r['title']}" for r in closed] or ["- 없음"]
-    lines += ["", "## 직무별 공고 수", "", "| 직군 | 직무 | 공고 | 신입 가능 |", "|---|---|---:|---:|"]
+    lines += ["", "## 직무별 공고 수 (국내 근무만)", "", "| 직군 | 직무 | 공고 | 신입 가능 |", "|---|---|---:|---:|"]
     roles: dict[tuple[str, str], list[dict]] = {}
-    for r in open_jobs:
+    for r in korea_jobs:
         roles.setdefault((r["job_group"], r["job_role"]), []).append(r)
     for (g, role), rs in sorted(roles.items(), key=lambda kv: (kv[0][0] == "기타", kv[0][0], -len(kv[1]))):
         lines.append(f"| {g} | {role} | {len(rs)} | {sum(r['entry_ok'] for r in rs)} |")
-    lines += ["", "## 사이트별 현황", "", "| 회사 | 공고 수 | 상태 |", "|---|---:|---|"]
+    lines += ["", "## 사이트별 현황", "", "| 회사 | 출처 | 공고 수 | 국내 | 상태 |", "|---|---|---:|---:|---|"]
     for s in sorted(status, key=lambda s: (-s["count"], s["company"])):
-        lines.append(f"| [{s['company']}]({s['site']}) | {s['count']} | {'정상' if s['ok'] else '실패: ' + s['error']} |")
+        lines.append(f"| [{s['company']}]({s['site']}) | {s['source']} | {s['count']} | {s['korea_count']} | {'정상' if s['ok'] else '실패: ' + s['error']} |")
     (out / "REPORT.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def load_sources(config: dict) -> list[dict]:
+    """sources.yaml 을 (source, company, site, id) 목록으로 펼친다. site는 마감 판정 기준이 된다."""
+    out = []
+    for s in config.get("greeting") or []:
+        out.append({"source": "greeting", "company": s["company"], "site": s["site"].rstrip("/"), "id": s["site"].rstrip("/")})
+    for s in config.get("greenhouse") or []:
+        out.append({"source": "greenhouse", "company": s["company"], "site": f"https://boards.greenhouse.io/{s['token']}", "id": s["token"]})
+    for s in config.get("lever") or []:
+        out.append({"source": "lever", "company": s["company"], "site": f"https://jobs.lever.co/{s['slug']}", "id": s["slug"]})
+    return out
+
+
+def collect_one(s: dict, fetcher, st: dict) -> list[Job]:
+    if s["source"] == "greeting":
+        jobs, st["workspace"] = greeting.collect(s["id"], s["company"], fetcher)
+        return jobs
+    if s["source"] == "greenhouse":
+        return greenhouse.collect(s["id"], s["company"], fetcher)
+    if s["source"] == "lever":
+        return lever.collect(s["id"], s["company"], fetcher)
+    raise SourceError(f"모르는 소스: {s['source']}")
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -127,20 +156,23 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--only", help="회사 이름에 이 문자열이 들어간 곳만 (디버깅용)")
     args = ap.parse_args(argv)
 
-    sites = yaml.safe_load(Path(args.sources).read_text(encoding="utf-8"))["greeting"]
+    config = yaml.safe_load(Path(args.sources).read_text(encoding="utf-8"))
+    sites = load_sources(config)
     if args.only:
         sites = [s for s in sites if args.only in s["company"]]
     fetcher = Fetcher(USER_AGENT, UA_TOKEN)
     today = today_kst()
 
-    def run(s: dict) -> tuple[dict, list[greeting.Job]]:
-        site = s["site"].rstrip("/")
+    def run(s: dict) -> tuple[dict, list[Job]]:
+        st = {"source": s["source"], "company": s["company"], "site": s["site"], "ok": True, "error": "", "workspace": ""}
         try:
-            jobs, workspace = greeting.collect(site, s["company"], fetcher)
-            st = {"company": s["company"], "site": site, "ok": True, "count": len(jobs), "error": "", "workspace": workspace}
-        except greeting.NotGreetingSite as e:
-            jobs, st = [], {"company": s["company"], "site": site, "ok": False, "count": 0, "error": str(e), "workspace": ""}
-        print(f"{'ok' if st['ok'] else 'FAIL':>4} {st['count']:>4}  {s['company']}  {st['error']}", file=sys.stderr, flush=True)
+            jobs = collect_one(s, fetcher, st)
+        except (greeting.NotGreetingSite, SourceError) as e:
+            jobs, st["ok"], st["error"] = [], False, str(e)
+        st["count"] = len(jobs)
+        st["korea_count"] = sum(j.korea for j in jobs)
+        print(f"{'ok' if st['ok'] else 'FAIL':>4} {st['count']:>4}  {s['source']:<10} {s['company']}  {st['error']}",
+              file=sys.stderr, flush=True)
         return st, jobs
 
     with ThreadPoolExecutor(max_workers=args.workers) as pool:

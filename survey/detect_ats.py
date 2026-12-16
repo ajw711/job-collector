@@ -231,7 +231,7 @@ class Fetcher:
                 self._robots[origin] = rp
         return rp is None or rp.can_fetch(self.ua_token, url)
 
-    def get(self, url: str) -> Page:
+    def get(self, url: str, max_bytes: int = MAX_BYTES) -> Page:
         page = Page(url)
         if not self.allowed(url):
             page.error = "robots"
@@ -242,7 +242,7 @@ class Fetcher:
             page.final_url = r.url
             ctype = r.headers.get("content-type", "")
             if "html" in ctype or "json" in ctype or not ctype:
-                page.html = r.raw.read(MAX_BYTES, decode_content=True).decode(r.encoding or "utf-8", "replace")
+                page.html = r.raw.read(max_bytes, decode_content=True).decode(r.encoding or "utf-8", "replace")
             r.close()
         except requests.RequestException as e:
             page.error = type(e).__name__

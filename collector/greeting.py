@@ -11,7 +11,7 @@ from __future__ import annotations
 
 import json
 import re
-from dataclasses import dataclass, field
+from collector.models import Job, is_korea, uniq as _uniq
 
 ROOT_PATHS = ("/", "/ko/home", "/ko", "/ko/career", "/ko/intro")
 NEXT_DATA = re.compile(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', re.S)
@@ -36,35 +36,6 @@ class NotGreetingSite(Exception):
     """그리팅 사이트가 아니거나 구조가 바뀌어 공고 목록을 못 찾음."""
 
 
-@dataclass
-class Job:
-    source: str
-    site: str  # 채용 사이트 기준 주소 (예: https://kurly.career.greetinghr.com)
-    company: str
-    external_id: str
-    title: str
-    url: str
-    fields: list[str] = field(default_factory=list)  # 직군 (테크, 마케팅 …)
-    occupations: list[str] = field(default_factory=list)  # 직무 (백엔드, MD …)
-    careers: list[str] = field(default_factory=list)  # 신입 / 경력 3년+ / 경력무관
-    employments: list[str] = field(default_factory=list)  # 정규직 / 계약직 / 인턴
-    locations: list[str] = field(default_factory=list)
-    remote: bool = False
-    division: str = ""
-    open_date: str = ""
-    due_date: str = ""  # 비어 있으면 상시채용 또는 채용 시 마감
-
-    @property
-    def key(self) -> str:
-        return f"{self.source}:{self.site}:{self.external_id}"
-
-
-def _uniq(values) -> list[str]:
-    out: list[str] = []
-    for v in values:
-        if v and v not in out:
-            out.append(v)
-    return out
 
 
 def career_label(c: dict | None) -> str:
@@ -111,6 +82,7 @@ def normalize(opening: dict, site: str, company: str) -> Job:
     positions = ((opening.get("openingJobPosition") or {}).get("openingJobPositions")) or []
     places = [p.get("workspacePlace") or {} for p in positions]
     oid = str(opening["openingId"])
+    locations = _uniq(pl.get("location") or pl.get("place") for pl in places)
     return Job(
         source="greeting",
         site=site,
@@ -128,11 +100,12 @@ def normalize(opening: dict, site: str, company: str) -> Job:
             EMPLOYMENT_LABELS.get(t, t)
             for t in ((p.get("jobPositionEmployment") or {}).get("employmentType") for p in positions)
         ),
-        locations=_uniq(pl.get("location") or pl.get("place") for pl in places),
+        locations=locations,
         remote=any(pl.get("workFromHome") for pl in places),
         division=(opening.get("workspaceDivision") or {}).get("division") or "",
         open_date=(opening.get("openDate") or "")[:10],
         due_date=(opening.get("dueDate") or "")[:10],
+        korea=is_korea(locations),
     )
 
 

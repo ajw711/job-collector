@@ -38,6 +38,15 @@ from collector.classify import classify, classify_level, classify_role
         ("리테일 LM - 임대대행 / MD기획 (신입/경력)", "MD·커머스", "MD·커머스"),  # 한글에 붙은 MD
         ("물류센터 자동화 설비 구축 Project Assistant Manager (계약직)", "생산·현장", "생산·품질·안전"),  # Assistant Manager는 직급
         ("[인재풀] 핀다의 다음 여정에 미리 합류하세요", "기타", "인재풀·비공고"),  # 꼬리표에만 정보
+        # Greenhouse·Lever (영문 직함)
+        ("Director, Product Management (Catalog)", "기획·PM", "PM·PO"),
+        ("Senior Principal/Director, Public Relations - Coupang Play", "마케팅", "마케팅"),
+        ("[Palworld Mobile] System Designer (3년 이상)", "기획·PM", "서비스·게임 기획"),  # 게임 시스템 기획 ≠ 디자인
+        ("Senior/Staff Applied Scientist", "데이터·AI", "데이터 분석·사이언스"),
+        ("Rack System Architect", "개발", "반도체·하드웨어"),
+        ("[쿠팡] 노무관리 담당자/ER Specialist", "경영지원", "인사·총무"),
+        ("Director, Supply Chain Management (Global SCM)", "운영·CS", "운영·CS"),
+        ("Director, Financial Planning & Analysis", "경영지원", "재무·회계·법무"),
     ],
 )
 def test_roles(title, group, role):
@@ -61,6 +70,8 @@ def test_falls_back_to_occupation_then_field():
         ("콘텐츠 디자이너", ["경력 ~2년"], ["계약직"], (True, 0)),  # 2년 이하
         ("PM", ["경력"], ["정규직"], (False, None)),
         ("PM", [], [], (False, None)),
+        ("Software Engineer", ["경력 5년+ (본문)"], [], (False, 5)),  # 본문에서 추정한 연차
+        ("Software Engineer", ["신입 가능 (본문)", "경력 2년+ (본문)"], [], (True, 0)),
     ],
 )
 def test_level(title, careers, employments, expected):
