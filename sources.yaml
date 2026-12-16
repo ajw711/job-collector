@@ -61,6 +61,7 @@ greeting:
   - {company: 크몽, site: "https://kmong.career.greetinghr.com"}
   - {company: 스마트스코어, site: "https://smartscore.career.greetinghr.com"}
   - {company: 짐싸, site: "https://zimssa.career.greetinghr.com"}
+  - {company: 현대오토에버, site: "https://career.hyundai-autoever.com"}  # 그리팅 전용 도메인
 
 # greenhouse: Greenhouse 채용 게시판. token은 boards.greenhouse.io/{token} 의 마지막 부분.
 # 해외 법인 공고가 섞여 있어도 그대로 모으고, 근무지로 국내 여부(korea)를 표시한다.
@@ -80,7 +81,7 @@ lever:
 
 # ninehire: 나인하이어 채용 사이트. site는 '{회사}.ninehire.site' 또는 회사 전용 도메인.
 # list_path: 공고 목록이 있는 페이지 (기본 "/"). 나머지 공고는 sitemap → 상세 페이지로 채운다.
-# 제외: 티빙 전용 도메인(team.tving.com)은 노션으로 옮겨 감, 잡코리아는 나인하이어 링크만 있었음
+# 제외: 티빙은 CJ 그룹 채용 포털(portal: cj)에 더 많은 공고가 있어 거기서 수집, 잡코리아는 나인하이어 링크만 있었음
 ninehire:
   - {company: 클로봇, site: "https://clobotroas-recruit.com", list_path: /recruit}
   - {company: 엔픽셀, site: "https://recruit.npixel.co.kr", list_path: /recruit}
@@ -94,4 +95,14 @@ ninehire:
   - {company: 티맥스소프트, site: "https://3nfm2i2z.ninehire.site"}
   - {company: 세탁특공대(워시스왓), site: "https://washswat.ninehire.site"}
   - {company: 비즈니스캔버스, site: "https://businesscanvas.ninehire.site"}
-  - {company: 티빙, site: "https://tving.ninehire.site"}
+
+# portal: 대기업 그룹(회사) 직영 채용 포털. kind별 수집 방식은 collector/portals.py.
+# 공고의 회사 이름은 계열사 이름(예: SK주식회사(AX), CJ올리브네트웍스)으로 저장된다.
+# 제외: LG(careers.lg.com)는 Cloudflare 봇 확인, 롯데(recruit.lotte.co.kr)는 봇 차단 토큰이 있어 수집하지 않음
+portal:
+  - {company: SK그룹, kind: sk, site: "https://www.skcareers.com"}
+  - {company: KT그룹, kind: kt, site: "https://recruit.kt.com"}
+  - {company: 삼성그룹, kind: samsung, site: "https://www.samsungcareers.com"}
+  - {company: CJ그룹, kind: cj, site: "https://recruit.cj.net"}
+  - {company: 네이버, kind: naver, site: "https://recruit.navercorp.com"}
+  - {company: 카카오, kind: kakao, site: "https://careers.kakao.com", skip_companies: [카카오모빌리티, 카카오엔터프라이즈]}  # 둘은 그리팅으로 수집

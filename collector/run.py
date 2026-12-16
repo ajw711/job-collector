@@ -22,7 +22,7 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
-from collector import greenhouse, greeting, lever, ninehire
+from collector import greenhouse, greeting, lever, ninehire, portals
 from collector.ats_common import SourceError
 from collector.models import Job
 from collector.classify import classify
@@ -148,6 +148,9 @@ def load_sources(config: dict) -> list[dict]:
         out.append({"source": "ninehire", "company": s["company"], "site": site, "id": site, "list_path": s.get("list_path", "/")})
     for s in config.get("lever") or []:
         out.append({"source": "lever", "company": s["company"], "site": f"https://jobs.lever.co/{s['slug']}", "id": s["slug"]})
+    for s in config.get("portal") or []:
+        out.append({"source": "portal", "company": s["company"], "site": s["site"].rstrip("/"), "id": s["kind"],
+                    "skip_companies": s.get("skip_companies") or []})
     return out
 
 
@@ -163,6 +166,8 @@ def collect_one(s: dict, fetcher, st: dict, known: dict[str, dict] | None = None
         return jobs
     if s["source"] == "lever":
         return lever.collect(s["id"], s["company"], fetcher)
+    if s["source"] == "portal":
+        return portals.collect(s["id"], s["site"], fetcher, s.get("skip_companies") or ())
     raise SourceError(f"모르는 소스: {s['source']}")
 
 

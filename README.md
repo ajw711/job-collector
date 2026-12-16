@@ -10,7 +10,7 @@
 - 진행 중 공고 표: [`data/jobs.csv`](data/jobs.csv)
 - 전체 상태 (처음 본 날, 마감일 포함): `data/jobs.json`
 
-수집 대상은 [`sources.yaml`](sources.yaml)에 있다. 지금은 **그리팅**, **나인하이어**, **Greenhouse**, **Lever**를 수집한다.
+수집 대상은 [`sources.yaml`](sources.yaml)에 있다. 지금은 **그리팅**, **나인하이어**, **Greenhouse**, **Lever**와 **대기업 그룹 채용 포털**(SK·KT·삼성·CJ·네이버·카카오)을 수집한다.
 
 - `korea` 열: 국내 근무 공고면 `True`. 쿠팡·몰로코처럼 해외 법인 공고가 섞인 회사가 있어서
   전부 모으되 근무지로 구분한다. 리포트의 직무별 표는 국내 공고만 센다.
@@ -44,6 +44,26 @@ collector/run.py         수집 실행, 어제 상태와 비교(새 공고/마�
 그래서 sitemap.xml에서 진행 중 공고 주소를 전부 얻고, 목록 첫 페이지에 없는 공고만 상세 페이지
 (`/job_posting/{id}`)를 1초 간격으로 읽는다. 상세 페이지에도 같은 구조화된 값이 있다.
 비활성(`jobPostingIsActive: false`)·`disabled` 공고는 뺀다. 본문은 저장하지 않는다.
+
+### 대기업 그룹 채용 포털 수집 방식
+
+그룹이 직접 운영하는 채용 사이트는 계열사 공고를 한곳에 모은다. 각 사이트가 화면을 그릴 때 부르는
+목록 요청을 그대로 1~3번 보내 진행 중 공고 전체를 받는다 (`collector/portals.py`, robots.txt 허용 범위).
+공고의 회사 이름은 계열사 이름(SK주식회사(AX), CJ올리브네트웍스, kt ds …)이고, 본문은 읽지 않는다.
+
+| 포털 | 요청 | 비고 |
+|---|---|---|
+| SK `skcareers.com` | `POST /Recruit/GetRecruitList` | `jobRole=0`이 있어야 함 |
+| KT `recruit.kt.com` | `GET /api/recruit?isInProgress=true` | 지원은 recruiter.co.kr로 연결 |
+| 삼성 `samsungcareers.com` | `POST /hr/list.data` (HTML 조각) | |
+| CJ `recruit.cj.net` | `POST …/searchNewGonggoList.fo` | `zz_close_yn=Y` 제외 |
+| 네이버 `recruit.navercorp.com` | `GET /rcrt/loadJobList.do` 10건씩 | 웹툰·클라우드·스노우 포함 |
+| 카카오 `careers.kakao.com` | `GET /public/api/job-list?company=ALL` | 그리팅으로 모으는 계열사는 `skip_companies`로 뺌 |
+
+- 마감일이 지난 공고는 포털이 진행 중으로 내려줘도 뺀다.
+- 현대오토에버는 그리팅 전용 도메인이라 그리팅 수집기로 모은다.
+- **수집하지 않는 곳**: LG(Cloudflare 봇 확인), 롯데(봇 차단 토큰) — 차단을 우회하지 않는다.
+  한화(별도 API 서버·대기열)와 신세계(요청 토큰)는 아직 안 붙였다. 포스코는 채용 사이트 접속이 안 됐다.
 
 ### Greenhouse·Lever 수집 방식
 

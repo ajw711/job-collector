@@ -1,0 +1,271 @@
+"""대기업 그룹 통합 채용 포털 수집기.
+
+SK·KT·삼성·CJ·네이버·카카오는 그룹(또는 회사)이 직접 운영하는 채용 사이트에 계열사 공고를 모아 둔다.
+각 사이트가 화면에 목록을 그릴 때 부르는 목록 요청 한두 번으로 진행 중 공고를 모두 받는다.
+상세 페이지(본문)는 읽지 않고 저장하지도 않는다. 회사 이름은 공고마다 계열사 이름을 쓴다.
+
+포털마다 함수 하나: (사이트 주소, fetcher) → Job 목록. 하나라도 실패하면 SourceError로 사이트 전체를 실패 처리해
+기존 공고가 잘못 마감되지 않게 한다.
+"""
+from __future__ import annotations
+
+import html as htmllib
+import json
+import re
+from datetime import datetime, timedelta, timezone
+
+from bs4 import BeautifulSoup
+
+from collector.ats_common import API_MAX_BYTES, SourceError, employment_label, get_json
+from collector.experience import infer_careers
+from collector.models import Job, is_korea, uniq
+
+KST = timezone(timedelta(hours=9))
+MAX_PAGES = 30  # 목록 쪽수 상한 (무한 반복 방지)
+
+
+def _json(page) -> dict | list:
+    if page.error == "robots":
+        raise SourceError("robots.txt가 수집을 막음")
+    if not page.ok:
+        raise SourceError(f"접속 실패({page.status or page.error})")
+    try:
+        return json.loads(page.html)
+    except ValueError as e:
+        raise SourceError(f"JSON 아님: {page.html[:80]!r}") from e
+
+
+def ymd(text: str | None) -> str:
+    """'2026년 12월 03일(목)', '2026.12.03', '20261203', '2026-12-03 00:00' → '2026-12-03'."""
+    m = re.search(r"(\d{4})\D{0,3}(\d{1,2})\D{0,3}(\d{1,2})", text or "")
+    return f"{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}" if m else ""
+
+
+def ms_date(ms) -> str:
+    return datetime.fromtimestamp(ms / 1000, KST).strftime("%Y-%m-%d") if isinstance(ms, (int, float)) else ""
+
+
+def career_labels(kind: str, title: str = "") -> list[str]:
+    """포털의 '신입/경력/무관' 구분 + 제목의 연차를 라벨로."""
+    k = (kind or "").replace(" ", "")
+    out: list[str] = []
+    if "무관" in k:
+        out.append("경력무관")
+    else:
+        if "신입" in k or "인턴" in k:
+            out.append("신입")
+        if "경력" in k:
+            out.append("경력")
+    for label in infer_careers(title, ""):
+        if label.startswith("경력") and "경력" in out:
+            out[out.index("경력")] = label.replace(" (본문)", " (제목)")
+        elif label.startswith("경력") and not out:
+            out.append(label.replace(" (본문)", " (제목)"))
+    return out
+
+
+def _job(source: str, site: str, **kw) -> Job:
+    kw["title"] = re.sub(r"\s+", " ", htmllib.unescape(re.sub(r"<br\s*/?>", " ", kw.get("title") or "", flags=re.I))).strip()
+    kw.setdefault("korea", is_korea(kw.get("locations") or []))
+    return Job(source=source, site=site, **kw)
+
+
+# ── SK (skcareers.com): POST /Recruit/GetRecruitList 한 번에 전체
+def collect_sk(site: str, fetcher) -> list[Job]:
+    form = {"sort": "2", "searchText": "", "corpCode": "", "jobRole": "0", "recruitType": "", "workingType": "", "workingRegion": ""}
+    data = _json(fetcher.post(f"{site}/Recruit/GetRecruitList", form, {"X-Requested-With": "XMLHttpRequest"}, API_MAX_BYTES))
+    if not isinstance(data, dict) or not data.get("success"):
+        raise SourceError("목록 응답이 success가 아님")
+    jobs = []
+    for d in data.get("list") or []:
+        if (d.get("remainDay") or 0) < 0:
+            continue
+        title = d.get("title") or ""
+        jobs.append(_job(
+            "portal", site,
+            company=(d.get("corpName") or "SK").strip(), external_id=str(d["noticeID"]), title=title,
+            url=f"{site}/Recruit/Detail/{d['noticeID']}",
+            occupations=uniq([d.get("jobRole")]),
+            careers=career_labels(d.get("recruitType") or "", title),
+            employments=uniq([employment_label(d.get("workingType") or "")]),
+            locations=uniq([d.get("workingArea")]),
+            open_date=ymd(d.get("start")), due_date=ymd(d.get("end")),
+        ))
+    if len(jobs) == 0 and data.get("totalCount"):
+        raise SourceError("목록 수와 공고 수가 다름")
+    return jobs
+
+
+# ── KT (recruit.kt.com): GET /api/recruit 쪽 단위 JSON
+def collect_kt(site: str, fetcher) -> list[Job]:
+    jobs = []
+    for n in range(1, MAX_PAGES + 1):
+        data = get_json(fetcher, f"{site}/api/recruit?currentPage={n}&pageSize=100&isInProgress=true&isContainsContents=false")
+        if not isinstance(data, dict) or not data.get("isSuccess"):
+            raise SourceError("목록 응답이 isSuccess가 아님")
+        rows = data.get("data") or []
+        for d in rows:
+            if not d.get("isInProgress", True):
+                continue
+            title = d.get("recruitNoticeName") or d.get("title") or ""
+            kind = d.get("recruitClassName") or ""
+            jobs.append(_job(
+                "portal", site,
+                company=(d.get("company") or "KT").strip(), external_id=str(d["recruitNoticeSn"]), title=title,
+                url=d.get("recruitNoticeUrl") or site,
+                fields=uniq([d.get("recruitTypeName")]),
+                occupations=uniq(s.get("recruitSectorName") for s in (d.get("recruitSectorList") or [])[:8]),
+                careers=career_labels(kind, title),
+                employments=uniq([employment_label(kind)]) if re.search("계약|인턴", kind) else [],
+                open_date=ymd(d.get("receiveStartDatetime")), due_date=ymd(d.get("receiveEndDatetime")),
+            ))
+        if len(rows) < 100:
+            return jobs
+    raise SourceError("쪽수가 너무 많음")
+
+
+# ── 삼성 (samsungcareers.com): POST /hr/list.data → HTML 조각
+def collect_samsung(site: str, fetcher) -> list[Job]:
+    jobs: list[Job] = []
+    for n in range(1, MAX_PAGES + 1):
+        form = {"currentPageNo": str(n), "intNo": "0", "strVal": "", "strTxt": "", "strKey": "", "strCompany": "",
+                "strType": "", "strOrderBy": "", "strEntity": ""}
+        page = fetcher.post(f"{site}/hr/list.data", form)
+        if page.error == "robots":
+            raise SourceError("robots.txt가 수집을 막음")
+        if not page.ok:
+            raise SourceError(f"접속 실패({page.status or page.error})")
+        soup = BeautifulSoup(page.html, "html.parser")
+        cnt = soup.select_one(".divCnt")
+        if cnt is None:
+            raise SourceError("목록 형식이 바뀜 (divCnt 없음)")
+        for li in soup.select("li"):
+            a = li.select_one("a[data-value]")
+            if not a:
+                continue
+            no = a["data-value"].replace(",", "")
+            title = a.select_one(".title").get_text(" ", strip=True)
+            info = [s.get_text(" ", strip=True) for s in a.select(".info span")]
+            period = a.select_one(".period")
+            start, _, end = (period.get_text(" ", strip=True) if period else "").partition("~")
+            jobs.append(_job(
+                "portal", site,
+                company=a.select_one(".company").get_text(" ", strip=True), external_id=no, title=title,
+                url=f"{site}/hr/?no={no}",
+                occupations=uniq(f.get_text(" ", strip=True) for f in li.select(".flagWrap .flag.grey"))[:8],
+                careers=career_labels(info[0] if info else "", title),
+                employments=["인턴"] if info and "인턴" in info[0] else [],
+                open_date=ymd(start), due_date=ymd(end),
+            ))
+        if n >= int(cnt.get("data-max") or 1):
+            return jobs
+    raise SourceError("쪽수가 너무 많음")
+
+
+# ── CJ (recruit.cj.net): POST searchNewGonggoList.fo 한 번에 전체
+CJ_TARGET = {"A": "신입", "B": "경력", "C": "인턴", "E": "신입 경력"}
+
+
+def collect_cj(site: str, fetcher) -> list[Job]:
+    data = _json(fetcher.post(f"{site}/recruit/ko/recruit/recruit/searchNewGonggoList.fo", {}, {"X-Requested-With": "XMLHttpRequest"},
+                              API_MAX_BYTES))
+    rows = data.get("ds_newRecruitList") if isinstance(data, dict) else None
+    if rows is None:
+        raise SourceError("ds_newRecruitList 없음")
+    jobs = []
+    for d in rows:
+        if d.get("zz_close_yn") == "Y":
+            continue
+        title = d.get("zz_title") or ""
+        kind = CJ_TARGET.get(d.get("zz_target_1") or "", "")
+        loc = d.get("location_cd_nm") or ""
+        jobs.append(_job(
+            "portal", site,
+            company=(d.get("compnm") or "CJ").strip(), external_id=str(d["zz_jo_num"]), title=title,
+            url=f"{site}/recruit/ko/recruit/recruit/detail.fo?zz_jo_num={d['zz_jo_num']}",
+            occupations=uniq([d.get("job_cd_nm")]) if d.get("job_cd_nm") not in ("직군별", "Specialist") else [],
+            careers=career_labels(kind, title),
+            employments=["인턴"] if kind == "인턴" else (["계약직"] if "계약직" in title else []),
+            locations=[loc] if loc and loc not in ("지역별", "전국") else [],
+            open_date=d.get("zz_str_dt_str", "").replace(".", "-") or ms_date(d.get("zz_str_dt")),
+            due_date="" if d.get("zz_till_hire") == "Y" else ymd(d.get("zz_end_dt_str")),
+        ))
+    return jobs
+
+
+# ── 네이버 (recruit.navercorp.com): GET /rcrt/loadJobList.do 10건씩
+def collect_naver(site: str, fetcher) -> list[Job]:
+    jobs: list[Job] = []
+    total = None
+    for n in range(MAX_PAGES):
+        data = get_json(fetcher, f"{site}/rcrt/loadJobList.do?firstIndex={n * 10}")
+        rows = data.get("list") if isinstance(data, dict) else None
+        if rows is None:
+            raise SourceError("list 없음")
+        total = data.get("totalSize", total)
+        for d in rows:
+            title = d.get("annoSubject") or ""
+            jobs.append(_job(
+                "portal", site,
+                company=(d.get("sysCompanyCdNm") or "NAVER").strip(), external_id=str(d["annoId"]), title=title,
+                url=d.get("jobDetailLink") or f"{site}/rcrt/view.do?annoId={d['annoId']}",
+                fields=uniq([d.get("classCdNm")]), occupations=uniq([d.get("subJobCdNm")]),
+                careers=career_labels(d.get("entTypeCdNm") or "", title),
+                employments=uniq([employment_label(d.get("empTypeCdNm") or "")]),
+                open_date=ymd(d.get("staYmd")), due_date=ymd(d.get("endYmd")),
+            ))
+        if not rows or (total is not None and len(jobs) >= total):
+            return jobs
+    raise SourceError("쪽수가 너무 많음")
+
+
+# ── 카카오 (careers.kakao.com): GET /public/api/job-list?company=ALL 쪽 단위
+def collect_kakao(site: str, fetcher) -> list[Job]:
+    jobs: list[Job] = []
+    for n in range(1, MAX_PAGES + 1):
+        data = get_json(fetcher, f"{site}/public/api/job-list?company=ALL&page={n}")
+        rows = data.get("jobList") if isinstance(data, dict) else None
+        if rows is None:
+            raise SourceError("jobList 없음")
+        for d in rows:
+            if d.get("closeFlag") or d.get("privateFlag"):
+                continue
+            title = d.get("jobOfferTitle") or ""
+            loc = d.get("locationName") or ""
+            jobs.append(_job(
+                "portal", site,
+                company=(d.get("companyName") or "카카오").strip(), external_id=str(d["realId"]), title=title,
+                url=f"{site}/jobs/{d['realId']}",
+                fields=uniq([d.get("jobTypeName")]),
+                occupations=uniq(s.get("skillSetName") for s in d.get("skillSetList") or []),
+                careers=career_labels("신입" if "신입" in title else ("경력" if "경력" in title else ""), title),
+                employments=uniq([employment_label(d.get("employeeTypeName") or "")]),
+                locations=[loc] if loc else [],
+                open_date=(d.get("regDate") or "")[:10], due_date=(d.get("endDate") or "")[:10],
+            ))
+        if n >= int(data.get("totalPage") or 1):
+            return jobs
+    raise SourceError("쪽수가 너무 많음")
+
+
+COLLECTORS = {
+    "sk": collect_sk,
+    "kt": collect_kt,
+    "samsung": collect_samsung,
+    "cj": collect_cj,
+    "naver": collect_naver,
+    "kakao": collect_kakao,
+}
+
+
+def collect(kind: str, site: str, fetcher, skip_companies=(), today: str | None = None) -> list[Job]:
+    """skip_companies: 다른 소스(그리팅 등)로 이미 모으는 계열사. 같은 공고가 두 번 나오지 않게 뺀다.
+    마감일이 지난 공고는 포털이 '진행 중'으로 내려줘도 뺀다 (KT처럼 채용 시 마감 공고가 오래 남는 곳이 있음)."""
+    if kind not in COLLECTORS:
+        raise SourceError(f"모르는 포털: {kind}")
+    today = today or datetime.now(KST).strftime("%Y-%m-%d")
+    skip = {c.replace(" ", "").lower() for c in skip_companies}
+    return [
+        j for j in COLLECTORS[kind](site.rstrip("/"), fetcher)
+        if j.company.replace(" ", "").lower() not in skip and not (j.due_date and j.due_date < today)
+    ]
