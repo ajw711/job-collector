@@ -1,0 +1,110 @@
+"""그리팅 파서와 상태 병합 테스트 (네트워크 없음, 가짜 데이터)."""
+import json
+
+import pytest
+
+from collector import greeting
+from collector.run import merge
+
+SITE = "https://acme.career.greetinghr.com"
+
+
+def opening(oid, title, career=None, employment="FULL_TIME_WORKER", place=None, due=None):
+    return {
+        "openingId": oid,
+        "title": title,
+        "openDate": "2026-12-01T00:00:00Z",
+        "dueDate": due,
+        "workspaceDivision": {"division": "일반"},
+        "openingJobPosition": {
+            "openingJobPositions": [
+                {
+                    "workspaceField": {"field": "테크"},
+                    "workspaceOccupation": {"occupation": "백엔드"},
+                    "workspaceJob": None,
+                    "workspacePlace": place or {"location": "역삼", "workFromHome": False},
+                    "jobPositionCareer": career or {"careerType": "EXPERIENCED", "careerFrom": 3, "careerTo": None},
+                    "jobPositionEmployment": {"employmentType": employment},
+                }
+            ]
+        },
+    }
+
+
+def page(openings, status="success"):
+    data = {
+        "props": {
+            "pageProps": {
+                "careerBaseInfo": {"workspace": {"id": 1, "name": "에이씨미 채용"}},
+                "dehydratedState": {
+                    "queries": [
+                        {"queryKey": ["publicCareer", "getCareerBaseInfo", "acme"], "state": {"data": {}}},
+                        {"queryKey": ["openings"], "state": {"status": status, "data": openings}},
+                    ]
+                },
+            }
+        }
+    }
+    return f'<html><script id="__NEXT_DATA__" type="application/json">{json.dumps(data)}</script></html>'
+
+
+def test_parse_and_normalize():
+    html = page([
+        opening(10, " 백엔드 엔지니어 "),
+        opening(11, "인턴", career={"careerType": "NOT_MATTER"}, employment="INTERN_WORKER",
+                place={"location": "판교", "workFromHome": True}, due="2026-12-31T14:59:59Z"),
+    ])
+    workspace, raw = greeting.parse_page(html)
+    assert workspace == "에이씨미 채용" and len(raw) == 2
+    a, b = (greeting.normalize(o, SITE, "에이씨미") for o in raw)
+    assert a.title == "백엔드 엔지니어"
+    assert a.url == f"{SITE}/o/10"
+    assert a.careers == ["경력 3년+"] and a.employments == ["정규직"]
+    assert a.fields == ["테크"] and a.occupations == ["백엔드"] and a.locations == ["역삼"]
+    assert b.careers == ["경력무관"] and b.employments == ["인턴"] and b.remote is True
+    assert b.due_date == "2026-12-31" and a.due_date == ""
+
+
+def test_career_labels():
+    assert greeting.career_label({"careerType": "EXPERIENCED", "careerFrom": 2, "careerTo": 5}) == "경력 2~5년"
+    assert greeting.career_label({"careerType": "NEW"}) == "신입"
+    assert greeting.career_label({"careerType": "SOMETHING_NEW"}) == "SOMETHING_NEW"  # 모르는 값은 그대로
+    assert greeting.career_label(None) == ""
+
+
+def test_empty_opening_list_is_valid():
+    assert greeting.parse_page(page([]))[1] == []
+
+
+@pytest.mark.parametrize("html", ["<html>no data</html>", page([], status="error")])
+def test_not_greeting(html):
+    with pytest.raises(greeting.NotGreetingSite):
+        greeting.parse_page(html)
+
+
+def job(oid, site=SITE):
+    return greeting.normalize(opening(oid, f"job{oid}"), site, "에이씨미")
+
+
+def test_merge_tracks_new_seen_closed():
+    day1 = merge({}, [job(1), job(2)], {SITE}, "2026-12-01")
+    assert {r["first_seen"] for r in day1.values()} == {"2026-12-01"}
+
+    day2 = merge(day1, [job(2), job(3)], {SITE}, "2026-12-02")
+    by_id = {r["external_id"]: r for r in day2.values()}
+    assert by_id["1"]["closed_at"] == "2026-12-02"  # 사라짐 → 마감
+    assert by_id["2"]["first_seen"] == "2026-12-01" and by_id["2"]["last_seen"] == "2026-12-02"
+    assert by_id["3"]["first_seen"] == "2026-12-02"
+
+
+def test_merge_keeps_jobs_when_site_failed():
+    day1 = merge({}, [job(1)], {SITE}, "2026-12-01")
+    day2 = merge(day1, [], set(), "2026-12-02")  # 사이트 접속 실패
+    assert list(day2.values())[0]["closed_at"] == ""
+
+
+def test_merge_drops_old_closed():
+    day1 = merge({}, [job(1)], {SITE}, "2026-01-01")
+    day2 = merge(day1, [], {SITE}, "2026-01-02")
+    later = merge(day2, [], {SITE}, "2026-06-01")
+    assert later == {}

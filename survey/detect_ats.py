@@ -202,9 +202,12 @@ class Page:
 
 
 class Fetcher:
-    def __init__(self) -> None:
+    """robots.txt를 지키는 HTTP 클라이언트. 수집기도 같은 클래스를 다른 봇 이름으로 쓴다."""
+
+    def __init__(self, user_agent: str = USER_AGENT, ua_token: str = UA_TOKEN) -> None:
+        self.ua_token = ua_token
         self.session = requests.Session()
-        self.session.headers.update({"User-Agent": USER_AGENT, "Accept-Language": "ko,en;q=0.8"})
+        self.session.headers.update({"User-Agent": user_agent, "Accept-Language": "ko,en;q=0.8"})
         self._robots: dict[str, robotparser.RobotFileParser | None] = {}
         self._lock = threading.Lock()
 
@@ -226,7 +229,7 @@ class Fetcher:
                 rp = None
             with self._lock:
                 self._robots[origin] = rp
-        return rp is None or rp.can_fetch(UA_TOKEN, url)
+        return rp is None or rp.can_fetch(self.ua_token, url)
 
     def get(self, url: str) -> Page:
         page = Page(url)

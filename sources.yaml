@@ -1,0 +1,60 @@
+# 수집 대상 사이트
+#
+# greeting: 그리팅 채용 사이트. site는 '{회사}.career.greetinghr.com' 또는 회사 전용 도메인.
+# 처음 목록은 results/ats_survey.csv(채용 시스템 판별 결과)에서 만들었다.
+# 회사를 추가하려면 한 줄 추가하면 된다.
+
+greeting:
+  - {company: 당근, site: "https://daangnservice.career.greetinghr.com"}
+  - {company: 야놀자, site: "https://careers.yanolja.co"}
+  - {company: 카카오엔터프라이즈, site: "https://careers.kakaoenterprise.com"}
+  - {company: 카카오모빌리티, site: "https://kakaomobility.career.greetinghr.com"}
+  - {company: 핀다, site: "https://finda.career.greetinghr.com"}
+  - {company: 피플펀드, site: "https://pfct.career.greetinghr.com"}
+  - {company: 포트원, site: "https://portone.career.greetinghr.com"}
+  - {company: 컬리, site: "https://kurly.career.greetinghr.com"}
+  - {company: 11번가, site: "https://11st.career.greetinghr.com"}
+  - {company: 버킷플레이스(오늘의집), site: "https://bucketplace.career.greetinghr.com"}
+  - {company: 백패커(아이디어스), site: "https://team.backpac.kr"}
+  - {company: 그립컴퍼니, site: "https://gripcorp.career.greetinghr.com"}
+  - {company: 놀유니버스(인터파크트리플), site: "https://careers.nol-universe.com"}
+  - {company: 마이리얼트립, site: "https://myrealtrip.career.greetinghr.com"}
+  - {company: 여기어때컴퍼니, site: "https://gccompany.career.greetinghr.com"}
+  - {company: 트립비토즈, site: "https://tripbtoz.career.greetinghr.com"}
+  - {company: 바로고, site: "https://barogo.career.greetinghr.com"}
+  - {company: 로지스팟, site: "https://logispot.career.greetinghr.com"}
+  - {company: 스트라드비젼, site: "https://stradvision.career.greetinghr.com"}
+  - {company: 모빌린트, site: "https://mobilinthire.career.greetinghr.com"}
+  - {company: 스캐터랩, site: "https://www.scatterlab.co.kr"}
+  - {company: 마키나락스, site: "https://makinarocks.career.greetinghr.com"}
+  - {company: 노타, site: "https://career.nota.ai"}
+  - {company: 크라우드웍스, site: "https://crowdworks.career.greetinghr.com"}
+  - {company: 모레, site: "https://moreh.career.greetinghr.com"}
+  - {company: 뷰노, site: "https://vunohire.career.greetinghr.com"}
+  - {company: 코어라인소프트, site: "https://coreline.career.greetinghr.com"}
+  - {company: 올거나이즈, site: "https://allganize.career.greetinghr.com"}
+  - {company: 뤼이드, site: "https://socraai.career.greetinghr.com"}
+  - {company: 리벨리온, site: "https://rebellions.career.greetinghr.com"}
+  - {company: 딥엑스, site: "https://deepx.career.greetinghr.com"}
+  - {company: 두들린(그리팅), site: "https://www.doodlin.co.kr"}
+  - {company: 아이지에이웍스, site: "https://igaworks.career.greetinghr.com"}
+  - {company: 버즈빌, site: "https://buzzvil.career.greetinghr.com"}
+  - {company: 한글과컴퓨터, site: "https://hancom.career.greetinghr.com"}
+  - {company: 티오리, site: "https://careers.theori.io"}
+  - {company: S2W, site: "https://s2w.career.greetinghr.com"}
+  - {company: 엔키화이트햇, site: "https://enki.career.greetinghr.com"}
+  - {company: 데브시스터즈, site: "https://devsisters.career.greetinghr.com"}
+  - {company: 111퍼센트, site: "https://111percent.career.greetinghr.com"}
+  - {company: 베이글코드, site: "https://bagelcode.career.greetinghr.com"}
+  - {company: 스푼랩스, site: "https://career.spoonlabs.com"}
+  - {company: 키다리스튜디오, site: "https://kstd-lezhin.career.greetinghr.com"}
+  - {company: 멋쟁이사자처럼, site: "https://likelion.career.greetinghr.com"}
+  - {company: 웅진씽크빅, site: "https://thinkbig.career.greetinghr.com"}
+  - {company: 아이스크림미디어, site: "https://i-screammedia.career.greetinghr.com"}
+  - {company: 똑닥(비브로스), site: "https://bbros.career.greetinghr.com"}  # slug 추측으로 찾음, 확인 필요
+  - {company: 직방, site: "https://zigbang.career.greetinghr.com"}  # slug 추측으로 찾음, 확인 필요
+  - {company: 알스퀘어, site: "https://rsquare.career.greetinghr.com"}
+  - {company: 숨고(브레이브모바일), site: "https://soomgo.career.greetinghr.com"}
+  - {company: 크몽, site: "https://kmong.career.greetinghr.com"}
+  - {company: 스마트스코어, site: "https://smartscore.career.greetinghr.com"}
+  - {company: 짐싸, site: "https://zimssa.career.greetinghr.com"}

@@ -2,7 +2,34 @@
 
 국내 테크 회사 채용공고를 **기업 원문(채용 시스템)에서 직접** 모으는 프로젝트.
 
-## 지금 단계: 채용 시스템 분포 조사
+## 수집 (매일 06:17 KST)
+
+- 오늘 리포트 (새 공고·마감 공고): [`data/REPORT.md`](data/REPORT.md)
+- 진행 중 공고 표: [`data/jobs.csv`](data/jobs.csv)
+- 전체 상태 (처음 본 날, 마감일 포함): `data/jobs.json`
+
+수집 대상은 [`sources.yaml`](sources.yaml)에 있다. 지금은 **그리팅** 사이트만 수집한다.
+
+### 그리팅 수집 방식
+
+그리팅 채용 사이트는 페이지 안의 `__NEXT_DATA__` JSON에 그 회사의 진행 중 공고 전체를
+직군·직무·경력·고용형태·근무지 같은 **구조화된 값**으로 담아 보낸다. 그래서 회사당 페이지 1번으로
+정확하게 모을 수 있다.
+
+- robots.txt를 지킨다. 그리팅은 일반 봇에 `search=yes, ai-train=no`를 허용하므로,
+  **검색용 색인(제목·조건·원문 링크)만** 만들고 공고 본문은 복사하지 않는다.
+- 사이트를 정상적으로 읽었는데 공고가 사라졌을 때만 마감으로 처리한다.
+  접속에 실패한 사이트의 공고는 그대로 둔다.
+
+```
+collector/greeting.py    그리팅 페이지 파싱 → 공고 정규화
+collector/run.py         수집 실행, 어제 상태와 비교(새 공고/마감), data/ 저장
+.github/workflows/collect.yml   매일 실행 → data/ 커밋
+```
+
+로컬 실행: `python -m collector.run --only 컬리 --out /tmp/data`
+
+## 채용 시스템 분포 조사
 
 수집기를 만들기 전에, 회사들이 어떤 채용 시스템(그리팅, Greenhouse, Lever, 자체 사이트 …)을
 쓰는지 먼저 판별한다. 이 분포를 보고 어떤 수집기부터 만들지 정한다.
@@ -47,7 +74,7 @@ python -m survey.detect_ats               # 전체
 
 ## 다음 단계
 
-1. 분포를 보고 많이 쓰이는 채용 시스템 순서로 수집기 작성
-2. Supabase(Postgres)에 저장 + 매일 자동 수집
+1. ~~그리팅 수집기~~ (완료) → Greenhouse·Lever, 주요 대기업 자체 사이트 순으로 추가
+2. Supabase(Postgres)로 저장소 이전 (지금은 data/jobs.json)
 3. Vercel 웹사이트 (검색·필터)
 4. Claude용 MCP 엔드포인트
