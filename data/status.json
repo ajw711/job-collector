@@ -855,11 +855,11 @@
    "source": "portal",
    "company": "HD현대그룹",
    "site": "https://hd.recruiter.co.kr",
-   "ok": false,
-   "error": "접속 실패(ConnectionError)",
+   "ok": true,
+   "error": "",
    "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "count": 16,
+   "korea_count": 16
   },
   {
    "source": "portal",
@@ -1040,6 +1040,126 @@
    "workspace": "",
    "count": 10,
    "korea_count": 10
+  },
+  {
+   "source": "portal",
+   "company": "현대모비스",
+   "site": "https://mobis.recruiter.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 3,
+   "korea_count": 3
+  },
+  {
+   "source": "portal",
+   "company": "현대글로비스",
+   "site": "https://glovis.recruiter.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 4,
+   "korea_count": 4
+  },
+  {
+   "source": "portal",
+   "company": "금호타이어",
+   "site": "https://kumhotire.recruiter.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 0,
+   "korea_count": 0
+  },
+  {
+   "source": "portal",
+   "company": "LS일렉트릭",
+   "site": "https://lselectric.recruiter.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 1,
+   "korea_count": 1
+  },
+  {
+   "source": "portal",
+   "company": "LS엠트론",
+   "site": "https://lsmtron.recruiter.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 1,
+   "korea_count": 1
+  },
+  {
+   "source": "portal",
+   "company": "오리온",
+   "site": "https://orion.recruiter.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 4,
+   "korea_count": 4
+  },
+  {
+   "source": "portal",
+   "company": "BGF리테일",
+   "site": "https://bgf.recruiter.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 8,
+   "korea_count": 8
+  },
+  {
+   "source": "portal",
+   "company": "현대해상",
+   "site": "https://hi.recruiter.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 7,
+   "korea_count": 7
+  },
+  {
+   "source": "portal",
+   "company": "유한양행",
+   "site": "https://yuhan.recruiter.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 4,
+   "korea_count": 4
+  },
+  {
+   "source": "portal",
+   "company": "대웅그룹",
+   "site": "https://daewoong.recruiter.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 0,
+   "korea_count": 0
+  },
+  {
+   "source": "portal",
+   "company": "한국타이어",
+   "site": "https://hankooktire.recruiter.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 4,
+   "korea_count": 4
+  },
+  {
+   "source": "portal",
+   "company": "셀트리온",
+   "site": "https://celltrion.recruiter.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 0,
+   "korea_count": 0
   },
   {
    "source": "portal",

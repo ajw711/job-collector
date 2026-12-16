@@ -1,39 +1,49 @@
 # 수집 리포트 (2026-12-16)
 
-- 진행 중 공고: **2521건** (국내 2140 · 해외 381) / 회사 194곳
-- 오늘 새로 뜬 공고: **26건**
+- 진행 중 공고: **2557건** (국내 2176 · 해외 381) / 회사 207곳
+- 오늘 새로 뜬 공고: **36건**
 - 오늘 마감된 공고: 11건 (어제·오늘 연속으로 안 보인 공고)
 - 마감 대기: 8건 (오늘 처음 안 보임, 내일도 없으면 마감)
-- 수집 실패 사이트: 4곳
+- 수집 실패 사이트: 3곳
 
 ## 새로 뜬 공고
 
-- **LX글라스** [[LX글라스] 연구소 연구보조 계약직 채용](https://lx.recruiter.co.kr/career/jobs/136704) · 미분류 · 신입 · 
-- **LX인터내셔널** [[LX인터내셔널] 경력직 상시채용 (인재Pool)](https://lx.recruiter.co.kr/career/jobs/120157) · 인재풀·비공고 · 경력 · 
-- **LX판토스** [[LX판토스] 경력직 상시채용 (인재Pool)](https://lx.recruiter.co.kr/career/jobs/120143) · 인재풀·비공고 · 경력 · 
-- **LX판토스** [[LX판토스] 인도 물류운영 채용 (현지채용)](https://lx.recruiter.co.kr/career/jobs/136934) · 운영·CS · 경력 · 
-- **부산은행** [BNK부산은행 코어타이머(단시간 텔러) 상시 채용 공고](https://busanbank.recruiter.co.kr/career/jobs/131811) · 미분류 · 경력 · 
-- **부산은행** [BNK부산은행 피크타이머(초단시간근로 텔러) 상시 채용 공고](https://busanbank.recruiter.co.kr/career/jobs/128505) · 미분류 · 경력 · 
-- **부산은행** [부산은행 전문계약직(경력직) 채용[채권ㆍ주식 트레이딩, 금리파생상품, 세무 자문]](https://busanbank.recruiter.co.kr/career/jobs/136790) · 재무·회계·법무 · 경력 · 
-- **상시** [[상시] 대리점주 인재풀](https://sempio.recruiter.co.kr/career/jobs/88134) · 인재풀·비공고 · 경력 · 
-- **상시** [[상시] 샘표식품 인재풀](https://sempio.recruiter.co.kr/career/jobs/48091) · 인재풀·비공고 · 신입 · 
-- **샘표** [곡물 및 채소 발효 연구개발 (오송, 정규직)](https://sempio.recruiter.co.kr/career/jobs/137412) · 소프트웨어·R&D 일반 · 신입 · 
-- **샘표** [글로벌 법규/정책 관리(신입, 정규직)](https://sempio.recruiter.co.kr/career/jobs/136325) · 미분류 · 신입 · 
-- **샘표** [배차/출하관리(B2B)(계약직)](https://sempio.recruiter.co.kr/career/jobs/132996) · 운영·CS · 신입 / 경력 · 
-- **샘표** [브랜드 디자이너(BX/UI) (정규직)](https://sempio.recruiter.co.kr/career/jobs/137086) · 그래픽·브랜드·영상 · 경력 · 
-- **샘표** [사일로 운영(이천, 계약직)](https://sempio.recruiter.co.kr/career/jobs/106907) · 운영·CS · 신입 · 
-- **샘표** [전기 안전 관리자 (오송, 정규직)](https://sempio.recruiter.co.kr/career/jobs/133251) · 생산·품질·안전 · 경력 · 
-- **샘표** [전기설비 유지보수(이천, 정규직)](https://sempio.recruiter.co.kr/career/jobs/135201) · 생산·품질·안전 · 경력 · 
-- **샘표** [환경 에너지시설 운영 (이천, 계약직)](https://sempio.recruiter.co.kr/career/jobs/119249) · 운영·CS · 신입 / 경력 · 
-- **케이뱅크** [금융 후선업무 담당자](https://kbank.recruiter.co.kr/career/jobs/134839) · 미분류 · 신입 / 경력 · 
-- **케이뱅크** [사내 변호사](https://kbank.recruiter.co.kr/career/jobs/136754) · 재무·회계·법무 · 경력 · 
-- **케이뱅크** [세무 담당자](https://kbank.recruiter.co.kr/career/jobs/136756) · 재무·회계·법무 · 신입 / 경력 · 
-- **케이뱅크** [지출 담당자](https://kbank.recruiter.co.kr/career/jobs/134977) · 미분류 · 신입 / 경력 · 
-- 🌏 **쿠팡** [Senior Staff Network Engineer - Enterprise Firewall Architect](https://www.coupang.jobs/en/jobs/?gh_jid=8493254) · DevOps·인프라 · 경력 8년+ (본문) · Bengaluru
-- **한미약품 관계사** [[한미약품 관계사] 제이브이엠 수시채용(기술직군)](https://hanmi.recruiter.co.kr/career/jobs/123538) · 생산·품질·안전 · 신입 · 
-- **한미약품 관계사** [[한미약품 관계사] 제이브이엠 수시채용(연구직군)](https://hanmi.recruiter.co.kr/career/jobs/131030) · 미분류 ·  · 
-- **한미약품그룹** [2026년 한미그룹 상시채용(인재DB)](https://hanmi.recruiter.co.kr/career/jobs/95102) · 인재풀·비공고 · 경력 · 
-- **한미약품그룹** [2026년 한미그룹 송탄사업장 생산직 상시채용 (인재DB)](https://hanmi.recruiter.co.kr/career/jobs/128980) · 인재풀·비공고 ·  · 
+- **BGF리테일** [[BGF리테일] 경력사원 상시채용](https://bgf.recruiter.co.kr/career/jobs/95231) · 미분류 · 신입 · 
+- **BGF리테일** [[BGF리테일] 전국 영업관리(SC) 경력사원 상시채용](https://bgf.recruiter.co.kr/career/jobs/95219) · 영업·세일즈 · 경력 · 
+- **BGF리테일** [[BGF리테일] 전국 점포개발(SP) 경력사원 상시채용](https://bgf.recruiter.co.kr/career/jobs/95220) · 소프트웨어·R&D 일반 · 경력 · 
+- **BGF에코머티리얼즈** [[BGF에코머티리얼즈] 경영지원팀(회계) 경력사원 채용](https://bgf.recruiter.co.kr/career/jobs/137468) · 재무·회계·법무 · 경력 · 
+- **BGF에코머티리얼즈** [[BGF에코머티리얼즈] 생산기술혁신팀 경력사원 채용 (화성)](https://bgf.recruiter.co.kr/career/jobs/136788) · 생산·품질·안전 · 경력 · 
+- **BGF푸드** [[BGF푸드] 상시 인재 POOL](https://bgf.recruiter.co.kr/career/jobs/48826) · 인재풀·비공고 · 신입 / 경력 · 
+- **BGF푸드** [[BGF푸드] 설비기술관리/영업 채용](https://bgf.recruiter.co.kr/career/jobs/137431) · 영업·세일즈 · 경력 · 
+- **BGF휴먼넷** [[BGF휴먼넷] 안전관리자/보건관리자 채용](https://bgf.recruiter.co.kr/career/jobs/136303) · 생산·품질·안전 · 신입 / 경력 · 
+- **FTCI** [[FTCI] 26년 12월 연구직 신입채용 (Future Technology Convergence Institute, entry-res.)](https://mobis.recruiter.co.kr/career/jobs/137318) · 미분류 · 신입 · 
+- **LS엠트론** [[LS엠트론] 마케팅·경영지원 계약직 사원 채용](https://lsmtron.recruiter.co.kr/career/jobs/137339) · 마케팅 · 신입 / 경력 · 
+- **LS일렉트릭** [2026년 건설안전팀 안전관리자 상시채용(인재DB)](https://lselectric.recruiter.co.kr/career/jobs/134352) · 인재풀·비공고 · 신입 / 경력 · 
+- **경영지원담당** [[경영지원담당] 26년 12월 관리직 경력채용 (Chief of Management Support, senior-admin.)](https://mobis.recruiter.co.kr/career/jobs/136816) · 인사·총무 · 경력 · 
+- **경영지원담당** [[경영지원담당] 26년 12월 관리직 신입채용 (Chief of Management Support, entry-admin.)](https://mobis.recruiter.co.kr/career/jobs/136802) · 인사·총무 · 신입 · 
+- **오리온** [(주)오리온 IT기획 경력직 채용](https://orion.recruiter.co.kr/career/jobs/136390) · 미분류 · 경력 · 
+- **오리온** [(주)오리온 김 사업 경력직 채용](https://orion.recruiter.co.kr/career/jobs/136667) · 사업개발·전략 · 경력 · 
+- **오리온** [(주)오리온 물류센터관리 정규직/계약직 채용](https://orion.recruiter.co.kr/career/jobs/136402) · 생산·품질·안전 · 경력무관 · 
+- **오리온** [(주)오리온 진천통합센터 상시 인재풀 등록](https://orion.recruiter.co.kr/career/jobs/127084) · 인재풀·비공고 · 경력무관 · 
+- **유한양행** [(주)유한양행 상시채용(인재DB)](https://yuhan.recruiter.co.kr/career/jobs/128553) · 인재풀·비공고 · 신입 / 경력 · 
+- **유한양행** [2026년 유한양행 경력 사원 채용](https://yuhan.recruiter.co.kr/career/jobs/136180) · 미분류 · 경력 · 
+- **유한양행** [2026년 유한양행 계약직 사원 채용](https://yuhan.recruiter.co.kr/career/jobs/136183) · 미분류 · 신입 · 
+- **유한양행** [2026년 유한양행 인턴 사원 채용](https://yuhan.recruiter.co.kr/career/jobs/136182) · 미분류 · 신입 · 
+- **한국타이어** [Engineering Talent Pool](https://hankooktire.recruiter.co.kr/career/jobs/117626) · 인재풀·비공고 · 신입 / 경력 · 
+- **한국타이어** [R&D Talent Pool](https://hankooktire.recruiter.co.kr/career/jobs/117418) · 인재풀·비공고 · 신입 / 경력 · 
+- **한국타이어** [SHE_대기환경관리(금산)](https://hankooktire.recruiter.co.kr/career/jobs/137420) · 미분류 · 경력 · 
+- **한국타이어** [Sales_상권관리 (강원/광주전라/대전충청)](https://hankooktire.recruiter.co.kr/career/jobs/137158) · 영업·세일즈 · 경력 · 
+- **현대글로비스** [수입 포워딩 ERP 운영 담당자 계약직 채용](https://glovis.recruiter.co.kr/career/jobs/137261) · ERP·SI · 신입 · 
+- **현대글로비스** [현대글로비스 물류 자동화 현장 유지보수 담당 계약직 채용](https://glovis.recruiter.co.kr/career/jobs/134143) · 생산·품질·안전 · 신입 / 경력 · 
+- **현대글로비스** [현대글로비스 인천공항물류센터 운영 담당 계약직 채용](https://glovis.recruiter.co.kr/career/jobs/137250) · 운영·CS · 신입 · 
+- **현대글로비스** [현대글로비스 평택국제터미널 보세사 계약직 채용](https://glovis.recruiter.co.kr/career/jobs/137273) · 미분류 · 신입 · 
+- **현대해상** [2027년 현대해상 산전후 대체업무직 채용(강릉)](https://hi.recruiter.co.kr/career/jobs/137445) · 미분류 · 신입 · 
+- **현대해상** [2027년 현대해상 산전후 대체업무직 채용(거제)](https://hi.recruiter.co.kr/career/jobs/137452) · 미분류 · 신입 · 
+- **현대해상** [2027년 현대해상 산전후 대체업무직 채용(당진)](https://hi.recruiter.co.kr/career/jobs/137453) · 미분류 · 신입 · 
+- **현대해상** [2027년 현대해상 산전후 대체업무직 채용(목포)](https://hi.recruiter.co.kr/career/jobs/137447) · 미분류 · 신입 · 
+- **현대해상** [2027년 현대해상 산전후 대체업무직 채용(무안)](https://hi.recruiter.co.kr/career/jobs/137454) · 미분류 · 신입 · 
+- **현대해상** [2027년 현대해상 산전후 대체업무직 채용(서산)](https://hi.recruiter.co.kr/career/jobs/137442) · 미분류 · 신입 · 
+- **현대해상** [2027년 현대해상 산전후 대체업무직 채용(충주)](https://hi.recruiter.co.kr/career/jobs/137450) · 미분류 · 신입 · 
 
 ## 마감된 공고
 
@@ -55,19 +65,19 @@
 |---|---|---:|---:|
 | MD·커머스 | MD·커머스 | 43 | 8 |
 | 개발 | 보안 | 150 | 18 |
-| 개발 | 소프트웨어·R&D 일반 | 120 | 20 |
+| 개발 | 소프트웨어·R&D 일반 | 121 | 20 |
 | 개발 | 반도체·하드웨어 | 81 | 7 |
 | 개발 | 백엔드 | 64 | 3 |
 | 개발 | DevOps·인프라 | 63 | 0 |
 | 개발 | 임베디드·시스템SW | 34 | 1 |
-| 개발 | ERP·SI | 32 | 0 |
+| 개발 | ERP·SI | 33 | 1 |
 | 개발 | QA·테스트 | 22 | 3 |
 | 개발 | 모바일 | 15 | 0 |
 | 개발 | 풀스택 | 15 | 3 |
 | 개발 | 프론트엔드 | 13 | 0 |
 | 개발 | 게임 클라이언트 | 1 | 0 |
-| 경영지원 | 재무·회계·법무 | 108 | 3 |
-| 경영지원 | 인사·총무 | 90 | 22 |
+| 경영지원 | 재무·회계·법무 | 109 | 3 |
+| 경영지원 | 인사·총무 | 92 | 23 |
 | 경영지원 | 연구기획·과제관리 | 4 | 0 |
 | 교육 | 강사·코칭 | 1 | 0 |
 | 기획·PM | PM·PO | 125 | 8 |
@@ -78,14 +88,14 @@
 | 데이터·AI | AI 리서치 | 15 | 5 |
 | 디자인 | 그래픽·브랜드·영상 | 75 | 6 |
 | 디자인 | 프로덕트 디자인 | 16 | 0 |
-| 마케팅 | 마케팅 | 89 | 11 |
-| 미분류 | 미분류 | 58 | 21 |
-| 생산·현장 | 생산·품질·안전 | 183 | 32 |
-| 영업·사업 | 영업·세일즈 | 144 | 33 |
-| 영업·사업 | 사업개발·전략 | 132 | 19 |
-| 운영·CS | 운영·CS | 163 | 33 |
+| 마케팅 | 마케팅 | 90 | 12 |
+| 미분류 | 미분류 | 73 | 33 |
+| 생산·현장 | 생산·품질·안전 | 187 | 35 |
+| 영업·사업 | 영업·세일즈 | 147 | 33 |
+| 영업·사업 | 사업개발·전략 | 133 | 19 |
+| 운영·CS | 운영·CS | 164 | 34 |
 | 콘텐츠 | 콘텐츠·에디터 | 23 | 9 |
-| 기타 | 인재풀·비공고 | 72 | 22 |
+| 기타 | 인재풀·비공고 | 78 | 28 |
 
 ## 사이트별 현황
 
@@ -129,6 +139,7 @@
 | [슈퍼캣](https://apply.supercat.co.kr) | ninehire | 17 | 17 | 정상 |
 | [스캐터랩](https://www.scatterlab.co.kr) | greeting | 17 | 17 | 정상 |
 | [알스퀘어](https://rsquare.career.greetinghr.com) | greeting | 17 | 17 | 정상 |
+| [HD현대그룹](https://hd.recruiter.co.kr) | portal | 16 | 16 | 정상 |
 | [네오위즈](https://jobs.lever.co/neowiz) | lever | 16 | 15 | 정상 |
 | [직방](https://zigbang.career.greetinghr.com) | greeting | 15 | 15 | 정상 |
 | [카카오엔터프라이즈](https://careers.kakaoenterprise.com) | greeting | 13 | 13 | 정상 |
@@ -150,7 +161,9 @@
 | [뷰노](https://vunohire.career.greetinghr.com) | greeting | 9 | 9 | 정상 |
 | [숨고(브레이브모바일)](https://soomgo.career.greetinghr.com) | greeting | 9 | 9 | 정상 |
 | [아이지에이웍스](https://igaworks.career.greetinghr.com) | greeting | 9 | 9 | 정상 |
+| [BGF리테일](https://bgf.recruiter.co.kr) | portal | 8 | 8 | 정상 |
 | [KB데이타시스템](https://kbds.career.greetinghr.com) | greeting | 7 | 7 | 정상 |
+| [현대해상](https://hi.recruiter.co.kr) | portal | 7 | 7 | 정상 |
 | [놀유니버스(인터파크트리플)](https://careers.nol-universe.com) | greeting | 6 | 6 | 정상 |
 | [당근](https://daangnservice.career.greetinghr.com) | greeting | 6 | 6 | 정상 |
 | [스마트스코어](https://smartscore.career.greetinghr.com) | greeting | 6 | 6 | 정상 |
@@ -164,10 +177,14 @@
 | [두들린(그리팅)](https://www.doodlin.co.kr) | greeting | 4 | 4 | 정상 |
 | [스푼랩스](https://career.spoonlabs.com) | greeting | 4 | 4 | 정상 |
 | [엔픽셀](https://recruit.npixel.co.kr) | ninehire | 4 | 4 | 정상 |
+| [오리온](https://orion.recruiter.co.kr) | portal | 4 | 4 | 정상 |
 | [윈스](https://wins21.recruiter.co.kr) | portal | 4 | 4 | 정상 |
+| [유한양행](https://yuhan.recruiter.co.kr) | portal | 4 | 4 | 정상 |
 | [케이뱅크](https://kbank.recruiter.co.kr) | portal | 4 | 4 | 정상 |
 | [티맥스소프트](https://3nfm2i2z.ninehire.site) | ninehire | 4 | 1 | 정상 |
+| [한국타이어](https://hankooktire.recruiter.co.kr) | portal | 4 | 4 | 정상 |
 | [한미약품그룹](https://hanmi.recruiter.co.kr) | portal | 4 | 4 | 정상 |
+| [현대글로비스](https://glovis.recruiter.co.kr) | portal | 4 | 4 | 정상 |
 | [눔](https://boards.greenhouse.io/noomgrowth) | greenhouse | 3 | 0 | 정상 |
 | [닥터나우](https://recruit.doctornow.co.kr) | ninehire | 3 | 3 | 정상 |
 | [동국시스템즈](https://dongkuksystems.career.greetinghr.com) | greeting | 3 | 3 | 정상 |
@@ -175,22 +192,27 @@
 | [부산은행](https://busanbank.recruiter.co.kr) | portal | 3 | 3 | 정상 |
 | [삼성그룹](https://www.samsungcareers.com) | portal | 3 | 3 | 정상 |
 | [한글과컴퓨터](https://hancom.career.greetinghr.com) | greeting | 3 | 3 | 정상 |
+| [현대모비스](https://mobis.recruiter.co.kr) | portal | 3 | 3 | 정상 |
 | [GS건설](https://gsenc.recruiter.co.kr) | portal | 2 | 2 | 정상 |
 | [대한항공](https://koreanair.recruiter.co.kr) | portal | 2 | 2 | 정상 |
 | [로지스팟](https://logispot.career.greetinghr.com) | greeting | 2 | 2 | 정상 |
 | [티오리](https://careers.theori.io) | greeting | 2 | 2 | 정상 |
 | [11번가](https://11st.career.greetinghr.com) | greeting | 1 | 1 | 정상 |
 | [LS ITC](https://lsitc.recruiter.co.kr) | portal | 1 | 1 | 정상 |
+| [LS엠트론](https://lsmtron.recruiter.co.kr) | portal | 1 | 1 | 정상 |
+| [LS일렉트릭](https://lselectric.recruiter.co.kr) | portal | 1 | 1 | 정상 |
 | [세탁특공대(워시스왓)](https://washswat.ninehire.site) | ninehire | 1 | 1 | 정상 |
 | [코어라인소프트](https://coreline.career.greetinghr.com) | greeting | 1 | 1 | 정상 |
 | [트립비토즈](https://tripbtoz.career.greetinghr.com) | greeting | 1 | 1 | 정상 |
 | [BNK시스템](https://bnksys.recruiter.co.kr) | portal | 0 | 0 | 정상 |
-| [HD현대그룹](https://hd.recruiter.co.kr) | portal | 0 | 0 | 실패: 접속 실패(ConnectionError) |
 | [KB손해보험](https://kbinsure.recruiter.co.kr) | portal | 0 | 0 | 정상 |
 | [그립컴퍼니](https://gripcorp.career.greetinghr.com) | greeting | 0 | 0 | 정상 |
+| [금호타이어](https://kumhotire.recruiter.co.kr) | portal | 0 | 0 | 정상 |
+| [대웅그룹](https://daewoong.recruiter.co.kr) | portal | 0 | 0 | 정상 |
 | [데브시스터즈](https://devsisters.career.greetinghr.com) | greeting | 0 | 0 | 정상 |
 | [똑닥(비브로스)](https://bbros.career.greetinghr.com) | greeting | 0 | 0 | 정상 |
 | [비즈니스캔버스](https://businesscanvas.ninehire.site) | ninehire | 0 | 0 | 정상 |
+| [셀트리온](https://celltrion.recruiter.co.kr) | portal | 0 | 0 | 정상 |
 | [신세계I&C](https://shinsegaeinc.recruiter.co.kr) | portal | 0 | 0 | 정상 |
 | [신한DS](https://shinhands.recruiter.co.kr) | portal | 0 | 0 | 실패: robots.txt가 수집을 막음 |
 | [신한은행](https://shinhan.recruiter.co.kr) | portal | 0 | 0 | 정상 |
