@@ -38,3 +38,7 @@ Supabase 주소·키는 `lib/supabase.ts`에 기본값이 있다. 바꾸려면 �
 3. 환경 변수는 필요 없음 → Deploy
 
 이후 main에 push하면 자동으로 다시 배포된다.
+
+- 배포 주소: https://job-collector-three.vercel.app
+- `vercel.json`의 `regions: ["icn1"]`: 서버 함수를 서울에서 실행한다 (Supabase DB와 사용자 모두 한국).
+  기본값(미국 동부)이면 조회마다 태평양을 오간다.
