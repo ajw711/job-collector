@@ -1,13 +1,13 @@
 # 수집 리포트 (2026-12-16)
 
 - 진행 중 공고: **1718건** (국내 1342 · 해외 376) / 회사 56곳
-- 오늘 새로 뜬 공고: **1건**
+- 오늘 새로 뜬 공고: **0건**
 - 오늘 마감된 공고: 6건
 - 수집 실패 사이트: 0곳
 
 ## 새로 뜬 공고
 
-- **퓨리오사AI** [Scale-Up Ethernet Engineer (Taiwan)](https://furiosa.ai/careers?gh_jid=4010619201) · 소프트웨어·R&D 일반 ·  · Hsinchu City, Taiwan / Seoul, South Korea
+- 없음
 
 ## 마감된 공고
 
