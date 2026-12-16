@@ -1,13 +1,13 @@
 # 수집 리포트 (2026-12-16)
 
-- 진행 중 공고: **1719건** (국내 1341 · 해외 378) / 회사 56곳
-- 오늘 새로 뜬 공고: **0건**
-- 오늘 마감된 공고: 4건
+- 진행 중 공고: **1718건** (국내 1342 · 해외 376) / 회사 56곳
+- 오늘 새로 뜬 공고: **1건**
+- 오늘 마감된 공고: 6건
 - 수집 실패 사이트: 0곳
 
 ## 새로 뜬 공고
 
-- 없음
+- **퓨리오사AI** [Scale-Up Ethernet Engineer (Taiwan)](https://furiosa.ai/careers?gh_jid=4010619201) · 소프트웨어·R&D 일반 ·  · Hsinchu City, Taiwan / Seoul, South Korea
 
 ## 마감된 공고
 
@@ -15,6 +15,8 @@
 - 카카오엔터프라이즈 [서비스개발실] 클라우드 품질 엔지니어 (신입·경력 2년 미만) 영입
 - 쿠팡 CATALOG AUDIT SPECIALIST
 - 쿠팡 HR Management, Specialist
+- 쿠팡 Senior Data Analyst (Marketing)
+- 퓨리오사AI Scale-Up Ethernet Engineer
 
 ## 직무별 공고 수 (국내 근무만)
 
@@ -22,7 +24,7 @@
 |---|---|---:|---:|
 | MD·커머스 | MD·커머스 | 41 | 8 |
 | 개발 | 보안 | 99 | 17 |
-| 개발 | 소프트웨어·R&D 일반 | 76 | 15 |
+| 개발 | 소프트웨어·R&D 일반 | 77 | 15 |
 | 개발 | 반도체·하드웨어 | 67 | 6 |
 | 개발 | 백엔드 | 52 | 3 |
 | 개발 | DevOps·인프라 | 37 | 0 |
@@ -57,14 +59,14 @@
 
 | 회사 | 출처 | 공고 수 | 국내 | 상태 |
 |---|---|---:|---:|---|
-| [쿠팡](https://boards.greenhouse.io/coupang) | greenhouse | 670 | 371 | 정상 |
+| [쿠팡](https://boards.greenhouse.io/coupang) | greenhouse | 669 | 371 | 정상 |
 | [채널코퍼레이션](https://jobs.lever.co/zoyi) | lever | 77 | 51 | 정상 |
 | [컬리](https://kurly.career.greetinghr.com) | greeting | 69 | 69 | 정상 |
 | [크래프톤](https://boards.greenhouse.io/krafton) | greenhouse | 67 | 67 | 정상 |
 | [딥엑스](https://deepx.career.greetinghr.com) | greeting | 64 | 62 | 정상 |
 | [버킷플레이스(오늘의집)](https://bucketplace.career.greetinghr.com) | greeting | 59 | 58 | 정상 |
 | [몰로코](https://boards.greenhouse.io/moloco) | greenhouse | 50 | 11 | 정상 |
-| [퓨리오사AI](https://boards.greenhouse.io/furiosaai) | greenhouse | 46 | 42 | 정상 |
+| [퓨리오사AI](https://boards.greenhouse.io/furiosaai) | greenhouse | 46 | 43 | 정상 |
 | [키다리스튜디오](https://kstd-lezhin.career.greetinghr.com) | greeting | 42 | 42 | 정상 |
 | [스트라드비젼](https://stradvision.career.greetinghr.com) | greeting | 36 | 36 | 정상 |
 | [리벨리온](https://rebellions.career.greetinghr.com) | greeting | 34 | 34 | 정상 |
