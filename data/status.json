@@ -1,0 +1,605 @@
+{
+ "run_date": "2026-12-16",
+ "sites": [
+  {
+   "source": "greeting",
+   "company": "당근",
+   "site": "https://daangnservice.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "당근서비스",
+   "count": 6,
+   "korea_count": 6
+  },
+  {
+   "source": "greeting",
+   "company": "야놀자",
+   "site": "https://careers.yanolja.co",
+   "ok": true,
+   "error": "",
+   "workspace": "야놀자",
+   "count": 0,
+   "korea_count": 0
+  },
+  {
+   "source": "greeting",
+   "company": "카카오엔터프라이즈",
+   "site": "https://careers.kakaoenterprise.com",
+   "ok": true,
+   "error": "",
+   "workspace": "카카오엔터프라이즈",
+   "count": 13,
+   "korea_count": 13
+  },
+  {
+   "source": "greeting",
+   "company": "카카오모빌리티",
+   "site": "https://kakaomobility.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "카카오모빌리티",
+   "count": 20,
+   "korea_count": 20
+  },
+  {
+   "source": "greeting",
+   "company": "핀다",
+   "site": "https://finda.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "FINDA",
+   "count": 29,
+   "korea_count": 29
+  },
+  {
+   "source": "greeting",
+   "company": "피플펀드",
+   "site": "https://pfct.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "PFCT",
+   "count": 31,
+   "korea_count": 31
+  },
+  {
+   "source": "greeting",
+   "company": "포트원",
+   "site": "https://portone.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "포트원 (PortOne)",
+   "count": 11,
+   "korea_count": 11
+  },
+  {
+   "source": "greeting",
+   "company": "컬리",
+   "site": "https://kurly.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "컬리 채용(Kurly Talent)",
+   "count": 69,
+   "korea_count": 69
+  },
+  {
+   "source": "greeting",
+   "company": "11번가",
+   "site": "https://11st.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "11번가",
+   "count": 1,
+   "korea_count": 1
+  },
+  {
+   "source": "greeting",
+   "company": "버킷플레이스(오늘의집)",
+   "site": "https://bucketplace.career.greetinghr.com",
+   "ok": false,
+   "error": "공고 242810 접속 실패(403)",
+   "workspace": "",
+   "count": 0,
+   "korea_count": 0
+  },
+  {
+   "source": "greeting",
+   "company": "백패커(아이디어스)",
+   "site": "https://team.backpac.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "백패커",
+   "count": 17,
+   "korea_count": 17
+  },
+  {
+   "source": "greeting",
+   "company": "그립컴퍼니",
+   "site": "https://gripcorp.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "그립컴퍼니",
+   "count": 0,
+   "korea_count": 0
+  },
+  {
+   "source": "greeting",
+   "company": "놀유니버스(인터파크트리플)",
+   "site": "https://careers.nol-universe.com",
+   "ok": true,
+   "error": "",
+   "workspace": "놀유니버스",
+   "count": 6,
+   "korea_count": 6
+  },
+  {
+   "source": "greeting",
+   "company": "마이리얼트립",
+   "site": "https://myrealtrip.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "마이리얼트립",
+   "count": 14,
+   "korea_count": 14
+  },
+  {
+   "source": "greeting",
+   "company": "여기어때컴퍼니",
+   "site": "https://gccompany.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "여기어때",
+   "count": 23,
+   "korea_count": 23
+  },
+  {
+   "source": "greeting",
+   "company": "트립비토즈",
+   "site": "https://tripbtoz.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "트립비토즈",
+   "count": 1,
+   "korea_count": 1
+  },
+  {
+   "source": "greeting",
+   "company": "로지스팟",
+   "site": "https://logispot.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "로지스팟",
+   "count": 2,
+   "korea_count": 2
+  },
+  {
+   "source": "greeting",
+   "company": "스트라드비젼",
+   "site": "https://stradvision.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "스트라드비젼(STRADVISION)",
+   "count": 36,
+   "korea_count": 36
+  },
+  {
+   "source": "greeting",
+   "company": "모빌린트",
+   "site": "https://mobilinthire.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "모빌린트",
+   "count": 22,
+   "korea_count": 22
+  },
+  {
+   "source": "greeting",
+   "company": "스캐터랩",
+   "site": "https://www.scatterlab.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "스캐터랩 - ScatterLab",
+   "count": 17,
+   "korea_count": 17
+  },
+  {
+   "source": "greeting",
+   "company": "마키나락스",
+   "site": "https://makinarocks.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "마키나락스",
+   "count": 27,
+   "korea_count": 26
+  },
+  {
+   "source": "greeting",
+   "company": "노타",
+   "site": "https://career.nota.ai",
+   "ok": true,
+   "error": "",
+   "workspace": "Nota AI",
+   "count": 22,
+   "korea_count": 22
+  },
+  {
+   "source": "greeting",
+   "company": "크라우드웍스",
+   "site": "https://crowdworks.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "크라우드웍스",
+   "count": 21,
+   "korea_count": 21
+  },
+  {
+   "source": "greeting",
+   "company": "모레",
+   "site": "https://moreh.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "주식회사 모레",
+   "count": 9,
+   "korea_count": 9
+  },
+  {
+   "source": "greeting",
+   "company": "뷰노",
+   "site": "https://vunohire.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "VUNO",
+   "count": 9,
+   "korea_count": 9
+  },
+  {
+   "source": "greeting",
+   "company": "코어라인소프트",
+   "site": "https://coreline.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "(주)코어라인소프트",
+   "count": 1,
+   "korea_count": 1
+  },
+  {
+   "source": "greeting",
+   "company": "올거나이즈",
+   "site": "https://allganize.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "allganize",
+   "count": 10,
+   "korea_count": 10
+  },
+  {
+   "source": "greeting",
+   "company": "뤼이드",
+   "site": "https://socraai.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "Socra.ai",
+   "count": 3,
+   "korea_count": 3
+  },
+  {
+   "source": "greeting",
+   "company": "리벨리온",
+   "site": "https://rebellions.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": " Rebellions | 리벨리온",
+   "count": 34,
+   "korea_count": 34
+  },
+  {
+   "source": "greeting",
+   "company": "딥엑스",
+   "site": "https://deepx.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "㈜딥엑스",
+   "count": 64,
+   "korea_count": 62
+  },
+  {
+   "source": "greeting",
+   "company": "두들린(그리팅)",
+   "site": "https://www.doodlin.co.kr",
+   "ok": true,
+   "error": "",
+   "workspace": "두들린",
+   "count": 4,
+   "korea_count": 4
+  },
+  {
+   "source": "greeting",
+   "company": "아이지에이웍스",
+   "site": "https://igaworks.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "아이지에이웍스",
+   "count": 9,
+   "korea_count": 9
+  },
+  {
+   "source": "greeting",
+   "company": "버즈빌",
+   "site": "https://buzzvil.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "Buzzvil",
+   "count": 11,
+   "korea_count": 11
+  },
+  {
+   "source": "greeting",
+   "company": "한글과컴퓨터",
+   "site": "https://hancom.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "한컴",
+   "count": 3,
+   "korea_count": 3
+  },
+  {
+   "source": "greeting",
+   "company": "티오리",
+   "site": "https://careers.theori.io",
+   "ok": true,
+   "error": "",
+   "workspace": "Theori",
+   "count": 2,
+   "korea_count": 2
+  },
+  {
+   "source": "greeting",
+   "company": "S2W",
+   "site": "https://s2w.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "S2W",
+   "count": 11,
+   "korea_count": 11
+  },
+  {
+   "source": "greeting",
+   "company": "엔키화이트햇",
+   "site": "https://enki.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "주식회사 엔키화이트햇",
+   "count": 26,
+   "korea_count": 26
+  },
+  {
+   "source": "greeting",
+   "company": "데브시스터즈",
+   "site": "https://devsisters.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "데브시스터즈",
+   "count": 0,
+   "korea_count": 0
+  },
+  {
+   "source": "greeting",
+   "company": "111퍼센트",
+   "site": "https://111percent.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "111퍼센트 채용",
+   "count": 10,
+   "korea_count": 10
+  },
+  {
+   "source": "greeting",
+   "company": "베이글코드",
+   "site": "https://bagelcode.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "주식회사 베이글코드",
+   "count": 11,
+   "korea_count": 11
+  },
+  {
+   "source": "greeting",
+   "company": "스푼랩스",
+   "site": "https://career.spoonlabs.com",
+   "ok": true,
+   "error": "",
+   "workspace": "스푼랩스",
+   "count": 4,
+   "korea_count": 4
+  },
+  {
+   "source": "greeting",
+   "company": "키다리스튜디오",
+   "site": "https://kstd-lezhin.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "키다리/레진",
+   "count": 42,
+   "korea_count": 42
+  },
+  {
+   "source": "greeting",
+   "company": "멋쟁이사자처럼",
+   "site": "https://likelion.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "멋쟁이사자처럼",
+   "count": 5,
+   "korea_count": 5
+  },
+  {
+   "source": "greeting",
+   "company": "웅진씽크빅",
+   "site": "https://thinkbig.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "웅진씽크빅",
+   "count": 2,
+   "korea_count": 2
+  },
+  {
+   "source": "greeting",
+   "company": "아이스크림미디어",
+   "site": "https://i-screammedia.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "(주)아이스크림미디어",
+   "count": 12,
+   "korea_count": 12
+  },
+  {
+   "source": "greeting",
+   "company": "똑닥(비브로스)",
+   "site": "https://bbros.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "BBROS",
+   "count": 0,
+   "korea_count": 0
+  },
+  {
+   "source": "greeting",
+   "company": "직방",
+   "site": "https://zigbang.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "zigbang",
+   "count": 15,
+   "korea_count": 15
+  },
+  {
+   "source": "greeting",
+   "company": "알스퀘어",
+   "site": "https://rsquare.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "알스퀘어",
+   "count": 18,
+   "korea_count": 18
+  },
+  {
+   "source": "greeting",
+   "company": "숨고(브레이브모바일)",
+   "site": "https://soomgo.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "숨고 (Soomgo)",
+   "count": 9,
+   "korea_count": 9
+  },
+  {
+   "source": "greeting",
+   "company": "크몽",
+   "site": "https://kmong.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "kmong career",
+   "count": 5,
+   "korea_count": 5
+  },
+  {
+   "source": "greeting",
+   "company": "스마트스코어",
+   "site": "https://smartscore.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "스마트스코어",
+   "count": 4,
+   "korea_count": 4
+  },
+  {
+   "source": "greeting",
+   "company": "짐싸",
+   "site": "https://zimssa.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "짐싸",
+   "count": 5,
+   "korea_count": 5
+  },
+  {
+   "source": "greenhouse",
+   "company": "쿠팡",
+   "site": "https://boards.greenhouse.io/coupang",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 670,
+   "korea_count": 371
+  },
+  {
+   "source": "greenhouse",
+   "company": "퓨리오사AI",
+   "site": "https://boards.greenhouse.io/furiosaai",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 46,
+   "korea_count": 42
+  },
+  {
+   "source": "greenhouse",
+   "company": "센드버드",
+   "site": "https://boards.greenhouse.io/sendbird",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 5,
+   "korea_count": 3
+  },
+  {
+   "source": "greenhouse",
+   "company": "크래프톤",
+   "site": "https://boards.greenhouse.io/krafton",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 67,
+   "korea_count": 67
+  },
+  {
+   "source": "greenhouse",
+   "company": "몰로코",
+   "site": "https://boards.greenhouse.io/moloco",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 50,
+   "korea_count": 11
+  },
+  {
+   "source": "greenhouse",
+   "company": "눔",
+   "site": "https://boards.greenhouse.io/noomgrowth",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 3,
+   "korea_count": 0
+  },
+  {
+   "source": "lever",
+   "company": "채널코퍼레이션",
+   "site": "https://jobs.lever.co/zoyi",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 77,
+   "korea_count": 51
+  },
+  {
+   "source": "lever",
+   "company": "네오위즈",
+   "site": "https://jobs.lever.co/neowiz",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 16,
+   "korea_count": 15
+  }
+ ]
+}
