@@ -74,7 +74,9 @@ def pg_quote(value: str) -> str:
 
 class Supabase:
     def __init__(self, url: str, key: str, session: requests.Session | None = None) -> None:
-        self.base = url.rstrip("/") + "/rest/v1"
+        # 'https://x.supabase.co' 와 'https://x.supabase.co/rest/v1/' 둘 다 받는다
+        root = url.strip().rstrip("/").removesuffix("/rest/v1").rstrip("/")
+        self.base = root + "/rest/v1"
         self.session = session or requests.Session()
         self.session.headers.update({"apikey": key, "Content-Type": "application/json"})
         if key.startswith("eyJ"):  # 예전 JWT 키는 Authorization 헤더도 필요
@@ -147,7 +149,11 @@ def main(argv: list[str] | None = None) -> int:
     records = json.loads((data / "jobs.json").read_text(encoding="utf-8"))
     status_path = data / "status.json"
     status = json.loads(status_path.read_text(encoding="utf-8")) if status_path.exists() else None
-    result = sync(Supabase(url, key), records, status)
+    try:
+        result = sync(Supabase(url, key), records, status)
+    except (SyncError, requests.RequestException) as e:
+        print(f"::warning title=Supabase 동기화 실패::{e}")  # Actions 실행 화면에 경고로 보이게
+        raise
     print(f"supabase: {result}", file=sys.stderr)
     return 0
 

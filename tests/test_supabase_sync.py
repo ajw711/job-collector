@@ -26,6 +26,11 @@ def test_pg_quote():
     assert ss.pg_quote('a,b:"c"') == '"a,b:\\"c\\""'
 
 
+def test_url_with_or_without_rest_path():
+    for url in ("https://p.supabase.co", "https://p.supabase.co/", "https://p.supabase.co/rest/v1/", " https://p.supabase.co/rest/v1 "):
+        assert ss.Supabase(url, "sb_secret_x").base == "https://p.supabase.co/rest/v1"
+
+
 def test_auth_headers():
     assert "Authorization" not in ss.Supabase("https://p.supabase.co", "sb_secret_abc").session.headers
     db = ss.Supabase("https://p.supabase.co/", "eyJhbGciOi.x.y")
