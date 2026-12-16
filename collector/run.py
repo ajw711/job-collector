@@ -44,7 +44,9 @@ def load_state(path: Path) -> dict[str, dict]:
     return {r["key"]: r for r in json.loads(path.read_text(encoding="utf-8"))}
 
 
-def merge(prev: dict[str, dict], fetched: list[Job], ok_sites: set[str], today: str) -> dict[str, dict]:
+def merge(prev: dict[str, dict], fetched: list[Job], ok_sites: set[str], today: str,
+          known_sites: set[str] | None = None) -> dict[str, dict]:
+    """known_sites: sources.yaml 에 있는 사이트. 목록에서 뺀 사이트의 공고는 정리한다 (None이면 검사 안 함)."""
     state: dict[str, dict] = {}
     for job in fetched:
         old = prev.get(job.key)
@@ -57,7 +59,7 @@ def merge(prev: dict[str, dict], fetched: list[Job], ok_sites: set[str], today: 
         state[job.key] = rec
     cutoff = (date.fromisoformat(today) - timedelta(days=KEEP_CLOSED_DAYS)).isoformat()
     for key, old in prev.items():
-        if key in state:
+        if key in state or (known_sites is not None and old["site"] not in known_sites):
             continue
         rec = dict(old)
         if old["site"] in ok_sites and not old.get("closed_at"):
@@ -184,8 +186,11 @@ def main(argv: list[str] | None = None) -> int:
 
     out = Path(args.out)
     prev = load_state(out / "jobs.json")
-    state = merge(prev, fetched, ok_sites, today)
+    known = None if args.only else {s["site"] for s in sites}  # --only 때는 다른 사이트를 지우지 않는다
+    state = merge(prev, fetched, ok_sites, today, known)
     write_outputs(state, prev, status, out, today)
+    (out / "status.json").write_text(
+        json.dumps({"run_date": today, "sites": status}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"done: {len(fetched)} jobs from {len(ok_sites)}/{len(sites)} sites", file=sys.stderr)
     return 0
 

@@ -67,6 +67,36 @@ collector/models.py      공통 Job 모델, 국내 근무 판정
 - 규칙은 매 실행마다 전체 공고에 다시 적용되므로, 규칙을 고치면 과거 공고도 바로 바뀐다.
   틀린 분류를 발견하면 규칙을 고치고 `tests/test_classify.py`에 그 제목을 예시로 추가한다.
 
+## Supabase 저장소
+
+매 수집 후 `data/jobs.json`을 Supabase(Postgres)에 그대로 옮긴다 (`collector/supabase_sync.py`).
+웹사이트와 MCP는 여기서 읽는다. git의 `data/`는 그대로 남아 백업·변경 이력 역할을 한다.
+
+| 테이블·뷰 | 내용 |
+|---|---|
+| `jobs` | 공고 전체 (마감 90일 이내 포함). jobs.json의 거울: 추가·갱신·삭제를 그대로 반영 |
+| `open_jobs` | 진행 중 공고만 (`closed_at is null`) |
+| `collect_runs` | 실행일·사이트별 성공/실패, 공고 수 |
+
+- 읽기: 누구나 (anon/publishable 키). 공고 제목·조건·링크만 있는 공개 정보다.
+- 쓰기: secret 키(GitHub Actions)만. 공개 키로는 쓰기 권한 자체가 없다.
+- 스키마: [`supabase/migrations/0001_init.sql`](supabase/migrations/0001_init.sql)
+
+### 처음 설정 (1회)
+
+1. [supabase.com](https://supabase.com)에서 무료 프로젝트 생성 (지역: Northeast Asia (Seoul))
+2. 대시보드 → **SQL Editor** → `supabase/migrations/0001_init.sql` 내용을 붙여 넣고 Run
+3. 대시보드 → **Project Settings → API Keys**에서 secret 키(`sb_secret_…`) 복사,
+   **Data API**(또는 Project Settings)에서 Project URL(`https://<id>.supabase.co`) 복사
+4. GitHub 저장소 → **Settings → Secrets and variables → Actions → New repository secret**
+   - `SUPABASE_URL` = Project URL
+   - `SUPABASE_SECRET_KEY` = secret 키
+5. Actions → **Collect jobs** → Run workflow. 로그의 `Sync to Supabase` 단계에
+   `supabase: {'upserted': …}`가 보이면 끝
+
+시크릿이 없으면 동기화 단계는 건너뛰고, 실패해도 수집·커밋은 계속된다
+(다음 실행 때 전체를 다시 맞추므로 저절로 복구된다).
+
 ## 채용 시스템 분포 조사
 
 수집기를 만들기 전에, 회사들이 어떤 채용 시스템(그리팅, Greenhouse, Lever, 자체 사이트 …)을
@@ -113,6 +143,6 @@ python -m survey.detect_ats               # 전체
 ## 다음 단계
 
 1. ~~그리팅 수집기~~, ~~Greenhouse·Lever~~ (완료) → Ashby·Workable, 주요 대기업 자체 사이트 순으로 추가
-2. Supabase(Postgres)로 저장소 이전 (지금은 data/jobs.json)
+2. ~~Supabase(Postgres) 저장소~~ (코드 완료, 프로젝트 생성·시크릿 등록 필요)
 3. Vercel 웹사이트 (검색·필터)
 4. Claude용 MCP 엔드포인트

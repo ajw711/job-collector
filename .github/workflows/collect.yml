@@ -39,6 +39,15 @@ jobs:
       - name: Collect
         run: python -m collector.run --sources sources.yaml --out data
 
+      # 시크릿(SUPABASE_URL, SUPABASE_SECRET_KEY)이 없으면 건너뛴다.
+      # 실패해도 data/ 커밋은 진행한다 (다음 실행 때 전체를 다시 맞추므로 복구됨).
+      - name: Sync to Supabase
+        continue-on-error: true
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        run: python -m collector.supabase_sync --data data
+
       - name: Job summary
         run: cat data/REPORT.md >> "$GITHUB_STEP_SUMMARY"
 

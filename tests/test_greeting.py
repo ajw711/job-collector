@@ -129,6 +129,12 @@ def test_merge_keeps_jobs_when_site_failed():
     assert list(day2.values())[0]["closed_at"] == ""
 
 
+def test_merge_drops_sites_removed_from_sources():
+    day1 = merge({}, [job(1)], {SITE}, "2026-12-01")
+    assert merge(day1, [], set(), "2026-12-02", known_sites={"https://other"}) == {}
+    assert len(merge(day1, [], set(), "2026-12-02", known_sites={SITE})) == 1
+
+
 def test_merge_drops_old_closed():
     day1 = merge({}, [job(1)], {SITE}, "2026-01-01")
     day2 = merge(day1, [], {SITE}, "2026-01-02")
