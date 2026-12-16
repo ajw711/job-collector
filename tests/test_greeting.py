@@ -187,6 +187,7 @@ def test_collect_via_list_page_fails_whole_site_on_error(monkeypatch):
     from survey.detect_ats import Page
 
     monkeypatch.setattr(greeting, "DETAIL_DELAY", 0)
+    monkeypatch.setattr(greeting, "RETRY_WAITS", (0, 0))
 
     class Broken(ListFetcher):
         def get(self, url):
@@ -197,3 +198,23 @@ def test_collect_via_list_page_fails_whole_site_on_error(monkeypatch):
     f = Broken({LIST_URL: f'<a href="{SITE}/o/1"></a><a href="{SITE}/o/2"></a>', "/ko/o/1": opening_page(1, "QA")})
     with pytest.raises(greeting.NotGreetingSite, match="503"):
         greeting.collect(SITE, "에이씨미", f, list_page=LIST_URL)
+
+
+def test_collect_via_list_page_retries_transient_refusal(monkeypatch):
+    from survey.detect_ats import Page
+
+    monkeypatch.setattr(greeting, "DETAIL_DELAY", 0)
+    monkeypatch.setattr(greeting, "RETRY_WAITS", (0, 0))
+
+    class Flaky(ListFetcher):
+        tries = 0
+
+        def get(self, url):
+            if url.endswith("/o/1") and Flaky.tries < 1:
+                Flaky.tries += 1
+                return Page(url, url, 403, "")
+            return super().get(url)
+
+    f = Flaky({LIST_URL: f'<a href="{SITE}/o/1"></a>', "/ko/o/1": opening_page(1, "QA")})
+    jobs, _ = greeting.collect(SITE, "에이씨미", f, list_page=LIST_URL)
+    assert [j.title for j in jobs] == ["QA"]

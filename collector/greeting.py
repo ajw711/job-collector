@@ -15,7 +15,9 @@ import time
 from collector.models import Job, is_korea, uniq as _uniq
 
 ROOT_PATHS = ("/", "/ko/home", "/ko", "/ko/career", "/ko/intro")
-DETAIL_DELAY = 0.5  # 상세 페이지를 여러 장 읽을 때 사이 간격(초)
+DETAIL_DELAY = 1.0  # 상세 페이지를 여러 장 읽을 때 사이 간격(초)
+RETRY_WAITS = (5, 10)  # 일시적 거절(403·429·5xx) 때 천천히 다시 시도
+RETRY_STATUS = {403, 429, 500, 502, 503, 504}
 NEXT_DATA = re.compile(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', re.S)
 
 CAREER_LABELS = {
@@ -161,6 +163,11 @@ def collect_via_list_page(site: str, company: str, list_page: str, fetcher) -> l
     jobs = []
     for oid in ids:
         detail = fetcher.get(f"{site}/ko/o/{oid}")
+        for wait in RETRY_WAITS:
+            if detail.ok or detail.error == "robots" or (detail.status and detail.status not in RETRY_STATUS):
+                break
+            time.sleep(wait)
+            detail = fetcher.get(f"{site}/ko/o/{oid}")
         if detail.status == 404:
             continue  # 목록에는 남았지만 이미 내려간 공고
         if not detail.ok:
