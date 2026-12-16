@@ -188,8 +188,8 @@
    "ok": true,
    "error": "",
    "workspace": "모빌린트",
-   "count": 22,
-   "korea_count": 22
+   "count": 23,
+   "korea_count": 23
   },
   {
    "source": "greeting",
@@ -785,11 +785,41 @@
    "source": "portal",
    "company": "카카오",
    "site": "https://careers.kakao.com",
+   "ok": false,
+   "error": "접속 실패(ConnectTimeout)",
+   "workspace": "",
+   "count": 0,
+   "korea_count": 0
+  },
+  {
+   "source": "portal",
+   "company": "한화그룹",
+   "site": "https://www.hanwhain.com",
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 27,
-   "korea_count": 27
+   "count": 42,
+   "korea_count": 42
+  },
+  {
+   "source": "portal",
+   "company": "HD현대그룹",
+   "site": "https://recruit.hd.com",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 17,
+   "korea_count": 17
+  },
+  {
+   "source": "portal",
+   "company": "두산그룹",
+   "site": "https://career.doosan.com",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 33,
+   "korea_count": 33
   }
  ]
 }
