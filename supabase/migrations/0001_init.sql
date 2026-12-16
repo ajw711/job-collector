@@ -67,5 +67,10 @@ create policy "public read" on public.jobs for select to anon, authenticated usi
 drop policy if exists "public read" on public.collect_runs;
 create policy "public read" on public.collect_runs for select to anon, authenticated using (true);
 
+-- 권한을 명시한다 (프로젝트 생성 때 'Grant API access to new tables automatically'를 껐어도 동작하도록)
+grant usage on schema public to anon, authenticated, service_role;
+grant select on public.jobs, public.collect_runs, public.open_jobs to anon, authenticated;
+grant all on public.jobs, public.collect_runs, public.open_jobs to service_role;
+
 -- RLS에 더해, 공개 역할에서는 쓰기 권한 자체를 뺀다 (Supabase 기본값은 모든 권한을 줌)
 revoke insert, update, delete, truncate on public.jobs, public.collect_runs from anon, authenticated;
