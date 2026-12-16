@@ -2,6 +2,7 @@ import { cacheLife, cacheTag } from "next/cache";
 import { supabase } from "./supabase";
 
 export const PAGE_SIZE = 40;
+export const CLOSED_VISIBLE_DAYS = 7; // 마감 뒤 이 기간 동안은 '마감' 표시로 목록 끝에 남긴다
 
 export type Job = {
   key: string;
@@ -20,11 +21,12 @@ export type Job = {
   open_date: string | null;
   due_date: string | null;
   first_seen: string;
+  closed_at: string | null;
   source: string;
 };
 
 const JOB_COLUMNS =
-  "key,company,title,url,job_group,job_role,careers,employments,locations,remote,korea,entry_ok,min_years,open_date,due_date,first_seen,source";
+  "key,company,title,url,job_group,job_role,careers,employments,locations,remote,korea,entry_ok,min_years,open_date,due_date,first_seen,closed_at,source";
 
 export type Filters = {
   q: string;
@@ -35,6 +37,7 @@ export type Filters = {
   emp: string;
   overseas: boolean;
   sort: "new" | "due";
+  hideClosed: boolean;
   page: number;
 };
 
@@ -54,6 +57,7 @@ export function parseFilters(sp: RawParams): Filters {
     emp: one(sp.emp),
     overseas: one(sp.overseas) === "1",
     sort: one(sp.sort) === "due" ? "due" : "new",
+    hideClosed: one(sp.closed) === "hide",
     page: Number.isFinite(page) && page > 0 ? Math.min(page, 200) : 1,
   };
 }
@@ -70,6 +74,7 @@ export function toQuery(f: Filters, patch: Partial<Filters> = {}): string {
   if (m.emp) p.set("emp", m.emp);
   if (m.overseas) p.set("overseas", "1");
   if (m.sort !== "new") p.set("sort", m.sort);
+  if (m.hideClosed) p.set("closed", "hide");
   if (m.page > 1) p.set("page", String(m.page));
   const s = p.toString();
   return s ? `?${s}` : "";
@@ -87,6 +92,7 @@ export type JobQuery = {
   overseas?: boolean; // 해외 근무 공고 포함
   newSince?: string; // 이 날짜(YYYY-MM-DD) 이후 처음 수집된 공고만
   sort?: "new" | "due";
+  closedSince?: string; // 이 날짜 이후 마감된 공고도 포함 (목록 끝에, 마감 표시)
   limit: number;
   offset: number;
 };
@@ -96,7 +102,8 @@ export async function queryJobs(o: JobQuery): Promise<{ jobs: Job[]; total: numb
   cacheLife("hours");
   cacheTag("jobs");
 
-  let q = supabase.from("open_jobs").select(JOB_COLUMNS, { count: "exact" });
+  let q = supabase.from("jobs").select(JOB_COLUMNS, { count: "exact" });
+  q = o.closedSince ? q.or(`closed_at.is.null,closed_at.gte.${o.closedSince}`) : q.is("closed_at", null);
   if (!o.overseas) q = q.eq("korea", true);
   if (o.group) q = q.eq("job_group", o.group);
   if (o.role) q = q.eq("job_role", o.role);
@@ -110,6 +117,7 @@ export async function queryJobs(o: JobQuery): Promise<{ jobs: Job[]; total: numb
   const term = (o.q ?? "").replace(/[,()*%\\:."']/g, " ").replace(/\s+/g, " ").trim();
   if (term) q = q.or(`title.ilike.*${term}*,company.ilike.*${term}*`);
 
+  q = q.order("closed_at", { ascending: false, nullsFirst: true }); // 진행 중 먼저, 마감은 끝에
   if (o.sort === "due") {
     q = q.order("due_date", { ascending: true, nullsFirst: false });
   }
@@ -123,7 +131,7 @@ export async function queryJobs(o: JobQuery): Promise<{ jobs: Job[]; total: numb
 }
 
 /** 웹사이트 목록 필터 → 공통 조회 조건 */
-export function getJobs(f: Filters) {
+export function getJobs(f: Filters, today: string) {
   return queryJobs({
     q: f.q,
     group: f.group,
@@ -134,6 +142,7 @@ export function getJobs(f: Filters) {
     maxYears: f.level === "le3" ? 3 : f.level === "le5" ? 5 : undefined,
     overseas: f.overseas,
     sort: f.sort,
+    closedSince: f.hideClosed || !today ? undefined : daysBefore(today, CLOSED_VISIBLE_DAYS),
     limit: PAGE_SIZE,
     offset: (f.page - 1) * PAGE_SIZE,
   });
@@ -224,6 +233,11 @@ export async function getFirstDay(): Promise<string> {
   const { data, error } = await supabase.from("jobs").select("first_seen").order("first_seen").limit(1);
   if (error) throw new Error(`첫 수집일을 불러오지 못했습니다: ${error.message}`);
   return data?.[0]?.first_seen ?? "";
+}
+
+/** today(YYYY-MM-DD)에서 n일 전 날짜 */
+export function daysBefore(today: string, n: number): string {
+  return new Date(Date.parse(today) - n * 86_400_000).toISOString().slice(0, 10);
 }
 
 /** 날짜 차이(일). 기준일은 마지막 수집일이라 렌더링이 현재 시각에 의존하지 않는다 */

@@ -1,4 +1,6 @@
-import { daysBetween, type Job } from "@/lib/jobs";
+import { CLOSED_VISIBLE_DAYS, daysBetween, type Job } from "@/lib/jobs";
+
+const CLOSED_NOTE = `${CLOSED_VISIBLE_DAYS}일 뒤 목록에서 빠짐`;
 
 function Badge({ children, tone = "zinc" }: { children: React.ReactNode; tone?: "zinc" | "blue" | "red" | "green" }) {
   const tones = {
@@ -12,8 +14,9 @@ function Badge({ children, tone = "zinc" }: { children: React.ReactNode; tone?: 
 
 /** 공고 한 건. 누르면 원문 채용 페이지로 간다 (본문은 이 사이트에 없다) */
 export default function JobCard({ job, today, newSince }: { job: Job; today: string; newSince: string }) {
-  const isNew = newSince !== "" && job.first_seen === newSince;
-  const left = job.due_date ? daysBetween(today, job.due_date) : null;
+  const closed = Boolean(job.closed_at);
+  const isNew = !closed && newSince !== "" && job.first_seen === newSince;
+  const left = !closed && job.due_date ? daysBetween(today, job.due_date) : null;
   const meta = [
     job.careers.filter(Boolean).join(" / "),
     job.employments.join(" / "),
@@ -27,10 +30,11 @@ export default function JobCard({ job, today, newSince }: { job: Job; today: str
         href={job.url}
         target="_blank"
         rel="noopener noreferrer"
-        className="block rounded-xl border border-zinc-200 bg-white p-4 transition hover:border-zinc-400 hover:shadow-sm"
+        className={`block rounded-xl border border-zinc-200 p-4 transition hover:border-zinc-400 hover:shadow-sm ${closed ? "bg-zinc-100 opacity-60" : "bg-white"}`}
       >
         <div className="flex items-center gap-2 text-sm text-zinc-500">
           <span className="font-medium text-zinc-800">{job.company}</span>
+          {closed && <Badge>마감됨 {job.closed_at?.slice(5)}</Badge>}
           {isNew && <Badge tone="blue">NEW</Badge>}
           {left !== null && left >= 0 && left <= 7 && <Badge tone="red">{left === 0 ? "오늘 마감" : `D-${left}`}</Badge>}
           {!job.korea && <Badge>해외</Badge>}
@@ -42,7 +46,7 @@ export default function JobCard({ job, today, newSince }: { job: Job; today: str
           {meta.length > 0 && <span className="text-xs text-zinc-500">{meta.join(" · ")}</span>}
         </div>
         <div className="mt-2 text-xs text-zinc-400">
-          {job.due_date ? `마감 ${job.due_date}` : "상시·채용 시 마감"}
+          {closed ? `${job.closed_at}에 채용 페이지에서 내려감 · ${CLOSED_NOTE}` : job.due_date ? `마감 ${job.due_date}` : "상시·채용 시 마감"}
           {job.open_date && ` · 게시 ${job.open_date}`}
         </div>
       </a>

@@ -118,9 +118,31 @@ def test_merge_tracks_new_seen_closed():
 
     day2 = merge(day1, [job(2), job(3)], {SITE}, "2026-12-02")
     by_id = {r["external_id"]: r for r in day2.values()}
-    assert by_id["1"]["closed_at"] == "2026-12-02"  # 사라짐 → 마감
+    assert by_id["1"]["closed_at"] == "" and by_id["1"]["missed_days"] == 1  # 하루 안 보임 → 아직 마감 아님
     assert by_id["2"]["first_seen"] == "2026-12-01" and by_id["2"]["last_seen"] == "2026-12-02"
     assert by_id["3"]["first_seen"] == "2026-12-02"
+
+    day3 = merge(day2, [job(2), job(3)], {SITE}, "2026-12-03")
+    assert {r["external_id"]: r for r in day3.values()}["1"]["closed_at"] == "2026-12-03"  # 이틀 연속 → 마감
+
+
+def test_merge_counts_missed_once_per_day():
+    day1 = merge({}, [job(1)], {SITE}, "2026-12-01")
+    run1 = merge(day1, [], {SITE}, "2026-12-02")
+    run2 = merge(run1, [], {SITE}, "2026-12-02")  # 같은 날 한 번 더 실행
+    rec = list(run2.values())[0]
+    assert rec["missed_days"] == 1 and rec["closed_at"] == ""
+
+
+def test_merge_reappearing_job_resets_and_reopens():
+    day1 = merge({}, [job(1)], {SITE}, "2026-12-01")
+    day2 = merge(day1, [], {SITE}, "2026-12-02")
+    day3 = merge(day2, [job(1)], {SITE}, "2026-12-03")  # 다시 보임 → 카운트 초기화
+    rec = list(day3.values())[0]
+    assert rec["missed_days"] == 0 and rec["closed_at"] == "" and rec["first_seen"] == "2026-12-01"
+    closed = merge(merge(day3, [], {SITE}, "2026-12-04"), [], {SITE}, "2026-12-05")
+    reopened = merge(closed, [job(1)], {SITE}, "2026-12-06")  # 마감 뒤 재게시 → 다시 진행 중
+    assert list(closed.values())[0]["closed_at"] == "2026-12-05" and list(reopened.values())[0]["closed_at"] == ""
 
 
 def test_merge_keeps_jobs_when_site_failed():
@@ -137,8 +159,9 @@ def test_merge_drops_sites_removed_from_sources():
 
 def test_merge_drops_old_closed():
     day1 = merge({}, [job(1)], {SITE}, "2026-01-01")
-    day2 = merge(day1, [], {SITE}, "2026-01-02")
-    later = merge(day2, [], {SITE}, "2026-06-01")
+    day3 = merge(merge(day1, [], {SITE}, "2026-01-02"), [], {SITE}, "2026-01-03")
+    assert list(day3.values())[0]["closed_at"] == "2026-01-03"
+    later = merge(day3, [], {SITE}, "2026-06-01")
     assert later == {}
 
 

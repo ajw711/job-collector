@@ -121,9 +121,13 @@ export default function FilterForm({ facets, filters }: { facets: Facets; filter
           <option value="due">마감 임박순</option>
         </select>
 
-        <label className="col-span-2 ml-1 flex items-center gap-2 text-sm text-zinc-700">
+        <label className="ml-1 flex items-center gap-2 text-sm text-zinc-700">
           <input type="checkbox" name="overseas" value="1" defaultChecked={filters.overseas} className="size-4 accent-zinc-900" />
           해외 근무 포함
+        </label>
+        <label className="ml-1 flex items-center gap-2 text-sm text-zinc-700">
+          <input type="checkbox" name="closed" value="hide" defaultChecked={filters.hideClosed} className="size-4 accent-zinc-900" />
+          마감 공고 숨기기
         </label>
 
         {pending && <span className="text-sm text-zinc-500">불러오는 중…</span>}

@@ -1,6 +1,6 @@
 import { createMcpHandler } from "mcp-handler";
 import { z } from "zod";
-import { getFacets, getFirstDay, getLatestRuns, queryJobs, type Job } from "@/lib/jobs";
+import { CLOSED_VISIBLE_DAYS, daysBefore, getFacets, getFirstDay, getLatestRuns, queryJobs, type Job } from "@/lib/jobs";
 
 /**
  * 채용공고 MCP 서버 (읽기 전용, 인증 없음).
@@ -15,6 +15,7 @@ const INSTRUCTIONS = `국내 테크 회사 채용공고 검색 서버. 매일 �
 - 경력: entry_ok=true면 신입·인턴·경력무관 지원 가능, min_years는 요구 최소 연차(0=신입 가능, null=정보 없음).
   careers에 '(본문)'이 붙은 값은 공고 본문의 자격 요건에서 추정한 값이라 원문 확인이 필요하다.
 - 기본은 국내 근무 공고만. 해외 법인 공고까지 보려면 include_overseas=true.
+- 기본은 진행 중 공고만. 채용 페이지에서 이틀 연속 안 보이면 마감으로 본다. 최근 마감까지 보려면 include_recently_closed=true.
 - 공고 본문은 없다. 자세한 내용과 지원은 url(원문)에서.`;
 
 const LIMIT_MAX = 50;
@@ -36,6 +37,7 @@ function compact(j: Job) {
     open_date: j.open_date,
     due_date: j.due_date, // null = 상시채용·채용 시 마감
     first_seen: j.first_seen,
+    closed_at: j.closed_at, // null = 진행 중. 값이 있으면 그날 채용 페이지에서 내려감
   };
 }
 
@@ -71,6 +73,10 @@ const handler = createMcpHandler(
             .optional()
             .describe("이 날짜(YYYY-MM-DD, KST) 이후 처음 수집된 공고만. 새 공고 확인용"),
           include_overseas: z.boolean().optional().describe("해외 근무 공고도 포함 (기본 false)"),
+          include_recently_closed: z
+            .boolean()
+            .optional()
+            .describe(`최근 ${CLOSED_VISIBLE_DAYS}일 안에 마감된 공고도 포함 (기본 false). 마감 공고는 결과 끝에, closed_at에 날짜`),
           sort: z.enum(["newest", "deadline"]).optional().describe("newest(기본) 또는 deadline(마감 임박순, 상시채용은 뒤로)"),
           limit: z.number().int().min(1).max(LIMIT_MAX).optional().describe(`가져올 개수 (기본 20, 최대 ${LIMIT_MAX})`),
           offset: z.number().int().min(0).max(5000).optional().describe("건너뛸 개수 (다음 페이지용)"),
@@ -80,6 +86,7 @@ const handler = createMcpHandler(
       async (a) => {
         try {
           const limit = a.limit ?? 20;
+          const today = a.include_recently_closed ? (await getLatestRuns())[0]?.run_date : undefined;
           const offset = a.offset ?? 0;
           const { jobs, total } = await queryJobs({
             q: a.query,
@@ -92,6 +99,7 @@ const handler = createMcpHandler(
             newSince: a.new_since,
             overseas: a.include_overseas,
             sort: a.sort === "deadline" ? "due" : "new",
+            closedSince: today ? daysBefore(today, CLOSED_VISIBLE_DAYS) : undefined,
             limit,
             offset,
           });

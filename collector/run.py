@@ -30,7 +30,8 @@ from survey.detect_ats import Fetcher
 
 USER_AGENT = "job-collector/0.1 (+https://github.com/ajw711/job-collector)"
 UA_TOKEN = "job-collector"
-KEEP_CLOSED_DAYS = 90
+KEEP_CLOSED_DAYS = 90  # 마감 공고를 기록에 남겨 두는 기간
+CLOSE_AFTER_MISSED_DAYS = 2  # 정상 수집한 날 연속 이만큼 안 보여야 마감 처리 (일시적 누락으로 마감되지 않게)
 LIST_FIELDS = ("fields", "occupations", "careers", "employments", "locations")
 
 
@@ -55,6 +56,8 @@ def merge(prev: dict[str, dict], fetched: list[Job], ok_sites: set[str], today: 
             "first_seen": old["first_seen"] if old else today,
             "last_seen": today,
             "closed_at": "",
+            "missed_days": 0,
+            "last_missed": "",
         }
         state[job.key] = rec
     cutoff = (date.fromisoformat(today) - timedelta(days=KEEP_CLOSED_DAYS)).isoformat()
@@ -62,8 +65,12 @@ def merge(prev: dict[str, dict], fetched: list[Job], ok_sites: set[str], today: 
         if key in state or (known_sites is not None and old["site"] not in known_sites):
             continue
         rec = dict(old)
-        if old["site"] in ok_sites and not old.get("closed_at"):
-            rec["closed_at"] = today  # 정상 수집했는데 사라짐 → 마감
+        if old["site"] in ok_sites and not old.get("closed_at") and old.get("last_missed") != today:
+            # 정상 수집했는데 안 보임. 하루에 한 번만 센다 (같은 날 여러 번 돌아도 1일)
+            rec["missed_days"] = old.get("missed_days", 0) + 1
+            rec["last_missed"] = today
+            if rec["missed_days"] >= CLOSE_AFTER_MISSED_DAYS:
+                rec["closed_at"] = today
         if rec.get("closed_at") and rec["closed_at"] < cutoff:
             continue  # 오래된 마감 공고는 정리
         state[key] = rec
@@ -103,7 +110,8 @@ def write_outputs(state: dict[str, dict], prev: dict[str, dict], status: list[di
         f"- 진행 중 공고: **{len(open_jobs)}건** (국내 {len(korea_jobs)} · 해외 {len(open_jobs) - len(korea_jobs)})"
         f" / 회사 {len({r['company'] for r in open_jobs})}곳",
         f"- 오늘 새로 뜬 공고: **{len(new)}건**",
-        f"- 오늘 마감된 공고: {len(closed)}건",
+        f"- 오늘 마감된 공고: {len(closed)}건 (어제·오늘 연속으로 안 보인 공고)",
+        f"- 마감 대기: {sum(1 for r in open_jobs if r.get('missed_days'))}건 (오늘 처음 안 보임, 내일도 없으면 마감)",
         f"- 수집 실패 사이트: {len(failed)}곳",
         "",
     ]

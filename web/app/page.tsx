@@ -20,13 +20,9 @@ export default function Page({ searchParams }: PageProps<"/">) {
 
 async function Results({ searchParams }: { searchParams: PageProps<"/">["searchParams"] }) {
   const filters = parseFilters(await searchParams);
-  const [facets, { jobs, total }, runs, firstDay] = await Promise.all([
-    getFacets(filters.overseas),
-    getJobs(filters),
-    getLatestRuns(),
-    getFirstDay(),
-  ]);
+  const [runs, firstDay] = await Promise.all([getLatestRuns(), getFirstDay()]);
   const today = runs[0]?.run_date ?? "";
+  const [facets, { jobs, total }] = await Promise.all([getFacets(filters.overseas), getJobs(filters, today)]);
   const pages = Math.max(1, Math.ceil(total / PAGE_SIZE));
   // 첫 수집일에는 모든 공고가 '오늘 처음 본' 공고라 NEW 표시를 하지 않는다
   const newSince = today && today !== firstDay ? today : "";
