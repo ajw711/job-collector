@@ -13,6 +13,7 @@ import json
 import re
 from dataclasses import dataclass, field
 
+ROOT_PATHS = ("/", "/ko/home", "/ko", "/ko/career", "/ko/intro")
 NEXT_DATA = re.compile(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', re.S)
 
 CAREER_LABELS = {
@@ -137,11 +138,21 @@ def normalize(opening: dict, site: str, company: str) -> Job:
 
 def collect(site: str, company: str, fetcher) -> tuple[list[Job], str]:
     """사이트 한 곳의 공고를 모두 가져온다. (공고 목록, 워크스페이스 이름)"""
-    page = fetcher.get(site + "/")
-    if page.error == "robots":
-        raise NotGreetingSite("robots.txt가 수집을 막음")
-    if not page.ok:
-        raise NotGreetingSite(f"접속 실패({page.status or page.error})")
-    workspace, openings = parse_page(page.html)
+    # 첫 화면 주소가 회사마다 달라서 (/, /ko/home, …) 공고 목록이 나올 때까지 몇 개 시도한다.
+    last_error = ""
+    for path in ROOT_PATHS:
+        page = fetcher.get(site + path)
+        if page.error == "robots":
+            raise NotGreetingSite("robots.txt가 수집을 막음")
+        if not page.ok:
+            last_error = f"접속 실패({page.status or page.error})"
+            continue
+        try:
+            workspace, openings = parse_page(page.html)
+            break
+        except NotGreetingSite as e:
+            last_error = str(e)
+    else:
+        raise NotGreetingSite(last_error)
     jobs = [normalize(o, site, company) for o in openings if o.get("openingId") is not None]
     return jobs, workspace

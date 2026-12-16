@@ -82,6 +82,32 @@ def test_not_greeting(html):
         greeting.parse_page(html)
 
 
+class FakeFetcher:
+    """경로별로 정해 둔 응답을 돌려주는 가짜 fetcher."""
+
+    def __init__(self, pages):
+        self.pages, self.calls = pages, []
+
+    def get(self, url):
+        from survey.detect_ats import Page
+
+        self.calls.append(url)
+        html = self.pages.get(url.removeprefix(SITE))
+        return Page(url, url, 200 if html else 404, html or "")
+
+
+def test_collect_falls_back_when_root_is_404():
+    f = FakeFetcher({"/ko/home": page([opening(7, "QA")])})
+    jobs, ws = greeting.collect(SITE, "에이씨미", f)
+    assert [j.external_id for j in jobs] == ["7"] and ws == "에이씨미 채용"
+    assert f.calls == [SITE + "/", SITE + "/ko/home"]
+
+
+def test_collect_reports_last_error_when_all_paths_fail():
+    with pytest.raises(greeting.NotGreetingSite, match="404"):
+        greeting.collect(SITE, "에이씨미", FakeFetcher({}))
+
+
 def job(oid, site=SITE):
     return greeting.normalize(opening(oid, f"job{oid}"), site, "에이씨미")
 
