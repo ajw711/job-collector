@@ -1,6 +1,6 @@
 name,category,domain,ats,confidence,careers_url,evidence,job_count,note
 네이버,대형 플랫폼,navercorp.com,self_hosted,,https://recruit.navercorp.com/,,,채용 페이지는 찾았지만 외부 채용 시스템 흔적 없음 (JS로 불러오는 경우 놓칠 수 있음)
-카카오,대형 플랫폼,kakaocorp.com,unreachable,,,,,careers 주소 접속 실패(ConnectTimeout)
+카카오,대형 플랫폼,kakaocorp.com,self_hosted,,https://careers.kakao.com/,,,채용 페이지는 찾았지만 외부 채용 시스템 흔적 없음 (JS로 불러오는 경우 놓칠 수 있음)
 라인플러스,대형 플랫폼,linepluscorp.com,self_hosted,,https://careers.linecorp.com/ko/,,,채용 페이지는 찾았지만 외부 채용 시스템 흔적 없음 (JS로 불러오는 경우 놓칠 수 있음)
 쿠팡,대형 플랫폼,coupang.com,greenhouse,high,https://www.coupang.jobs/kr/,https://boards.greenhouse.io/coupang,673,
 우아한형제들,대형 플랫폼,woowahan.com,self_hosted,,https://career.woowahan.com/,,,채용 페이지는 찾았지만 외부 채용 시스템 흔적 없음 (JS로 불러오는 경우 놓칠 수 있음)
@@ -11,8 +11,8 @@ name,category,domain,ats,confidence,careers_url,evidence,job_count,note
 네이버클라우드,클라우드,navercloudcorp.com,self_hosted,,https://recruit.navercloudcorp.com/,,,채용 페이지는 찾았지만 외부 채용 시스템 흔적 없음 (JS로 불러오는 경우 놓칠 수 있음)
 스노우,대형 플랫폼,snowcorp.com,notion,medium,https://snowcorp.com/,https://snowbusiness.oopy.io/,,
 카카오엔터프라이즈,클라우드,kakaoenterprise.com,greeting,medium,https://careers.kakaoenterprise.com/ko/intro,https://www.greetinghr.com/?utm_source=career_page&utm_medium=12556,,
-카카오모빌리티,모빌리티,kakaomobility.com,greeting,medium,https://kakaomobility.career.greetinghr.com/ko/home,https://kakaomobility.career.greetinghr.com/ko/home,,"slug 추측으로 발견, 페이지 제목: 카카오모빌리티 인재영입"
-카카오엔터테인먼트,콘텐츠,kakaoent.com,unreachable,,,,,홈페이지 접속 실패(ConnectTimeout)
+카카오모빌리티,모빌리티,kakaomobility.com,greeting,medium,https://www.kakaomobility.com:443,https://kakaomobility.career.greetinghr.com/,,
+카카오엔터테인먼트,콘텐츠,kakaoent.com,unknown,,,,,홈페이지에서 채용 링크를 찾지 못함
 카카오스타일(지그재그),커머스,kakaostyle.com,notion,medium,https://kakaostyle.com/,https://croquis.notion.site/8ca5fd6e048a41a58944555ca497287b,,
 카카오헬스케어,헬스케어,kakaohealthcare.com,notion,medium,https://kakaohealthcare.com/,https://karechatprivacy.oopy.io/,,
 NHN,대형 플랫폼,nhn.com,self_hosted,,https://careers.nhn.com/,,,채용 페이지는 찾았지만 외부 채용 시스템 흔적 없음 (JS로 불러오는 경우 놓칠 수 있음)
@@ -28,13 +28,13 @@ NHN클라우드,클라우드,nhncloud.com,unknown,,,,,홈페이지에서 채용 
 피플펀드,핀테크,peoplefund.co.kr,greeting,medium,https://www.cple.co.kr:443/,https://pfct.career.greetinghr.com,,
 렌딧,핀테크,lendit.co.kr,unknown,,,,,홈페이지에서 채용 링크를 찾지 못함
 두나무,핀테크,dunamu.com,unreachable,,,,,홈페이지 접속 실패(403)
-빗썸,핀테크,bithumb.com,unknown,,,,,홈페이지에서 채용 링크를 찾지 못함
+빗썸,핀테크,bithumb.com,unreachable,,,,,홈페이지 접속 실패(ReadTimeout)
 코빗,핀테크,korbit.co.kr,unknown,,,,,홈페이지에서 채용 링크를 찾지 못함
 한국신용데이터,핀테크,kcd.co.kr,unreachable,,,,,홈페이지 접속 실패(403)
 페이히어,핀테크,payhere.in,notion,medium,https://payhere.in/,https://payhere.notion.site/bbbb9dca8357431fb43695d689ceb9a1,,
 포트원,핀테크,portone.io,greeting,medium,https://www.portone.io/,https://portone.career.greetinghr.com/ko/company,,
 네이버파이낸셜,핀테크,naverfincorp.com,self_hosted,,https://recruit.naverfincorp.com/,,,채용 페이지는 찾았지만 외부 채용 시스템 흔적 없음 (JS로 불러오는 경우 놓칠 수 있음)
-NHN페이코,핀테크,payco.com,unknown,,,,,홈페이지에서 채용 링크를 찾지 못함
+NHN페이코,핀테크,payco.com,unreachable,,,,,홈페이지 접속 실패(502)
 핀크,핀테크,finnq.com,unreachable,,,,,홈페이지 접속 실패(ConnectTimeout)
 해빗팩토리,핀테크,habitfactory.co,notion,medium,https://habitfactory.co/,https://habitfactory.notion.site/1c9ae508f6738057af1fff3f1ec87158?pvs=4,,
 레몬헬스케어,헬스케어,lemonhc.com,unknown,,,,,홈페이지에서 채용 링크를 찾지 못함
@@ -157,7 +157,7 @@ SK AX(SK C&C),SI·IT서비스,skax.co.kr,self_hosted,,https://skax.skcareers.com
 신세계I&C,SI·IT서비스,shinsegae-inc.com,recruiter,medium,https://shinsegae-inc.com/,https://shinsegaeinc.recruiter.co.kr/appsite/company/index,,
 CJ올리브네트웍스,SI·IT서비스,cjolivenetworks.co.kr,notion,medium,https://career.cjolivenetworks.co.kr/,https://strong-pound-e0f.notion.site/ONS-Life-77d61f1e56df49598e6c183f9a2e4655,,
 KT DS,SI·IT서비스,ktds.com,unreachable,,,,,홈페이지 접속 실패(403)
-한화시스템,SI·IT서비스,hanwhasystems.com,unreachable,,,,,홈페이지 접속 실패(ConnectionError)
+한화시스템,SI·IT서비스,hanwhasystems.com,unknown,,,,,홈페이지에서 채용 링크를 찾지 못함
 현대퓨처넷,SI·IT서비스,hyundaifuturenet.co.kr,unknown,,,,,홈페이지에서 채용 링크를 찾지 못함
 메가존클라우드,클라우드,megazone.com,self_hosted,,https://www.megazone.com/us/about/careers,,,채용 페이지는 찾았지만 외부 채용 시스템 흔적 없음 (JS로 불러오는 경우 놓칠 수 있음)
 베스핀글로벌,클라우드,bespinglobal.com,ninehire,medium,https://bespinglobal.com/,https://bespinglobalrecruit.ninehire.site,,
@@ -165,13 +165,13 @@ KT DS,SI·IT서비스,ktds.com,unreachable,,,,,홈페이지 접속 실패(403)
 더존비즈온,B2B SaaS,douzone.com,self_hosted,,https://www.douzone.com/job/talented.jsp,,,채용 페이지는 찾았지만 외부 채용 시스템 흔적 없음 (JS로 불러오는 경우 놓칠 수 있음)
 한글과컴퓨터,B2B SaaS,hancom.com,greeting,medium,https://www.hancom.com:443/,https://hancom.career.greetinghr.com,,
 티맥스소프트,B2B SaaS,tmaxsoft.com,ninehire,medium,https://www.tmaxsoft.com/kr/recruit,https://3nfm2i2z.ninehire.site/,,
-KT,통신,kt.com,unreachable,,,,,홈페이지 접속 실패(ConnectTimeout)
+KT,통신,kt.com,unknown,,,,,홈페이지에서 채용 링크를 찾지 못함
 SK텔레콤,통신,sktelecom.com,self_hosted,,https://careers.sktelecom.com/,,,채용 페이지는 찾았지만 외부 채용 시스템 흔적 없음 (JS로 불러오는 경우 놓칠 수 있음)
 LG유플러스,통신,lguplus.com,unreachable,,,,,홈페이지 접속 실패(403)
 SK플래닛,대형 플랫폼,skplanet.com,self_hosted,,https://www.skcareers.com/Recruit/Index,,,채용 페이지는 찾았지만 외부 채용 시스템 흔적 없음 (JS로 불러오는 경우 놓칠 수 있음)
 삼성전자,제조·전자,samsung.com,workday,medium,https://www.samsungcareers.com/,https://sec.wd3.myworkdayjobs.com/Samsung_Careers,,
 LG전자,제조·전자,lge.co.kr,self_hosted,,https://careers.lg.com/,,,채용 페이지는 찾았지만 외부 채용 시스템 흔적 없음 (JS로 불러오는 경우 놓칠 수 있음)
-SK하이닉스,제조·전자,skhynix.com,unreachable,,,,,홈페이지 접속 실패(ConnectTimeout)
+SK하이닉스,제조·전자,skhynix.com,unknown,,,,,홈페이지에서 채용 링크를 찾지 못함
 안랩,보안,ahnlab.com,recruiter,medium,https://www.ahnlab.com/ko,https://ahnlab.recruiter.co.kr/career,,
 라온시큐어,보안,raonsecure.com,self_hosted,,https://www.raon.com/ko/recruit/apply,,,채용 페이지는 찾았지만 외부 채용 시스템 흔적 없음 (JS로 불러오는 경우 놓칠 수 있음)
 티오리,보안,theori.io,greeting,medium,https://careers.theori.io/ko/theori,https://www.greetinghr.com/?utm_source=career_page&utm_medium=3299,,
@@ -183,7 +183,7 @@ S2W,보안,s2w.inc,greeting,medium,https://s2w.career.greetinghr.com/ko/home,htt
 이글루코퍼레이션,보안,igloo.co.kr,unreachable,,,,,홈페이지 접속 실패(SSLError)
 샌즈랩,보안,sandslab.io,unknown,,,,,홈페이지에서 채용 링크를 찾지 못함
 넥슨,게임,nexon.com,unknown,,,,,careers 주소 접속 실패(ConnectionError)
-엔씨소프트,게임,ncsoft.com,unknown,,,,,careers 주소 접속 실패(ConnectTimeout)
+엔씨소프트,게임,ncsoft.com,self_hosted,,https://careers.ncsoft.com/,,,채용 페이지는 찾았지만 외부 채용 시스템 흔적 없음 (JS로 불러오는 경우 놓칠 수 있음)
 넷마블,게임,netmarble.com,self_hosted,,https://career.netmarble.com/,,,채용 페이지는 찾았지만 외부 채용 시스템 흔적 없음 (JS로 불러오는 경우 놓칠 수 있음)
 크래프톤,게임,krafton.com,greenhouse,high,,https://boards.greenhouse.io/krafton,67,
 스마일게이트,게임,smilegate.com,self_hosted,,https://careers.smilegate.com/,,,채용 페이지는 찾았지만 외부 채용 시스템 흔적 없음 (JS로 불러오는 경우 놓칠 수 있음)
@@ -191,11 +191,11 @@ S2W,보안,s2w.inc,greeting,medium,https://s2w.career.greetinghr.com/ko/home,htt
 컴투스,게임,com2us.com,unknown,,,,,홈페이지에서 채용 링크를 찾지 못함
 위메이드,게임,wemade.com,unknown,,,,,홈페이지에서 채용 링크를 찾지 못함
 데브시스터즈,게임,devsisters.com,greeting,medium,https://careers.devsisters.com/ko/home,https://devsisters.career.greetinghr.com/culture,,
-시프트업,게임,shiftup.co.kr,unreachable,,,,,홈페이지 접속 실패(ConnectTimeout)
+시프트업,게임,shiftup.co.kr,self_hosted,,https://shiftup.co.kr/recruit/culture.php,,,채용 페이지는 찾았지만 외부 채용 시스템 흔적 없음 (JS로 불러오는 경우 놓칠 수 있음)
 네오위즈,게임,neowiz.com,lever,high,https://www.neowiz.com/kr/career,https://jobs.lever.co/neowiz/c74ffadf-1e4e-4a3e-8ec3-fde9cc8f2aa3/apply,16,
 웹젠,게임,webzen.com,unknown,,,,,홈페이지에서 채용 링크를 찾지 못함
 그라비티,게임,gravity.co.kr,greenhouse,high,,https://boards.greenhouse.io/gravity,0,
-카카오게임즈,게임,kakaogames.com,unreachable,,,,,홈페이지 접속 실패(403)
+카카오게임즈,게임,kakaogames.com,greeting,medium,https://recruit.kakaogames.com/en/homekr,https://www.greetinghr.com/?utm_source=career_page&utm_medium=7144,,
 라인게임즈,게임,linegames.co.kr,unknown,,,,,홈페이지에서 채용 링크를 찾지 못함
 넥슨게임즈,게임,nexongames.co.kr,self_hosted,,https://www.nexongames.co.kr/adopt/job.php,,,채용 페이지는 찾았지만 외부 채용 시스템 흔적 없음 (JS로 불러오는 경우 놓칠 수 있음)
 엔픽셀,게임,npixel.co.kr,ninehire,medium,https://recruit.npixel.co.kr/recruit,https://image.ninehire.com/homepage/d69b6820-917a-11ed-ae38-7ba87f0f7180/image/db255d50-f335-11ef-b521-49c369d1b9b1.png,,
