@@ -23,6 +23,7 @@ from zoneinfo import ZoneInfo
 import yaml
 
 from collector import greeting
+from collector.classify import classify
 from survey.detect_ats import Fetcher
 
 USER_AGENT = "job-collector/0.1 (+https://github.com/ajw711/job-collector)"
@@ -65,14 +66,21 @@ def merge(prev: dict[str, dict], fetched: list[greeting.Job], ok_sites: set[str]
     return state
 
 
+def add_classification(state: dict[str, dict]) -> None:
+    """모든 공고에 공통 직무 분류를 다시 매긴다. 규칙을 고치면 과거 공고에도 바로 반영된다."""
+    for rec in state.values():
+        rec.update(asdict(classify(rec)))
+
+
 def write_outputs(state: dict[str, dict], prev: dict[str, dict], status: list[dict], out: Path, today: str) -> None:
     out.mkdir(parents=True, exist_ok=True)
+    add_classification(state)
     records = sorted(state.values(), key=lambda r: (r["company"], r["title"]))
     (out / "jobs.json").write_text(json.dumps(records, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     open_jobs = [r for r in records if not r["closed_at"]]
-    cols = ["company", "title", "fields", "occupations", "careers", "employments", "locations",
-            "remote", "open_date", "due_date", "first_seen", "url"]
+    cols = ["company", "title", "job_group", "job_role", "entry_ok", "min_years", "careers", "employments",
+            "locations", "remote", "open_date", "due_date", "first_seen", "url", "fields", "occupations"]
     with (out / "jobs.csv").open("w", newline="", encoding="utf-8-sig") as f:
         w = csv.writer(f)
         w.writerow(cols)
@@ -94,11 +102,17 @@ def write_outputs(state: dict[str, dict], prev: dict[str, dict], status: list[di
     if prev:  # 첫 실행이면 전부 '새 공고'라 목록은 생략
         lines += ["## 새로 뜬 공고", ""]
         lines += [
-            f"- **{r['company']}** [{r['title']}]({r['url']}) · {' / '.join(r['careers'])} · {' / '.join(r['locations'])}"
+            f"- **{r['company']}** [{r['title']}]({r['url']}) · {r['job_role']} · {' / '.join(r['careers'])} · {' / '.join(r['locations'])}"
             for r in new
         ] or ["- 없음"]
         lines += ["", "## 마감된 공고", ""]
         lines += [f"- {r['company']} {r['title']}" for r in closed] or ["- 없음"]
+    lines += ["", "## 직무별 공고 수", "", "| 직군 | 직무 | 공고 | 신입 가능 |", "|---|---|---:|---:|"]
+    roles: dict[tuple[str, str], list[dict]] = {}
+    for r in open_jobs:
+        roles.setdefault((r["job_group"], r["job_role"]), []).append(r)
+    for (g, role), rs in sorted(roles.items(), key=lambda kv: (kv[0][0] == "기타", kv[0][0], -len(kv[1]))):
+        lines.append(f"| {g} | {role} | {len(rs)} | {sum(r['entry_ok'] for r in rs)} |")
     lines += ["", "## 사이트별 현황", "", "| 회사 | 공고 수 | 상태 |", "|---|---:|---|"]
     for s in sorted(status, key=lambda s: (-s["count"], s["company"])):
         lines.append(f"| [{s['company']}]({s['site']}) | {s['count']} | {'정상' if s['ok'] else '실패: ' + s['error']} |")
