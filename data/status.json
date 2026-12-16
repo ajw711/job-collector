@@ -542,6 +542,36 @@
    "korea_count": 11
   },
   {
+   "source": "greeting",
+   "company": "코오롱베니트",
+   "site": "https://kolonbenit.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "코오롱베니트",
+   "count": 11,
+   "korea_count": 11
+  },
+  {
+   "source": "greeting",
+   "company": "동국시스템즈",
+   "site": "https://dongkuksystems.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "동국시스템즈",
+   "count": 3,
+   "korea_count": 3
+  },
+  {
+   "source": "greeting",
+   "company": "KB데이타시스템",
+   "site": "https://kbds.career.greetinghr.com",
+   "ok": true,
+   "error": "",
+   "workspace": "KB데이타시스템",
+   "count": 7,
+   "korea_count": 7
+  },
+  {
    "source": "greenhouse",
    "company": "쿠팡",
    "site": "https://boards.greenhouse.io/coupang",
@@ -722,6 +752,16 @@
    "korea_count": 0
   },
   {
+   "source": "ninehire",
+   "company": "우리FIS",
+   "site": "https://careers.woorifis.com",
+   "ok": true,
+   "error": "",
+   "workspace": "",
+   "count": 34,
+   "korea_count": 34
+  },
+  {
    "source": "lever",
    "company": "채널코퍼레이션",
    "site": "https://jobs.lever.co/zoyi",
@@ -795,11 +835,11 @@
    "source": "portal",
    "company": "카카오",
    "site": "https://careers.kakao.com",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "접속 실패(ConnectTimeout)",
    "workspace": "",
-   "count": 27,
-   "korea_count": 27
+   "count": 0,
+   "korea_count": 0
   },
   {
    "source": "portal",
@@ -814,12 +854,12 @@
   {
    "source": "portal",
    "company": "HD현대그룹",
-   "site": "https://recruit.hd.com",
-   "ok": false,
-   "error": "접속 실패(403)",
+   "site": "https://hd.recruiter.co.kr",
+   "ok": true,
+   "error": "",
    "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "count": 16,
+   "korea_count": 16
   },
   {
    "source": "portal",

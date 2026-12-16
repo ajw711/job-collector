@@ -565,40 +565,24 @@
  },
  {
   "source": "portal",
-  "site": "https://recruit.hd.com",
+  "site": "https://hd.recruiter.co.kr",
   "company": "AMC사이언스",
-  "external_id": "266093",
+  "external_id": "128013",
   "title": "[AMC사이언스] 경력사원 상시채용",
   "url": "https://hd.recruiter.co.kr/career/jobs/128013",
-  "fields": [
-   "상시"
-  ],
-  "occupations": [
-   "약리학",
-   "이화학분석",
-   "효능평가",
-   "항체발굴",
-   "타겟검증",
-   "단백체",
-   "생물정보학"
-  ],
+  "fields": [],
+  "occupations": [],
   "careers": [
    "경력"
   ],
   "employments": [],
-  "locations": [
-   "책임급",
-   "선임급",
-   "선임/책임급",
-   "주임/선임급",
-   "주임급"
-  ],
+  "locations": [],
   "remote": false,
   "division": "",
   "open_date": "2026-09-30",
   "due_date": "",
   "korea": true,
-  "key": "portal:https://recruit.hd.com:266093",
+  "key": "portal:https://hd.recruiter.co.kr:128013",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "closed_at": "",
@@ -5089,73 +5073,57 @@
  },
  {
   "source": "portal",
-  "site": "https://recruit.hd.com",
+  "site": "https://hd.recruiter.co.kr",
   "company": "H&L Advanced",
-  "external_id": "274145",
+  "external_id": "136228",
   "title": "[H&L Advanced] 2026년 하반기 경력사원 채용",
   "url": "https://hd.recruiter.co.kr/career/jobs/136228",
-  "fields": [
-   "일반채용"
-  ],
-  "occupations": [
-   "영업",
-   "재무",
-   "재무회계",
-   "컴플라이언스",
-   "설비",
-   "경영지원"
-  ],
+  "fields": [],
+  "occupations": [],
   "careers": [
    "경력"
   ],
   "employments": [],
-  "locations": [
-   "서울",
-   "대산"
-  ],
+  "locations": [],
   "remote": false,
   "division": "",
   "open_date": "2026-12-08",
   "due_date": "2026-12-21",
   "korea": true,
-  "key": "portal:https://recruit.hd.com:274145",
+  "key": "portal:https://hd.recruiter.co.kr:136228",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "closed_at": "",
   "missed_days": 0,
   "last_missed": "",
-  "job_group": "영업·사업",
-  "job_role": "영업·세일즈",
-  "classified_by": "occupation",
+  "job_group": "미분류",
+  "job_role": "미분류",
+  "classified_by": "none",
   "entry_ok": false,
   "min_years": null
  },
  {
   "source": "portal",
-  "site": "https://recruit.hd.com",
+  "site": "https://hd.recruiter.co.kr",
   "company": "HD건설기계",
-  "external_id": "274904",
+  "external_id": "136990",
   "title": "[HD건설기계] 선적업무 기간제 채용(울산)",
   "url": "https://hd.recruiter.co.kr/career/jobs/136990",
-  "fields": [
-   "일반채용"
+  "fields": [],
+  "occupations": [],
+  "careers": [
+   "신입"
   ],
-  "occupations": [
-   "생산/선적"
-  ],
-  "careers": [],
   "employments": [
    "계약직"
   ],
-  "locations": [
-   "울산"
-  ],
+  "locations": [],
   "remote": false,
   "division": "",
   "open_date": "2026-12-09",
   "due_date": "2026-12-18",
   "korea": true,
-  "key": "portal:https://recruit.hd.com:274904",
+  "key": "portal:https://hd.recruiter.co.kr:136990",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "closed_at": "",
@@ -5164,36 +5132,29 @@
   "job_group": "생산·현장",
   "job_role": "생산·품질·안전",
   "classified_by": "title",
-  "entry_ok": false,
-  "min_years": null
+  "entry_ok": true,
+  "min_years": 0
  },
  {
   "source": "portal",
-  "site": "https://recruit.hd.com",
+  "site": "https://hd.recruiter.co.kr",
   "company": "HD한국조선해양",
-  "external_id": "272998",
+  "external_id": "135051",
   "title": "[HD한국조선해양] 2026년 국내변호사 경력 채용",
   "url": "https://hd.recruiter.co.kr/career/jobs/135051",
-  "fields": [
-   "일반채용"
-  ],
-  "occupations": [
-   "경영지원(법무)"
-  ],
+  "fields": [],
+  "occupations": [],
   "careers": [
    "경력"
   ],
   "employments": [],
-  "locations": [
-   "분당(GRC)",
-   "울산"
-  ],
+  "locations": [],
   "remote": false,
   "division": "",
   "open_date": "2026-12-14",
   "due_date": "2027-01-04",
   "korea": true,
-  "key": "portal:https://recruit.hd.com:272998",
+  "key": "portal:https://hd.recruiter.co.kr:135051",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "closed_at": "",
@@ -5207,30 +5168,24 @@
  },
  {
   "source": "portal",
-  "site": "https://recruit.hd.com",
+  "site": "https://hd.recruiter.co.kr",
   "company": "HD한국조선해양",
-  "external_id": "273884",
+  "external_id": "135957",
   "title": "[HD한국조선해양] 2026년 제품 및 AI 보안 경력 채용 담당자",
   "url": "https://hd.recruiter.co.kr/career/jobs/135957",
-  "fields": [
-   "일반채용"
-  ],
-  "occupations": [
-   "정보보호센터"
-  ],
+  "fields": [],
+  "occupations": [],
   "careers": [
    "경력"
   ],
   "employments": [],
-  "locations": [
-   "분당(GRC)"
-  ],
+  "locations": [],
   "remote": false,
   "division": "",
   "open_date": "2026-11-30",
   "due_date": "2026-12-20",
   "korea": true,
-  "key": "portal:https://recruit.hd.com:273884",
+  "key": "portal:https://hd.recruiter.co.kr:135957",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "closed_at": "",
@@ -5244,30 +5199,27 @@
  },
  {
   "source": "portal",
-  "site": "https://recruit.hd.com",
+  "site": "https://hd.recruiter.co.kr",
   "company": "HD한국조선해양",
-  "external_id": "246782",
+  "external_id": "102543",
   "title": "[HD한국조선해양] 기간제 채용 (상시채용)",
   "url": "https://hd.recruiter.co.kr/career/jobs/102543",
-  "fields": [
-   "일반채용"
+  "fields": [],
+  "occupations": [],
+  "careers": [
+   "신입",
+   "경력"
   ],
-  "occupations": [
-   "경영지원(안전/환경)"
-  ],
-  "careers": [],
   "employments": [
    "계약직"
   ],
-  "locations": [
-   "분당(GRC)"
-  ],
+  "locations": [],
   "remote": false,
   "division": "",
   "open_date": "2026-03-05",
   "due_date": "2026-12-30",
   "korea": true,
-  "key": "portal:https://recruit.hd.com:246782",
+  "key": "portal:https://hd.recruiter.co.kr:102543",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "closed_at": "",
@@ -5276,149 +5228,31 @@
   "job_group": "생산·현장",
   "job_role": "생산·품질·안전",
   "classified_by": "title",
-  "entry_ok": false,
-  "min_years": null
+  "entry_ok": true,
+  "min_years": 0
  },
  {
   "source": "portal",
-  "site": "https://recruit.hd.com",
-  "company": "HD현대마린솔루션",
-  "external_id": "267296",
-  "title": "HD현대마린솔루션 경력사원 상시 모집 인재 Pool 등록",
-  "url": "https://hd.recruiter.co.kr/career/jobs/129232",
-  "fields": [
-   "상시"
-  ],
-  "occupations": [
-   "영업",
-   "물류"
-  ],
+  "site": "https://hd.recruiter.co.kr",
+  "company": "HD현대그룹",
+  "external_id": "137630",
+  "title": "'26년 4/4분기 기간제 모집 (설계/품질검사/경영지원)",
+  "url": "https://hd.recruiter.co.kr/career/jobs/137630",
+  "fields": [],
+  "occupations": [],
   "careers": [
    "경력"
   ],
-  "employments": [],
-  "locations": [
-   "분당(GRC)",
-   "분당(GRC)/부산",
-   "울산"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-09-22",
-  "due_date": "",
-  "korea": true,
-  "key": "portal:https://recruit.hd.com:267296",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16",
-  "closed_at": "",
-  "missed_days": 0,
-  "last_missed": "",
-  "job_group": "기타",
-  "job_role": "인재풀·비공고",
-  "classified_by": "title",
-  "entry_ok": false,
-  "min_years": null
- },
- {
-  "source": "portal",
-  "site": "https://recruit.hd.com",
-  "company": "HD현대마린엔진",
-  "external_id": "272655",
-  "title": "[HD현대마린엔진] 경력사원 상시모집 인재 Pool 등록",
-  "url": "https://hd.recruiter.co.kr/career/jobs/134687",
-  "fields": [
-   "일반채용"
-  ],
-  "occupations": [
-   "생산 기술/관리"
-  ],
-  "careers": [
-   "경력"
-  ],
-  "employments": [],
-  "locations": [
-   "대구"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-11-16",
-  "due_date": "",
-  "korea": true,
-  "key": "portal:https://recruit.hd.com:272655",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16",
-  "closed_at": "",
-  "missed_days": 0,
-  "last_missed": "",
-  "job_group": "기타",
-  "job_role": "인재풀·비공고",
-  "classified_by": "title",
-  "entry_ok": false,
-  "min_years": null
- },
- {
-  "source": "portal",
-  "site": "https://recruit.hd.com",
-  "company": "HD현대마린엔진",
-  "external_id": "275525",
-  "title": "[HD현대마린엔진] 생산 기간제 사원 채용",
-  "url": "https://hd.recruiter.co.kr/career/jobs/137626",
-  "fields": [
-   "일반채용"
-  ],
-  "occupations": [
-   "시운전"
-  ],
-  "careers": [],
   "employments": [
    "계약직"
   ],
-  "locations": [
-   "창원"
-  ],
+  "locations": [],
   "remote": false,
   "division": "",
   "open_date": "2026-12-16",
-  "due_date": "2026-12-28",
+  "due_date": "2026-12-21",
   "korea": true,
-  "key": "portal:https://recruit.hd.com:275525",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16",
-  "closed_at": "",
-  "missed_days": 0,
-  "last_missed": "",
-  "job_group": "생산·현장",
-  "job_role": "생산·품질·안전",
-  "classified_by": "title",
-  "entry_ok": false,
-  "min_years": null
- },
- {
-  "source": "portal",
-  "site": "https://recruit.hd.com",
-  "company": "HD현대삼호",
-  "external_id": "275544",
-  "title": "[HD현대삼호] 발전소 중재전문가 (PJT계약직)",
-  "url": "https://hd.recruiter.co.kr/career/jobs/137645",
-  "fields": [
-   "일반채용"
-  ],
-  "occupations": [
-   "경영지원(기타)"
-  ],
-  "careers": [],
-  "employments": [
-   "계약직"
-  ],
-  "locations": [
-   "보령"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2025-12-16",
-  "due_date": "2026-12-28",
-  "korea": true,
-  "key": "portal:https://recruit.hd.com:275544",
+  "key": "portal:https://hd.recruiter.co.kr:137630",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "closed_at": "",
@@ -5426,77 +5260,160 @@
   "last_missed": "",
   "job_group": "경영지원",
   "job_role": "인사·총무",
-  "classified_by": "occupation",
-  "entry_ok": false,
-  "min_years": null
- },
- {
-  "source": "portal",
-  "site": "https://recruit.hd.com",
-  "company": "HD현대삼호",
-  "external_id": "275050",
-  "title": "[HD현대삼호] 발전소 토목시공 인력 모집 (PJT계약직)",
-  "url": "https://hd.recruiter.co.kr/career/jobs/137136",
-  "fields": [
-   "일반채용"
-  ],
-  "occupations": [
-   "생산관리"
-  ],
-  "careers": [
-   "경력"
-  ],
-  "employments": [
-   "계약직"
-  ],
-  "locations": [
-   "보령"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-12-10",
-  "due_date": "2026-12-16",
-  "korea": true,
-  "key": "portal:https://recruit.hd.com:275050",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16",
-  "closed_at": "",
-  "missed_days": 0,
-  "last_missed": "",
-  "job_group": "생산·현장",
-  "job_role": "생산·품질·안전",
   "classified_by": "title",
   "entry_ok": false,
   "min_years": null
  },
  {
   "source": "portal",
-  "site": "https://recruit.hd.com",
-  "company": "HD현대삼호",
-  "external_id": "275548",
-  "title": "[HD현대삼호] 발전소 토목시공 인력 모집 (PJT계약직)",
-  "url": "https://hd.recruiter.co.kr/career/jobs/137649",
-  "fields": [
-   "일반채용"
-  ],
-  "occupations": [
-   "생산관리"
-  ],
+  "site": "https://hd.recruiter.co.kr",
+  "company": "HD현대그룹",
+  "external_id": "129232",
+  "title": "HD현대마린솔루션 경력사원 상시 모집 인재 Pool 등록",
+  "url": "https://hd.recruiter.co.kr/career/jobs/129232",
+  "fields": [],
+  "occupations": [],
   "careers": [
    "경력"
+  ],
+  "employments": [],
+  "locations": [],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-09-22",
+  "due_date": "",
+  "korea": true,
+  "key": "portal:https://hd.recruiter.co.kr:129232",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "기타",
+  "job_role": "인재풀·비공고",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": null
+ },
+ {
+  "source": "portal",
+  "site": "https://hd.recruiter.co.kr",
+  "company": "HD현대마린엔진",
+  "external_id": "134687",
+  "title": "[HD현대마린엔진] 경력사원 상시모집 인재 Pool 등록",
+  "url": "https://hd.recruiter.co.kr/career/jobs/134687",
+  "fields": [],
+  "occupations": [],
+  "careers": [
+   "경력"
+  ],
+  "employments": [],
+  "locations": [],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-16",
+  "due_date": "",
+  "korea": true,
+  "key": "portal:https://hd.recruiter.co.kr:134687",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "기타",
+  "job_role": "인재풀·비공고",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": null
+ },
+ {
+  "source": "portal",
+  "site": "https://hd.recruiter.co.kr",
+  "company": "HD현대마린엔진",
+  "external_id": "137626",
+  "title": "[HD현대마린엔진] 생산 기간제 사원 채용",
+  "url": "https://hd.recruiter.co.kr/career/jobs/137626",
+  "fields": [],
+  "occupations": [],
+  "careers": [
+   "신입"
   ],
   "employments": [
    "계약직"
   ],
-  "locations": [
-   "보령"
-  ],
+  "locations": [],
   "remote": false,
   "division": "",
   "open_date": "2026-12-16",
   "due_date": "2026-12-28",
   "korea": true,
-  "key": "portal:https://recruit.hd.com:275548",
+  "key": "portal:https://hd.recruiter.co.kr:137626",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "생산·현장",
+  "job_role": "생산·품질·안전",
+  "classified_by": "title",
+  "entry_ok": true,
+  "min_years": 0
+ },
+ {
+  "source": "portal",
+  "site": "https://hd.recruiter.co.kr",
+  "company": "HD현대삼호",
+  "external_id": "137645",
+  "title": "[HD현대삼호] 발전소 중재전문가 (PJT계약직)",
+  "url": "https://hd.recruiter.co.kr/career/jobs/137645",
+  "fields": [],
+  "occupations": [],
+  "careers": [
+   "경력"
+  ],
+  "employments": [
+   "계약직"
+  ],
+  "locations": [],
+  "remote": false,
+  "division": "",
+  "open_date": "2025-12-16",
+  "due_date": "2026-12-28",
+  "korea": true,
+  "key": "portal:https://hd.recruiter.co.kr:137645",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "미분류",
+  "job_role": "미분류",
+  "classified_by": "none",
+  "entry_ok": false,
+  "min_years": null
+ },
+ {
+  "source": "portal",
+  "site": "https://hd.recruiter.co.kr",
+  "company": "HD현대삼호",
+  "external_id": "137649",
+  "title": "[HD현대삼호] 발전소 토목시공 인력 모집 (PJT계약직)",
+  "url": "https://hd.recruiter.co.kr/career/jobs/137649",
+  "fields": [],
+  "occupations": [],
+  "careers": [
+   "경력"
+  ],
+  "employments": [
+   "계약직"
+  ],
+  "locations": [],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-12-16",
+  "due_date": "2026-12-28",
+  "korea": true,
+  "key": "portal:https://hd.recruiter.co.kr:137649",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "closed_at": "",
@@ -5510,71 +5427,59 @@
  },
  {
   "source": "portal",
-  "site": "https://recruit.hd.com",
+  "site": "https://hd.recruiter.co.kr",
   "company": "HD현대삼호",
-  "external_id": "274163",
+  "external_id": "136249",
   "title": "[HD현대삼호] 중장비유도 일반계약직 채용",
   "url": "https://hd.recruiter.co.kr/career/jobs/136249",
-  "fields": [
-   "일반채용"
+  "fields": [],
+  "occupations": [],
+  "careers": [
+   "신입"
   ],
-  "occupations": [
-   "생산지원"
-  ],
-  "careers": [],
   "employments": [
    "계약직"
   ],
-  "locations": [
-   "영암"
-  ],
+  "locations": [],
   "remote": false,
   "division": "",
   "open_date": "2026-12-01",
   "due_date": "2026-12-17",
   "korea": true,
-  "key": "portal:https://recruit.hd.com:274163",
+  "key": "portal:https://hd.recruiter.co.kr:136249",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "closed_at": "",
   "missed_days": 0,
   "last_missed": "",
-  "job_group": "생산·현장",
-  "job_role": "생산·품질·안전",
-  "classified_by": "occupation",
-  "entry_ok": false,
-  "min_years": null
+  "job_group": "미분류",
+  "job_role": "미분류",
+  "classified_by": "none",
+  "entry_ok": true,
+  "min_years": 0
  },
  {
   "source": "portal",
-  "site": "https://recruit.hd.com",
+  "site": "https://hd.recruiter.co.kr",
   "company": "HD현대삼호",
-  "external_id": "275546",
+  "external_id": "137647",
   "title": "[HD현대삼호] 항만크레인 구조설계·전기설계·PM (PJT계약직)",
   "url": "https://hd.recruiter.co.kr/career/jobs/137647",
-  "fields": [
-   "일반채용"
-  ],
-  "occupations": [
-   "설계",
-   "생산관리"
-  ],
+  "fields": [],
+  "occupations": [],
   "careers": [
    "경력"
   ],
   "employments": [
    "계약직"
   ],
-  "locations": [
-   "목포",
-   "목포(영암)/부산/광양"
-  ],
+  "locations": [],
   "remote": false,
   "division": "",
   "open_date": "2026-12-16",
   "due_date": "2026-12-28",
   "korea": true,
-  "key": "portal:https://recruit.hd.com:275546",
+  "key": "portal:https://hd.recruiter.co.kr:137647",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "closed_at": "",
@@ -5588,69 +5493,26 @@
  },
  {
   "source": "portal",
-  "site": "https://recruit.hd.com",
-  "company": "HD현대이엔티",
-  "external_id": "275529",
-  "title": "'26년 4/4분기 기간제 모집 (설계/품질검사/경영지원)",
-  "url": "https://hd.recruiter.co.kr/career/jobs/137630",
-  "fields": [
-   "일반채용"
-  ],
-  "occupations": [
-   "설계",
-   "품질"
-  ],
-  "careers": [],
-  "employments": [
-   "계약직"
-  ],
-  "locations": [
-   "울산",
-   "영암"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-12-16",
-  "due_date": "2026-12-21",
-  "korea": true,
-  "key": "portal:https://recruit.hd.com:275529",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16",
-  "closed_at": "",
-  "missed_days": 0,
-  "last_missed": "",
-  "job_group": "경영지원",
-  "job_role": "인사·총무",
-  "classified_by": "title",
-  "entry_ok": false,
-  "min_years": null
- },
- {
-  "source": "portal",
-  "site": "https://recruit.hd.com",
+  "site": "https://hd.recruiter.co.kr",
   "company": "HD현대중공업",
-  "external_id": "274912",
+  "external_id": "136998",
   "title": "[HD현대중공업] 교통안전요원 기간제 모집",
   "url": "https://hd.recruiter.co.kr/career/jobs/136998",
-  "fields": [
-   "일반채용"
+  "fields": [],
+  "occupations": [],
+  "careers": [
+   "경력무관"
   ],
-  "occupations": [
-   "경영지원(안전)"
-  ],
-  "careers": [],
   "employments": [
    "계약직"
   ],
-  "locations": [
-   "울산"
-  ],
+  "locations": [],
   "remote": false,
   "division": "",
   "open_date": "2026-12-10",
   "due_date": "2026-12-17",
   "korea": true,
-  "key": "portal:https://recruit.hd.com:274912",
+  "key": "portal:https://hd.recruiter.co.kr:136998",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "closed_at": "",
@@ -5659,39 +5521,29 @@
   "job_group": "생산·현장",
   "job_role": "생산·품질·안전",
   "classified_by": "title",
-  "entry_ok": false,
-  "min_years": null
+  "entry_ok": true,
+  "min_years": 0
  },
  {
   "source": "portal",
-  "site": "https://recruit.hd.com",
+  "site": "https://hd.recruiter.co.kr",
   "company": "HD현대중공업",
-  "external_id": "246280",
+  "external_id": "102038",
   "title": "[HD현대중공업] 함정사업본부 상시 인재 POOL 등록",
   "url": "https://hd.recruiter.co.kr/career/jobs/102038",
-  "fields": [
-   "상시"
-  ],
-  "occupations": [
-   "영업",
-   "잠수함설계",
-   "함정설계"
-  ],
+  "fields": [],
+  "occupations": [],
   "careers": [
-   "경력"
+   "신입"
   ],
   "employments": [],
-  "locations": [
-   "분당(GRC)",
-   "울산/부산",
-   "울산"
-  ],
+  "locations": [],
   "remote": false,
   "division": "",
   "open_date": "2026-03-01",
   "due_date": "",
   "korea": true,
-  "key": "portal:https://recruit.hd.com:246280",
+  "key": "portal:https://hd.recruiter.co.kr:102038",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "closed_at": "",
@@ -5700,8 +5552,8 @@
   "job_group": "기타",
   "job_role": "인재풀·비공고",
   "classified_by": "title",
-  "entry_ok": false,
-  "min_years": null
+  "entry_ok": true,
+  "min_years": 0
  },
  {
   "source": "portal",
@@ -5981,6 +5833,263 @@
   "classified_by": "title",
   "entry_ok": false,
   "min_years": null
+ },
+ {
+  "source": "greeting",
+  "site": "https://kbds.career.greetinghr.com",
+  "company": "KB데이타시스템",
+  "external_id": "246019",
+  "title": "N/W 보안솔루션 운영",
+  "url": "https://kbds.career.greetinghr.com/o/246019",
+  "fields": [],
+  "occupations": [
+   "인프라/보안"
+  ],
+  "careers": [
+   "경력 4~15년"
+  ],
+  "employments": [
+   "계약직"
+  ],
+  "locations": [
+   "KB데이타시스템"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-24",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://kbds.career.greetinghr.com:246019",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "개발",
+  "job_role": "보안",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 4
+ },
+ {
+  "source": "greeting",
+  "site": "https://kbds.career.greetinghr.com",
+  "company": "KB데이타시스템",
+  "external_id": "150877",
+  "title": "[KB데이타시스템] 인재풀 등록",
+  "url": "https://kbds.career.greetinghr.com/o/150877",
+  "fields": [],
+  "occupations": [],
+  "careers": [
+   "경력무관"
+  ],
+  "employments": [
+   "계약직"
+  ],
+  "locations": [
+   "KB데이타시스템"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-10-29",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://kbds.career.greetinghr.com:150877",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "기타",
+  "job_role": "인재풀·비공고",
+  "classified_by": "title",
+  "entry_ok": true,
+  "min_years": 0
+ },
+ {
+  "source": "greeting",
+  "site": "https://kbds.career.greetinghr.com",
+  "company": "KB데이타시스템",
+  "external_id": "240526",
+  "title": "데이터베이스 운영(DBA)",
+  "url": "https://kbds.career.greetinghr.com/o/240526",
+  "fields": [],
+  "occupations": [
+   "인프라/보안"
+  ],
+  "careers": [
+   "경력 2~8년"
+  ],
+  "employments": [
+   "계약직"
+  ],
+  "locations": [
+   "서울 영등포구"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-10-15",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://kbds.career.greetinghr.com:240526",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "데이터·AI",
+  "job_role": "데이터 엔지니어",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 2
+ },
+ {
+  "source": "greeting",
+  "site": "https://kbds.career.greetinghr.com",
+  "company": "KB데이타시스템",
+  "external_id": "235380",
+  "title": "인프라 운영 관리자 (Admin)",
+  "url": "https://kbds.career.greetinghr.com/o/235380",
+  "fields": [],
+  "occupations": [
+   "인프라/보안"
+  ],
+  "careers": [
+   "경력 2~8년"
+  ],
+  "employments": [
+   "계약직"
+  ],
+  "locations": [
+   "KB데이타시스템"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-09-02",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://kbds.career.greetinghr.com:235380",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "개발",
+  "job_role": "DevOps·인프라",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 2
+ },
+ {
+  "source": "greeting",
+  "site": "https://kbds.career.greetinghr.com",
+  "company": "KB데이타시스템",
+  "external_id": "243945",
+  "title": "정보보호컨설팅 (관리 진단)",
+  "url": "https://kbds.career.greetinghr.com/o/243945",
+  "fields": [],
+  "occupations": [
+   "정보보호"
+  ],
+  "careers": [
+   "경력 10년+"
+  ],
+  "employments": [
+   "계약직"
+  ],
+  "locations": [
+   "서울 마포구"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-09",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://kbds.career.greetinghr.com:243945",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "개발",
+  "job_role": "보안",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 10
+ },
+ {
+  "source": "greeting",
+  "site": "https://kbds.career.greetinghr.com",
+  "company": "KB데이타시스템",
+  "external_id": "243957",
+  "title": "정보보호컨설팅 (모의해킹)",
+  "url": "https://kbds.career.greetinghr.com/o/243957",
+  "fields": [],
+  "occupations": [
+   "정보보호"
+  ],
+  "careers": [
+   "경력 9~5년"
+  ],
+  "employments": [
+   "계약직"
+  ],
+  "locations": [
+   "서울 마포구"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-09",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://kbds.career.greetinghr.com:243957",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "개발",
+  "job_role": "보안",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 9
+ },
+ {
+  "source": "greeting",
+  "site": "https://kbds.career.greetinghr.com",
+  "company": "KB데이타시스템",
+  "external_id": "226814",
+  "title": "통합보안관제 운영",
+  "url": "https://kbds.career.greetinghr.com/o/226814",
+  "fields": [],
+  "occupations": [
+   "인프라/보안"
+  ],
+  "careers": [
+   "경력 3~7년"
+  ],
+  "employments": [
+   "계약직"
+  ],
+  "locations": [
+   "KB데이타시스템"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-13",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://kbds.career.greetinghr.com:226814",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "개발",
+  "job_role": "보안",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 3
  },
  {
   "source": "portal",
@@ -15291,6 +15400,109 @@
   "due_date": "2027-06-30",
   "korea": true,
   "key": "portal:https://koreanair.recruiter.co.kr:120213",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "미분류",
+  "job_role": "미분류",
+  "classified_by": "none",
+  "entry_ok": true,
+  "min_years": 0
+ },
+ {
+  "source": "greeting",
+  "site": "https://dongkuksystems.career.greetinghr.com",
+  "company": "동국시스템즈",
+  "external_id": "151042",
+  "title": "[KRX사업팀] 시장감시 고도화 구축사업 투입인력",
+  "url": "https://dongkuksystems.career.greetinghr.com/o/151042",
+  "fields": [],
+  "occupations": [
+   "개발"
+  ],
+  "careers": [
+   "경력무관"
+  ],
+  "employments": [],
+  "locations": [
+   "여의도"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-10-06",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://dongkuksystems.career.greetinghr.com:151042",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "영업·사업",
+  "job_role": "사업개발·전략",
+  "classified_by": "title",
+  "entry_ok": true,
+  "min_years": 0
+ },
+ {
+  "source": "greeting",
+  "site": "https://dongkuksystems.career.greetinghr.com",
+  "company": "동국시스템즈",
+  "external_id": "246157",
+  "title": "[대외ITO사업팀] 차세대 바다로시스템 구축사업 투입인력",
+  "url": "https://dongkuksystems.career.greetinghr.com/o/246157",
+  "fields": [],
+  "occupations": [
+   "개발"
+  ],
+  "careers": [
+   "경력무관"
+  ],
+  "employments": [],
+  "locations": [],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-24",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://dongkuksystems.career.greetinghr.com:246157",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "영업·사업",
+  "job_role": "사업개발·전략",
+  "classified_by": "title",
+  "entry_ok": true,
+  "min_years": 0
+ },
+ {
+  "source": "greeting",
+  "site": "https://dongkuksystems.career.greetinghr.com",
+  "company": "동국시스템즈",
+  "external_id": "242373",
+  "title": "프로젝트 투입인력 입사지원서 접수",
+  "url": "https://dongkuksystems.career.greetinghr.com/o/242373",
+  "fields": [],
+  "occupations": [
+   "통합"
+  ],
+  "careers": [
+   "경력무관"
+  ],
+  "employments": [
+   "계약직"
+  ],
+  "locations": [],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-10-29",
+  "due_date": "",
+  "korea": true,
+  "key": "greeting:https://dongkuksystems.career.greetinghr.com:242373",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "closed_at": "",
@@ -39715,6 +39927,1307 @@
   "min_years": 5
  },
  {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "fc0f5cf0-76a6-11f1-b397-d1697cb2ed78",
+  "title": "(인재풀) 개발 부문",
+  "url": "https://careers.woorifis.com/job_posting/73Fu9eGz",
+  "fields": [
+   "인재Pool"
+  ],
+  "occupations": [],
+  "careers": [],
+  "employments": [
+   "정규직",
+   "계약직"
+  ],
+  "locations": [
+   "우리금융상암센터"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-07-03",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:fc0f5cf0-76a6-11f1-b397-d1697cb2ed78",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "기타",
+  "job_role": "인재풀·비공고",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": null
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "a73e2920-76d0-11f1-b3c9-5f69703901cb",
+  "title": "(인재풀) 보안 부문",
+  "url": "https://careers.woorifis.com/job_posting/HAqmWcxA",
+  "fields": [
+   "인재Pool"
+  ],
+  "occupations": [],
+  "careers": [],
+  "employments": [
+   "정규직",
+   "계약직"
+  ],
+  "locations": [
+   "우리금융상암센터"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-07-03",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:a73e2920-76d0-11f1-b3c9-5f69703901cb",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "기타",
+  "job_role": "인재풀·비공고",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": null
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "1aca8b40-76d1-11f1-9cb7-199169d80e35",
+  "title": "(인재풀) 인프라 부문",
+  "url": "https://careers.woorifis.com/job_posting/uqDNelUp",
+  "fields": [
+   "인재Pool"
+  ],
+  "occupations": [],
+  "careers": [],
+  "employments": [
+   "정규직",
+   "계약직"
+  ],
+  "locations": [
+   "우리금융상암센터"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-07-03",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:1aca8b40-76d1-11f1-9cb7-199169d80e35",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "기타",
+  "job_role": "인재풀·비공고",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": null
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "149513c0-76d2-11f1-b3c9-5f69703901cb",
+  "title": "(인재풀) 통합관제 부문",
+  "url": "https://careers.woorifis.com/job_posting/fYFXkSJp",
+  "fields": [
+   "인재Pool"
+  ],
+  "occupations": [],
+  "careers": [],
+  "employments": [
+   "정규직",
+   "계약직"
+  ],
+  "locations": [
+   "우리금융상암센터"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-07-03",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:149513c0-76d2-11f1-b3c9-5f69703901cb",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "기타",
+  "job_role": "인재풀·비공고",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": null
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "71a44730-76d1-11f1-9cb7-199169d80e35",
+  "title": "(인재풀) 프로젝트 PM 부문",
+  "url": "https://careers.woorifis.com/job_posting/CmYNU1Eh",
+  "fields": [
+   "인재Pool"
+  ],
+  "occupations": [],
+  "careers": [],
+  "employments": [
+   "정규직",
+   "계약직"
+  ],
+  "locations": [
+   "우리금융상암센터"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-07-03",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:71a44730-76d1-11f1-9cb7-199169d80e35",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "기타",
+  "job_role": "인재풀·비공고",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": null
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "c711bb10-bcb0-11f1-b718-956f730753b4",
+  "title": "AI Agent 개발 및 운영(계약직) 경력 채용",
+  "url": "https://careers.woorifis.com/job_posting/BXOH5qSE",
+  "fields": [
+   "개발"
+  ],
+  "occupations": [
+   "AI Agent 개발 및 운영"
+  ],
+  "careers": [
+   "경력 5~15년"
+  ],
+  "employments": [
+   "계약직"
+  ],
+  "locations": [
+   "우리금융상암센터",
+   "우리금융디지털타워"
+  ],
+  "remote": false,
+  "division": "IT공통부",
+  "open_date": "2026-09-30",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:c711bb10-bcb0-11f1-b718-956f730753b4",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "운영·CS",
+  "job_role": "운영·CS",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 5
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "b511a6a0-8a47-11f1-92d4-a344eed48f96",
+  "title": "AI 사업기획(계약직) 경력 채용",
+  "url": "https://careers.woorifis.com/job_posting/FVGIPgSQ",
+  "fields": [
+   "경영관리/지원"
+  ],
+  "occupations": [
+   "AI사업기획"
+  ],
+  "careers": [
+   "경력 5~14년"
+  ],
+  "employments": [
+   "계약직"
+  ],
+  "locations": [
+   "우리금융상암센터"
+  ],
+  "remote": false,
+  "division": "경영전략부",
+  "open_date": "2026-07-28",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:b511a6a0-8a47-11f1-92d4-a344eed48f96",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "영업·사업",
+  "job_role": "사업개발·전략",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 5
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "9f9ba310-bcac-11f1-b718-956f730753b4",
+  "title": "DBA 경력 채용",
+  "url": "https://careers.woorifis.com/job_posting/bEhdssnF",
+  "fields": [
+   "인프라"
+  ],
+  "occupations": [
+   "DBA "
+  ],
+  "careers": [
+   "경력 3~15년"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "우리금융상암센터"
+  ],
+  "remote": false,
+  "division": "인프라운영부",
+  "open_date": "2026-09-30",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:9f9ba310-bcac-11f1-b718-956f730753b4",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "데이터·AI",
+  "job_role": "데이터 엔지니어",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 3
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "4c4decb0-bcaf-11f1-b718-956f730753b4",
+  "title": "IT취약점 진단 및 개선",
+  "url": "https://careers.woorifis.com/job_posting/HcBIcY8a",
+  "fields": [
+   "경영관리/지원"
+  ],
+  "occupations": [
+   "내부통제/준법감시"
+  ],
+  "careers": [
+   "경력 3~15년"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "우리금융상암센터"
+  ],
+  "remote": false,
+  "division": "준법경영부",
+  "open_date": "2026-09-30",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:4c4decb0-bcaf-11f1-b718-956f730753b4",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "개발",
+  "job_role": "보안",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 3
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "ffce9080-e312-11f1-9d2f-2bc9d25de961",
+  "title": "PCMS/원장 정정 운영 경력 채용",
+  "url": "https://careers.woorifis.com/job_posting/MC7Udsm4",
+  "fields": [
+   "인프라"
+  ],
+  "occupations": [
+   "PCMS/원장정정"
+  ],
+  "careers": [
+   "경력 9~15년"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "우리금융상암센터"
+  ],
+  "remote": false,
+  "division": "인프라운영부",
+  "open_date": "2026-11-18",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:ffce9080-e312-11f1-9d2f-2bc9d25de961",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "운영·CS",
+  "job_role": "운영·CS",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 9
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "fe24da10-bcb0-11f1-b718-956f730753b4",
+  "title": "SAP ERP 시스템 개발 및 운영(계약직) 경력 채용",
+  "url": "https://careers.woorifis.com/job_posting/M75xaEL5",
+  "fields": [
+   "개발"
+  ],
+  "occupations": [
+   "SAP ERP 시스템 개발 및 운영"
+  ],
+  "careers": [
+   "경력 5~8년"
+  ],
+  "employments": [
+   "계약직"
+  ],
+  "locations": [
+   "우리금융상암센터"
+  ],
+  "remote": false,
+  "division": "IT공통부",
+  "open_date": "2026-09-30",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:fe24da10-bcb0-11f1-b718-956f730753b4",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "개발",
+  "job_role": "ERP·SI",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 5
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "dad56600-f870-11f1-b82a-078c72c35c2a",
+  "title": "SI 개발 프로젝트 PM/PL 경력 채용",
+  "url": "https://careers.woorifis.com/job_posting/nUc2WSzy",
+  "fields": [
+   "개발"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 9~15년"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "우리금융상암센터"
+  ],
+  "remote": false,
+  "division": "IT영업부",
+  "open_date": "2026-12-15",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:dad56600-f870-11f1-b82a-078c72c35c2a",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "개발",
+  "job_role": "ERP·SI",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 9
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "ed756360-cda4-11f1-af1e-9b1870a63d99",
+  "title": "VDI 운영/관리 경력 채용",
+  "url": "https://careers.woorifis.com/job_posting/DsJt5G2F",
+  "fields": [
+   "인프라"
+  ],
+  "occupations": [
+   "VDI"
+  ],
+  "careers": [
+   "경력 5~15년"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "우리금융상암센터"
+  ],
+  "remote": false,
+  "division": "인프라운영부",
+  "open_date": "2026-10-22",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:ed756360-cda4-11f1-af1e-9b1870a63d99",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "운영·CS",
+  "job_role": "운영·CS",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 5
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "ac4dc880-cda6-11f1-acb3-3394394bb723",
+  "title": "x86서버 운영/관리 경력 채용",
+  "url": "https://careers.woorifis.com/job_posting/WXI3Fr76",
+  "fields": [
+   "인프라"
+  ],
+  "occupations": [
+   "x86"
+  ],
+  "careers": [
+   "경력 2~15년"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "우리금융상암센터"
+  ],
+  "remote": false,
+  "division": "인프라운영부",
+  "open_date": "2026-10-22",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:ac4dc880-cda6-11f1-acb3-3394394bb723",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "운영·CS",
+  "job_role": "운영·CS",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 2
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "356869d0-bcaf-11f1-b718-956f730753b4",
+  "title": "감사 경력 채용",
+  "url": "https://careers.woorifis.com/job_posting/sEOeMifX",
+  "fields": [
+   "경영관리/지원"
+  ],
+  "occupations": [
+   "감사"
+  ],
+  "careers": [
+   "경력 3년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "우리금융상암센터"
+  ],
+  "remote": false,
+  "division": "경영전략부",
+  "open_date": "2026-09-30",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:356869d0-bcaf-11f1-b718-956f730753b4",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "경영지원",
+  "job_role": "재무·회계·법무",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 3
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "0fff4780-bd69-11f1-9e46-89596031d7df",
+  "title": "네트워크 보안솔루션운영 경력 채용",
+  "url": "https://careers.woorifis.com/job_posting/52KZ8qlE",
+  "fields": [
+   "보안"
+  ],
+  "occupations": [
+   "네트워크 보안솔루션 운영"
+  ],
+  "careers": [
+   "경력 3~15년"
+  ],
+  "employments": [
+   "정규직",
+   "계약직"
+  ],
+  "locations": [
+   "우리금융상암센터"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-10-01",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:0fff4780-bd69-11f1-9e46-89596031d7df",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "개발",
+  "job_role": "보안",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 3
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "1dd4efa0-e720-11f1-9adc-af181fe8921a",
+  "title": "네트워크 운영/관리 경력 채용",
+  "url": "https://careers.woorifis.com/job_posting/TTYD7rpV",
+  "fields": [
+   "인프라"
+  ],
+  "occupations": [
+   "네트워크 운영/관리 "
+  ],
+  "careers": [
+   "경력 5~15년"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "우리금융상암센터"
+  ],
+  "remote": false,
+  "division": "인프라운영부",
+  "open_date": "2026-11-23",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:1dd4efa0-e720-11f1-9adc-af181fe8921a",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "운영·CS",
+  "job_role": "운영·CS",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 5
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "0bc34af0-c6be-11f1-adb1-cdaf6ad11a6b",
+  "title": "단말 보안솔루션 운영 경력 채용",
+  "url": "https://careers.woorifis.com/job_posting/Kyln9O5x",
+  "fields": [
+   "보안"
+  ],
+  "occupations": [
+   "단말 보안솔루션 운영"
+  ],
+  "careers": [
+   "경력 3~10년"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "우리금융상암센터"
+  ],
+  "remote": false,
+  "division": "정보보안부",
+  "open_date": "2026-10-13",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:0bc34af0-c6be-11f1-adb1-cdaf6ad11a6b",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "개발",
+  "job_role": "보안",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 3
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "f172c230-bcad-11f1-b718-956f730753b4",
+  "title": "데이터센터 기계설비관리 경력 채용",
+  "url": "https://careers.woorifis.com/job_posting/2TWbvKDI",
+  "fields": [
+   "인프라"
+  ],
+  "occupations": [
+   "데이터센터 기계설비관리"
+  ],
+  "careers": [
+   "경력 5~8년"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "우리금융상암센터"
+  ],
+  "remote": false,
+  "division": "IT지원부",
+  "open_date": "2026-09-30",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:f172c230-bcad-11f1-b718-956f730753b4",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "생산·현장",
+  "job_role": "생산·품질·안전",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 5
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "0b701b10-bd6c-11f1-9e46-89596031d7df",
+  "title": "데이터센터 운영서비스 현장대리인 경력 채용",
+  "url": "https://careers.woorifis.com/job_posting/BEacU1tM",
+  "fields": [
+   "보험사업"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 10년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "우리금융상암센터"
+  ],
+  "remote": false,
+  "division": "IT영업부",
+  "open_date": "2026-10-01",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:0b701b10-bd6c-11f1-9e46-89596031d7df",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "운영·CS",
+  "job_role": "운영·CS",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 10
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "0334e420-bd4f-11f1-940e-35fdcf64324c",
+  "title": "문서보안솔루션 경력 채용",
+  "url": "https://careers.woorifis.com/job_posting/tg1xhhPU",
+  "fields": [
+   "보안"
+  ],
+  "occupations": [
+   "문서보안솔루션"
+  ],
+  "careers": [
+   "경력 3~10년"
+  ],
+  "employments": [
+   "정규직",
+   "계약직"
+  ],
+  "locations": [
+   "우리금융상암센터"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-10-01",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:0334e420-bd4f-11f1-940e-35fdcf64324c",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "개발",
+  "job_role": "보안",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 3
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "79ead300-bcae-11f1-b718-956f730753b4",
+  "title": "미들웨어 운영 경력 채용",
+  "url": "https://careers.woorifis.com/job_posting/nHEwdWhl",
+  "fields": [
+   "인프라"
+  ],
+  "occupations": [
+   "미들웨어 운영"
+  ],
+  "careers": [
+   "경력 2년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "우리금융상암센터"
+  ],
+  "remote": false,
+  "division": "인프라운영부",
+  "open_date": "2026-09-30",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:79ead300-bcae-11f1-b718-956f730753b4",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "운영·CS",
+  "job_role": "운영·CS",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 2
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "afdf0d20-bcb1-11f1-b718-956f730753b4",
+  "title": "보험 도메인 IT 개발 PL 경력 채용",
+  "url": "https://careers.woorifis.com/job_posting/fs4xYVhk",
+  "fields": [
+   "보험사업"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 9년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "우리금융상암센터",
+   "고객사"
+  ],
+  "remote": false,
+  "division": "IT영업부",
+  "open_date": "2026-09-30",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:afdf0d20-bcb1-11f1-b718-956f730753b4",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "개발",
+  "job_role": "소프트웨어·R&D 일반",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 9
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "dbdad120-bcb1-11f1-b718-956f730753b4",
+  "title": "보험 사업 기획 경력 채용",
+  "url": "https://careers.woorifis.com/job_posting/DbyXtRj4",
+  "fields": [
+   "보험사업"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 8~15년"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "우리금융상암센터"
+  ],
+  "remote": false,
+  "division": "IT영업부",
+  "open_date": "2026-09-30",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:dbdad120-bcb1-11f1-b718-956f730753b4",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "영업·사업",
+  "job_role": "사업개발·전략",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 8
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "a3183040-be18-11f1-bdd3-c7593ea518b8",
+  "title": "보험업무지원(채널) 경력 채용",
+  "url": "https://careers.woorifis.com/job_posting/8aeIq02d",
+  "fields": [
+   "보험사업"
+  ],
+  "occupations": [
+   "보험업무지원"
+  ],
+  "careers": [
+   "경력 5~8년"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "우리금융상암센터"
+  ],
+  "remote": false,
+  "division": "IT영업부",
+  "open_date": "2026-10-02",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:a3183040-be18-11f1-bdd3-c7593ea518b8",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "경영지원",
+  "job_role": "인사·총무",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 5
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "09cb32c0-bd6e-11f1-9e46-89596031d7df",
+  "title": "보험업무지원(코어) 경력 채용",
+  "url": "https://careers.woorifis.com/job_posting/zdf9Evlh",
+  "fields": [
+   "보험사업"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 8년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "우리금융상암센터"
+  ],
+  "remote": false,
+  "division": "IT영업부",
+  "open_date": "2026-10-01",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:09cb32c0-bd6e-11f1-9e46-89596031d7df",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "경영지원",
+  "job_role": "인사·총무",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 8
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "03be4dc0-bcb2-11f1-b718-956f730753b4",
+  "title": "생명보험사 외주개발팀 PM 경력 채용",
+  "url": "https://careers.woorifis.com/job_posting/uE3c19Qb",
+  "fields": [
+   "보험사업"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 9~15년"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "우리금융상암센터",
+   "고객사"
+  ],
+  "remote": false,
+  "division": "IT영업부",
+  "open_date": "2026-09-30",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:03be4dc0-bcb2-11f1-b718-956f730753b4",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "기획·PM",
+  "job_role": "PM·PO",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 9
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "e56e37b0-dcd0-11f1-a0da-7d5231f00a23",
+  "title": "솔루션 개발 PL 경력 채용",
+  "url": "https://careers.woorifis.com/job_posting/8EJjdCKB",
+  "fields": [
+   "개발"
+  ],
+  "occupations": [
+   "솔루션 개발"
+  ],
+  "careers": [
+   "경력 8~15년"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "우리금융상암센터"
+  ],
+  "remote": false,
+  "division": "IT공통부",
+  "open_date": "2026-11-10",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:e56e37b0-dcd0-11f1-a0da-7d5231f00a23",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "개발",
+  "job_role": "소프트웨어·R&D 일반",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 8
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "03e328c0-d76a-11f1-8c7e-7d707747e0d0",
+  "title": "시스템 개발 및 운영(책임급) 경력 채용",
+  "url": "https://careers.woorifis.com/job_posting/95TSWFxh",
+  "fields": [
+   "개발"
+  ],
+  "occupations": [
+   "시스템 개발 및 운영"
+  ],
+  "careers": [
+   "경력 9~15년"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "우리금융상암센터",
+   "광화문 우리카드 본사"
+  ],
+  "remote": false,
+  "division": "IT공통부",
+  "open_date": "2026-11-03",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:03e328c0-d76a-11f1-8c7e-7d707747e0d0",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "운영·CS",
+  "job_role": "운영·CS",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 9
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "8af7d310-cd24-11f1-97df-bf9d4cf8f220",
+  "title": "시스템 운영 경력 채용",
+  "url": "https://careers.woorifis.com/job_posting/9PoX7kBx",
+  "fields": [
+   "인프라"
+  ],
+  "occupations": [
+   "시스템  운영"
+  ],
+  "careers": [
+   "경력 5년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "우리금융상암센터"
+  ],
+  "remote": false,
+  "division": "인프라적용부",
+  "open_date": "2026-10-21",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:8af7d310-cd24-11f1-97df-bf9d4cf8f220",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "운영·CS",
+  "job_role": "운영·CS",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 5
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "96c06a80-bcae-11f1-b718-956f730753b4",
+  "title": "인프라 관리자 경력 채용",
+  "url": "https://careers.woorifis.com/job_posting/iIXpXdGg",
+  "fields": [
+   "인프라"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 12~20년"
+  ],
+  "employments": [
+   "정규직",
+   "계약직"
+  ],
+  "locations": [
+   "우리금융상암센터"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-09-30",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:96c06a80-bcae-11f1-b718-956f730753b4",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "개발",
+  "job_role": "DevOps·인프라",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 12
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "63ef01f0-bcb0-11f1-b718-956f730753b4",
+  "title": "정보보안 관리자 경력 채용",
+  "url": "https://careers.woorifis.com/job_posting/Awt06xvh",
+  "fields": [
+   "보안"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 12~20년"
+  ],
+  "employments": [
+   "정규직",
+   "계약직"
+  ],
+  "locations": [
+   "우리금융상암센터"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-09-30",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:63ef01f0-bcb0-11f1-b718-956f730753b4",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "개발",
+  "job_role": "보안",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 12
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "b0b02020-bcae-11f1-b718-956f730753b4",
+  "title": "클라우드 운영/관리 경력 채용",
+  "url": "https://careers.woorifis.com/job_posting/7FdIZRDT",
+  "fields": [
+   "인프라"
+  ],
+  "occupations": [
+   "클라우드 운영/관리 "
+  ],
+  "careers": [
+   "경력 5년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "우리금융상암센터"
+  ],
+  "remote": false,
+  "division": "인프라적용부",
+  "open_date": "2026-09-30",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:b0b02020-bcae-11f1-b718-956f730753b4",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "운영·CS",
+  "job_role": "운영·CS",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 5
+ },
+ {
+  "source": "ninehire",
+  "site": "https://careers.woorifis.com",
+  "company": "우리FIS",
+  "external_id": "cd6e10f0-bcae-11f1-b718-956f730753b4",
+  "title": "퍼블릭클라우드 SA 경력 채용",
+  "url": "https://careers.woorifis.com/job_posting/NKRBN3te",
+  "fields": [
+   "인프라"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 9년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "우리금융상암센터"
+  ],
+  "remote": false,
+  "division": "경영전략부",
+  "open_date": "2026-09-30",
+  "due_date": "",
+  "korea": true,
+  "key": "ninehire:https://careers.woorifis.com:cd6e10f0-bcae-11f1-b718-956f730753b4",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "개발",
+  "job_role": "DevOps·인프라",
+  "classified_by": "field",
+  "entry_ok": false,
+  "min_years": 9
+ },
+ {
   "source": "greeting",
   "site": "https://thinkbig.career.greetinghr.com",
   "company": "웅진씽크빅",
@@ -48747,6 +50260,413 @@
   "min_years": 7
  },
  {
+  "source": "greeting",
+  "site": "https://kolonbenit.career.greetinghr.com",
+  "company": "코오롱베니트",
+  "external_id": "237708",
+  "title": "[QA] IT품질관리",
+  "url": "https://kolonbenit.career.greetinghr.com/o/237708",
+  "fields": [],
+  "occupations": [
+   "IT기술"
+  ],
+  "careers": [
+   "경력 5년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "과천 본사"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-01",
+  "due_date": "2026-12-31",
+  "korea": true,
+  "key": "greeting:https://kolonbenit.career.greetinghr.com:237708",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "생산·현장",
+  "job_role": "생산·품질·안전",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 5
+ },
+ {
+  "source": "greeting",
+  "site": "https://kolonbenit.career.greetinghr.com",
+  "company": "코오롱베니트",
+  "external_id": "242726",
+  "title": "[Sales] IoT 솔루션 영업",
+  "url": "https://kolonbenit.career.greetinghr.com/o/242726",
+  "fields": [],
+  "occupations": [
+   "IT기술"
+  ],
+  "careers": [
+   "경력 5년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "과천 본사"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-10-30",
+  "due_date": "2026-12-20",
+  "korea": true,
+  "key": "greeting:https://kolonbenit.career.greetinghr.com:242726",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "영업·사업",
+  "job_role": "영업·세일즈",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 5
+ },
+ {
+  "source": "greeting",
+  "site": "https://kolonbenit.career.greetinghr.com",
+  "company": "코오롱베니트",
+  "external_id": "244089",
+  "title": "[Tech] FDE(Forward Deployed Engineer)",
+  "url": "https://kolonbenit.career.greetinghr.com/o/244089",
+  "fields": [],
+  "occupations": [
+   "IT기술"
+  ],
+  "careers": [
+   "경력 5년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "과천 본사"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-12-13",
+  "due_date": "2026-12-31",
+  "korea": true,
+  "key": "greeting:https://kolonbenit.career.greetinghr.com:244089",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "개발",
+  "job_role": "소프트웨어·R&D 일반",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 5
+ },
+ {
+  "source": "greeting",
+  "site": "https://kolonbenit.career.greetinghr.com",
+  "company": "코오롱베니트",
+  "external_id": "245093",
+  "title": "[Tech] MinIO 엔지니어 (Object Storage)",
+  "url": "https://kolonbenit.career.greetinghr.com/o/245093",
+  "fields": [],
+  "occupations": [
+   "IT기술"
+  ],
+  "careers": [
+   "경력 3년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "과천 본사"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-16",
+  "due_date": "2026-12-31",
+  "korea": true,
+  "key": "greeting:https://kolonbenit.career.greetinghr.com:245093",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "개발",
+  "job_role": "소프트웨어·R&D 일반",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 3
+ },
+ {
+  "source": "greeting",
+  "site": "https://kolonbenit.career.greetinghr.com",
+  "company": "코오롱베니트",
+  "external_id": "245080",
+  "title": "[Tech] 데이터 엔지니어",
+  "url": "https://kolonbenit.career.greetinghr.com/o/245080",
+  "fields": [],
+  "occupations": [
+   "IT기술"
+  ],
+  "careers": [
+   "경력 8년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "과천 본사"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-16",
+  "due_date": "2026-12-31",
+  "korea": true,
+  "key": "greeting:https://kolonbenit.career.greetinghr.com:245080",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "데이터·AI",
+  "job_role": "데이터 엔지니어",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 8
+ },
+ {
+  "source": "greeting",
+  "site": "https://kolonbenit.career.greetinghr.com",
+  "company": "코오롱베니트",
+  "external_id": "245095",
+  "title": "[Tech] 데이터&AI 엔지니어",
+  "url": "https://kolonbenit.career.greetinghr.com/o/245095",
+  "fields": [],
+  "occupations": [
+   "IT기술"
+  ],
+  "careers": [
+   "경력 1년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "과천 본사"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-16",
+  "due_date": "2026-12-31",
+  "korea": true,
+  "key": "greeting:https://kolonbenit.career.greetinghr.com:245095",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "데이터·AI",
+  "job_role": "ML·AI 엔지니어",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 1
+ },
+ {
+  "source": "greeting",
+  "site": "https://kolonbenit.career.greetinghr.com",
+  "company": "코오롱베니트",
+  "external_id": "245087",
+  "title": "[Tech] 데이터플랫폼 엔지니어(TA)",
+  "url": "https://kolonbenit.career.greetinghr.com/o/245087",
+  "fields": [],
+  "occupations": [
+   "IT기술"
+  ],
+  "careers": [
+   "경력 5년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "과천 본사"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-16",
+  "due_date": "2026-12-31",
+  "korea": true,
+  "key": "greeting:https://kolonbenit.career.greetinghr.com:245087",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "데이터·AI",
+  "job_role": "데이터 엔지니어",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 5
+ },
+ {
+  "source": "greeting",
+  "site": "https://kolonbenit.career.greetinghr.com",
+  "company": "코오롱베니트",
+  "external_id": "238780",
+  "title": "[Tech] 클라우드 엔지니어",
+  "url": "https://kolonbenit.career.greetinghr.com/o/238780",
+  "fields": [],
+  "occupations": [
+   "IT기술"
+  ],
+  "careers": [
+   "경력 4년+"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "과천 본사"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-01",
+  "due_date": "2026-12-31",
+  "korea": true,
+  "key": "greeting:https://kolonbenit.career.greetinghr.com:238780",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "개발",
+  "job_role": "DevOps·인프라",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 4
+ },
+ {
+  "source": "greeting",
+  "site": "https://kolonbenit.career.greetinghr.com",
+  "company": "코오롱베니트",
+  "external_id": "245101",
+  "title": "[개발/운영] SAP PP모듈 개발운영",
+  "url": "https://kolonbenit.career.greetinghr.com/o/245101",
+  "fields": [],
+  "occupations": [
+   "IT기술"
+  ],
+  "careers": [
+   "경력 5~10년"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "구미 사무소"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-16",
+  "due_date": "2026-12-31",
+  "korea": true,
+  "key": "greeting:https://kolonbenit.career.greetinghr.com:245101",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "개발",
+  "job_role": "ERP·SI",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 5
+ },
+ {
+  "source": "greeting",
+  "site": "https://kolonbenit.career.greetinghr.com",
+  "company": "코오롱베니트",
+  "external_id": "248177",
+  "title": "[개발/운영] 플랫폼 개발운영",
+  "url": "https://kolonbenit.career.greetinghr.com/o/248177",
+  "fields": [],
+  "occupations": [
+   "IT기술"
+  ],
+  "careers": [
+   "경력 3~8년"
+  ],
+  "employments": [
+   "정규직"
+  ],
+  "locations": [
+   "과천 본사"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-12-11",
+  "due_date": "2026-12-31",
+  "korea": true,
+  "key": "greeting:https://kolonbenit.career.greetinghr.com:248177",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "운영·CS",
+  "job_role": "운영·CS",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 3
+ },
+ {
+  "source": "greeting",
+  "site": "https://kolonbenit.career.greetinghr.com",
+  "company": "코오롱베니트",
+  "external_id": "241738",
+  "title": "[계약직] 제조시스템 엔지니어",
+  "url": "https://kolonbenit.career.greetinghr.com/o/241738",
+  "fields": [],
+  "occupations": [
+   "IT기술"
+  ],
+  "careers": [
+   "경력 5년+"
+  ],
+  "employments": [
+   "계약직"
+  ],
+  "locations": [
+   "과천 본사"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-10-23",
+  "due_date": "2026-12-31",
+  "korea": true,
+  "key": "greeting:https://kolonbenit.career.greetinghr.com:241738",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "개발",
+  "job_role": "DevOps·인프라",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 5
+ },
+ {
   "source": "greenhouse",
   "site": "https://boards.greenhouse.io/coupang",
   "company": "쿠팡",
@@ -54907,6 +56827,40 @@
   "source": "greenhouse",
   "site": "https://boards.greenhouse.io/coupang",
   "company": "쿠팡",
+  "external_id": "7944593",
+  "title": "Senior Business Analyst",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=7944593",
+  "fields": [
+   "CP One Japan (Rocket Now)"
+  ],
+  "occupations": [],
+  "careers": [],
+  "employments": [],
+  "locations": [
+   "Tokyo, Japan",
+   "Tokyo"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-05-19",
+  "due_date": "",
+  "korea": false,
+  "key": "greenhouse:https://boards.greenhouse.io/coupang:7944593",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "영업·사업",
+  "job_role": "사업개발·전략",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": null
+ },
+ {
+  "source": "greenhouse",
+  "site": "https://boards.greenhouse.io/coupang",
+  "company": "쿠팡",
   "external_id": "8455828",
   "title": "Senior Business Analyst",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8455828",
@@ -54938,40 +56892,6 @@
   "classified_by": "title",
   "entry_ok": false,
   "min_years": 5
- },
- {
-  "source": "greenhouse",
-  "site": "https://boards.greenhouse.io/coupang",
-  "company": "쿠팡",
-  "external_id": "7944593",
-  "title": "Senior Business Analyst",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=7944593",
-  "fields": [
-   "CP One Japan (Rocket Now)"
-  ],
-  "occupations": [],
-  "careers": [],
-  "employments": [],
-  "locations": [
-   "Tokyo, Japan",
-   "Tokyo"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-05-19",
-  "due_date": "",
-  "korea": false,
-  "key": "greenhouse:https://boards.greenhouse.io/coupang:7944593",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16",
-  "closed_at": "",
-  "missed_days": 0,
-  "last_missed": "",
-  "job_group": "영업·사업",
-  "job_role": "사업개발·전략",
-  "classified_by": "title",
-  "entry_ok": false,
-  "min_years": null
  },
  {
   "source": "greenhouse",
@@ -56816,42 +58736,6 @@
   "source": "greenhouse",
   "site": "https://boards.greenhouse.io/coupang",
   "company": "쿠팡",
-  "external_id": "8455803",
-  "title": "Senior Product Manager (Fraud Detection)",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8455803",
-  "fields": [
-   "eCommerce Product"
-  ],
-  "occupations": [],
-  "careers": [
-   "경력 6년+ (본문)"
-  ],
-  "employments": [],
-  "locations": [
-   "Taipei, Taiwan",
-   "Taipei"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-12-10",
-  "due_date": "",
-  "korea": false,
-  "key": "greenhouse:https://boards.greenhouse.io/coupang:8455803",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16",
-  "closed_at": "",
-  "missed_days": 0,
-  "last_missed": "",
-  "job_group": "기획·PM",
-  "job_role": "PM·PO",
-  "classified_by": "title",
-  "entry_ok": false,
-  "min_years": 6
- },
- {
-  "source": "greenhouse",
-  "site": "https://boards.greenhouse.io/coupang",
-  "company": "쿠팡",
   "external_id": "8455793",
   "title": "Senior Product Manager (Fraud Detection)",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8455793",
@@ -56873,6 +58757,42 @@
   "due_date": "",
   "korea": false,
   "key": "greenhouse:https://boards.greenhouse.io/coupang:8455793",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "기획·PM",
+  "job_role": "PM·PO",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 6
+ },
+ {
+  "source": "greenhouse",
+  "site": "https://boards.greenhouse.io/coupang",
+  "company": "쿠팡",
+  "external_id": "8455803",
+  "title": "Senior Product Manager (Fraud Detection)",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8455803",
+  "fields": [
+   "eCommerce Product"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 6년+ (본문)"
+  ],
+  "employments": [],
+  "locations": [
+   "Taipei, Taiwan",
+   "Taipei"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-12-10",
+  "due_date": "",
+  "korea": false,
+  "key": "greenhouse:https://boards.greenhouse.io/coupang:8455803",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "closed_at": "",
@@ -57957,6 +59877,40 @@
   "source": "greenhouse",
   "site": "https://boards.greenhouse.io/coupang",
   "company": "쿠팡",
+  "external_id": "8048155",
+  "title": "Senior Staff Data Scientist",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8048155",
+  "fields": [
+   "Eats Tech"
+  ],
+  "occupations": [],
+  "careers": [],
+  "employments": [],
+  "locations": [
+   "Seoul, South Korea",
+   "Seoul"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-08-11",
+  "due_date": "",
+  "korea": true,
+  "key": "greenhouse:https://boards.greenhouse.io/coupang:8048155",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "데이터·AI",
+  "job_role": "데이터 분석·사이언스",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": null
+ },
+ {
+  "source": "greenhouse",
+  "site": "https://boards.greenhouse.io/coupang",
+  "company": "쿠팡",
   "external_id": "8239021",
   "title": "Senior Staff Data Scientist",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8239021",
@@ -57988,40 +59942,6 @@
   "classified_by": "title",
   "entry_ok": false,
   "min_years": 10
- },
- {
-  "source": "greenhouse",
-  "site": "https://boards.greenhouse.io/coupang",
-  "company": "쿠팡",
-  "external_id": "8048155",
-  "title": "Senior Staff Data Scientist",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8048155",
-  "fields": [
-   "Eats Tech"
-  ],
-  "occupations": [],
-  "careers": [],
-  "employments": [],
-  "locations": [
-   "Seoul, South Korea",
-   "Seoul"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-08-11",
-  "due_date": "",
-  "korea": true,
-  "key": "greenhouse:https://boards.greenhouse.io/coupang:8048155",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16",
-  "closed_at": "",
-  "missed_days": 0,
-  "last_missed": "",
-  "job_group": "데이터·AI",
-  "job_role": "데이터 분석·사이언스",
-  "classified_by": "title",
-  "entry_ok": false,
-  "min_years": null
  },
  {
   "source": "greenhouse",
@@ -59809,42 +61729,6 @@
   "source": "greenhouse",
   "site": "https://boards.greenhouse.io/coupang",
   "company": "쿠팡",
-  "external_id": "8070738",
-  "title": "Sr. Staff Software Engineer",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8070738",
-  "fields": [
-   "Coupang Intelligent Cloud (CIC)"
-  ],
-  "occupations": [],
-  "careers": [
-   "경력 8년+ (본문)"
-  ],
-  "employments": [],
-  "locations": [
-   "Mountain View, USA; Seattle, USA",
-   "Seattle"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-07-16",
-  "due_date": "",
-  "korea": false,
-  "key": "greenhouse:https://boards.greenhouse.io/coupang:8070738",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16",
-  "closed_at": "",
-  "missed_days": 0,
-  "last_missed": "",
-  "job_group": "개발",
-  "job_role": "소프트웨어·R&D 일반",
-  "classified_by": "title",
-  "entry_ok": false,
-  "min_years": 8
- },
- {
-  "source": "greenhouse",
-  "site": "https://boards.greenhouse.io/coupang",
-  "company": "쿠팡",
   "external_id": "8444589",
   "title": "Sr. Staff Software Engineer",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8444589",
@@ -59876,6 +61760,42 @@
   "classified_by": "title",
   "entry_ok": false,
   "min_years": 12
+ },
+ {
+  "source": "greenhouse",
+  "site": "https://boards.greenhouse.io/coupang",
+  "company": "쿠팡",
+  "external_id": "8070738",
+  "title": "Sr. Staff Software Engineer",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8070738",
+  "fields": [
+   "Coupang Intelligent Cloud (CIC)"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 8년+ (본문)"
+  ],
+  "employments": [],
+  "locations": [
+   "Mountain View, USA; Seattle, USA",
+   "Seattle"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-07-16",
+  "due_date": "",
+  "korea": false,
+  "key": "greenhouse:https://boards.greenhouse.io/coupang:8070738",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "개발",
+  "job_role": "소프트웨어·R&D 일반",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 8
  },
  {
   "source": "greenhouse",
@@ -60095,42 +62015,6 @@
   "source": "greenhouse",
   "site": "https://boards.greenhouse.io/coupang",
   "company": "쿠팡",
-  "external_id": "8345259",
-  "title": "Staff Back-end Engineer (Rocket Pay)",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8345259",
-  "fields": [
-   "Supernova"
-  ],
-  "occupations": [],
-  "careers": [
-   "경력 8년+ (본문)"
-  ],
-  "employments": [],
-  "locations": [
-   "Seoul, South Korea",
-   "Seoul"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-11-09",
-  "due_date": "",
-  "korea": true,
-  "key": "greenhouse:https://boards.greenhouse.io/coupang:8345259",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16",
-  "closed_at": "",
-  "missed_days": 0,
-  "last_missed": "",
-  "job_group": "개발",
-  "job_role": "백엔드",
-  "classified_by": "title",
-  "entry_ok": false,
-  "min_years": 8
- },
- {
-  "source": "greenhouse",
-  "site": "https://boards.greenhouse.io/coupang",
-  "company": "쿠팡",
   "external_id": "8236155",
   "title": "Staff Back-end Engineer (Rocket Pay)",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8236155",
@@ -60162,6 +62046,42 @@
   "classified_by": "title",
   "entry_ok": false,
   "min_years": 10
+ },
+ {
+  "source": "greenhouse",
+  "site": "https://boards.greenhouse.io/coupang",
+  "company": "쿠팡",
+  "external_id": "8345259",
+  "title": "Staff Back-end Engineer (Rocket Pay)",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8345259",
+  "fields": [
+   "Supernova"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 8년+ (본문)"
+  ],
+  "employments": [],
+  "locations": [
+   "Seoul, South Korea",
+   "Seoul"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-09",
+  "due_date": "",
+  "korea": true,
+  "key": "greenhouse:https://boards.greenhouse.io/coupang:8345259",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "개발",
+  "job_role": "백엔드",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 8
  },
  {
   "source": "greenhouse",
@@ -60275,42 +62195,6 @@
   "source": "greenhouse",
   "site": "https://boards.greenhouse.io/coupang",
   "company": "쿠팡",
-  "external_id": "8194727",
-  "title": "Staff Backend Engineer",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8194727",
-  "fields": [
-   "zz-Evergreen Requisition"
-  ],
-  "occupations": [],
-  "careers": [
-   "경력 5년+ (본문)"
-  ],
-  "employments": [],
-  "locations": [
-   "Singapore; Singapore, Singapore",
-   "Singapore "
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-09-18",
-  "due_date": "",
-  "korea": false,
-  "key": "greenhouse:https://boards.greenhouse.io/coupang:8194727",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16",
-  "closed_at": "",
-  "missed_days": 0,
-  "last_missed": "",
-  "job_group": "개발",
-  "job_role": "백엔드",
-  "classified_by": "title",
-  "entry_ok": false,
-  "min_years": 5
- },
- {
-  "source": "greenhouse",
-  "site": "https://boards.greenhouse.io/coupang",
-  "company": "쿠팡",
   "external_id": "8302815",
   "title": "Staff Backend Engineer",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8302815",
@@ -60332,6 +62216,42 @@
   "due_date": "",
   "korea": false,
   "key": "greenhouse:https://boards.greenhouse.io/coupang:8302815",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "개발",
+  "job_role": "백엔드",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 5
+ },
+ {
+  "source": "greenhouse",
+  "site": "https://boards.greenhouse.io/coupang",
+  "company": "쿠팡",
+  "external_id": "8194727",
+  "title": "Staff Backend Engineer",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8194727",
+  "fields": [
+   "zz-Evergreen Requisition"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 5년+ (본문)"
+  ],
+  "employments": [],
+  "locations": [
+   "Singapore; Singapore, Singapore",
+   "Singapore "
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-09-18",
+  "due_date": "",
+  "korea": false,
+  "key": "greenhouse:https://boards.greenhouse.io/coupang:8194727",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "closed_at": "",
@@ -61170,41 +63090,6 @@
   "source": "greenhouse",
   "site": "https://boards.greenhouse.io/coupang",
   "company": "쿠팡",
-  "external_id": "8338334",
-  "title": "Staff Engineer - Cloud Backend Engineering",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8338334",
-  "fields": [
-   "Tech Infrastructure"
-  ],
-  "occupations": [],
-  "careers": [
-   "경력 7년+ (본문)"
-  ],
-  "employments": [],
-  "locations": [
-   "Bengaluru"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-11-05",
-  "due_date": "",
-  "korea": false,
-  "key": "greenhouse:https://boards.greenhouse.io/coupang:8338334",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16",
-  "closed_at": "",
-  "missed_days": 0,
-  "last_missed": "",
-  "job_group": "개발",
-  "job_role": "백엔드",
-  "classified_by": "title",
-  "entry_ok": false,
-  "min_years": 7
- },
- {
-  "source": "greenhouse",
-  "site": "https://boards.greenhouse.io/coupang",
-  "company": "쿠팡",
   "external_id": "8338330",
   "title": "Staff Engineer - Cloud Backend Engineering",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8338330",
@@ -61235,6 +63120,41 @@
   "classified_by": "title",
   "entry_ok": false,
   "min_years": 10
+ },
+ {
+  "source": "greenhouse",
+  "site": "https://boards.greenhouse.io/coupang",
+  "company": "쿠팡",
+  "external_id": "8338334",
+  "title": "Staff Engineer - Cloud Backend Engineering",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8338334",
+  "fields": [
+   "Tech Infrastructure"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 7년+ (본문)"
+  ],
+  "employments": [],
+  "locations": [
+   "Bengaluru"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-05",
+  "due_date": "",
+  "korea": false,
+  "key": "greenhouse:https://boards.greenhouse.io/coupang:8338334",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "개발",
+  "job_role": "백엔드",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 7
  },
  {
   "source": "greenhouse",
@@ -62657,41 +64577,6 @@
   "source": "greenhouse",
   "site": "https://boards.greenhouse.io/coupang",
   "company": "쿠팡",
-  "external_id": "8401284",
-  "title": "Staff, Backend Engineer (Monetization) - Coupang Play",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8401284",
-  "fields": [
-   "zz-Evergreen Requisition"
-  ],
-  "occupations": [],
-  "careers": [
-   "경력 8년+ (본문)"
-  ],
-  "employments": [],
-  "locations": [
-   "Singapore"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-11-18",
-  "due_date": "",
-  "korea": false,
-  "key": "greenhouse:https://boards.greenhouse.io/coupang:8401284",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16",
-  "closed_at": "",
-  "missed_days": 0,
-  "last_missed": "",
-  "job_group": "개발",
-  "job_role": "백엔드",
-  "classified_by": "title",
-  "entry_ok": false,
-  "min_years": 8
- },
- {
-  "source": "greenhouse",
-  "site": "https://boards.greenhouse.io/coupang",
-  "company": "쿠팡",
   "external_id": "8394940",
   "title": "Staff, Backend Engineer (Monetization) - Coupang Play",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8394940",
@@ -62728,37 +64613,36 @@
   "source": "greenhouse",
   "site": "https://boards.greenhouse.io/coupang",
   "company": "쿠팡",
-  "external_id": "8354858",
-  "title": "Staff, Data Analyst (Analytics Team) - Coupang Play",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8354858",
+  "external_id": "8401284",
+  "title": "Staff, Backend Engineer (Monetization) - Coupang Play",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8401284",
   "fields": [
    "zz-Evergreen Requisition"
   ],
   "occupations": [],
   "careers": [
-   "경력 5년+ (본문)"
+   "경력 8년+ (본문)"
   ],
   "employments": [],
   "locations": [
-   "Seoul, South Korea",
-   "Seoul"
+   "Singapore"
   ],
   "remote": false,
   "division": "",
-  "open_date": "2026-11-05",
+  "open_date": "2026-11-18",
   "due_date": "",
-  "korea": true,
-  "key": "greenhouse:https://boards.greenhouse.io/coupang:8354858",
+  "korea": false,
+  "key": "greenhouse:https://boards.greenhouse.io/coupang:8401284",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "closed_at": "",
   "missed_days": 0,
   "last_missed": "",
-  "job_group": "데이터·AI",
-  "job_role": "데이터 분석·사이언스",
+  "job_group": "개발",
+  "job_role": "백엔드",
   "classified_by": "title",
   "entry_ok": false,
-  "min_years": 5
+  "min_years": 8
  },
  {
   "source": "greenhouse",
@@ -62785,6 +64669,42 @@
   "due_date": "",
   "korea": false,
   "key": "greenhouse:https://boards.greenhouse.io/coupang:8354810",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "데이터·AI",
+  "job_role": "데이터 분석·사이언스",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 5
+ },
+ {
+  "source": "greenhouse",
+  "site": "https://boards.greenhouse.io/coupang",
+  "company": "쿠팡",
+  "external_id": "8354858",
+  "title": "Staff, Data Analyst (Analytics Team) - Coupang Play",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8354858",
+  "fields": [
+   "zz-Evergreen Requisition"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 5년+ (본문)"
+  ],
+  "employments": [],
+  "locations": [
+   "Seoul, South Korea",
+   "Seoul"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-05",
+  "due_date": "",
+  "korea": true,
+  "key": "greenhouse:https://boards.greenhouse.io/coupang:8354858",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-16",
   "closed_at": "",

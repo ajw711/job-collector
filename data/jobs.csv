@@ -13,7 +13,7 @@
 111퍼센트,일본 로컬라이제이션 담당자(일본어 원어민 우대),True,운영·CS,운영·CS,False,3,경력 3년+,정규직,슈퍼패스트 성수,False,2026-10-27,,2026-12-16,https://111percent.career.greetinghr.com/o/242114,111퍼센트,운영,greeting
 111퍼센트,정보보안 담당자,True,개발,보안,False,3,경력 3년+,정규직,슈퍼패스트 성수,False,2026-07-16,,2026-12-16,https://111percent.career.greetinghr.com/o/228141,111퍼센트,정보보안,greeting
 11번가,[11번가] 침해위협 대응(CERT/Blue) 업무 담당자,True,개발,보안,False,5,경력 5년+,정규직,11번가,False,2026-09-08,,2026-12-16,https://11st.career.greetinghr.com/o/236198,,IT,greeting
-AMC사이언스,[AMC사이언스] 경력사원 상시채용,True,미분류,미분류,False,,경력,,책임급 / 선임급 / 선임/책임급 / 주임/선임급 / 주임급,False,2026-09-30,,2026-12-16,https://hd.recruiter.co.kr/career/jobs/128013,상시,약리학 / 이화학분석 / 효능평가 / 항체발굴 / 타겟검증 / 단백체 / 생물정보학,portal
+AMC사이언스,[AMC사이언스] 경력사원 상시채용,True,미분류,미분류,False,,경력,,,False,2026-09-30,,2026-12-16,https://hd.recruiter.co.kr/career/jobs/128013,,,portal
 CJ 4DPLEX,[CJ 4DPLEX] Backend 개발자 모집,True,개발,백엔드,False,,경력,,서울,False,2026-12-15,2026-12-31,2026-12-16,https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=J20251203036630,,Backend Engineer,portal
 CJ 4DPLEX,[CJ 4DPLEX] Firmware 개발자 모집,True,개발,임베디드·시스템SW,False,,경력,,서울,False,2026-12-15,2026-12-31,2026-12-16,https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=J20261014041057,,H/W Engineer,portal
 CJ 4DPLEX,[CJ 4DPLEX] Senior Video AI Engineer (Tech PM) 모집,True,데이터·AI,ML·AI 엔지니어,False,,경력,,서울,False,2026-12-15,2026-12-31,2026-12-16,https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=J20251029036552,,AI Project PO,portal
@@ -143,22 +143,21 @@ GS리테일,[GS리테일] 홈쇼핑BU AX추진팀 앱 서비스 기획자 경력
 GS리테일,[GS리테일] 홈쇼핑BU 고객마케팅팀 CRM 마케터 경력사원 채용,True,마케팅,마케팅,False,,경력,,,False,2026-12-16,2026-12-29,2026-12-16,https://gsretail.recruiter.co.kr/career/jobs/137242,,,portal
 GS리테일,[GS리테일] 홈쇼핑BU 모바일라이브컨텐츠팀 라이브커머스 PD 경력사원 채용,True,콘텐츠,콘텐츠·에디터,False,,경력,,,False,2026-12-11,2026-12-27,2026-12-16,https://gsretail.recruiter.co.kr/career/jobs/137014,,,portal
 GS리테일,[GS리테일] 홈쇼핑BU 산업안전파트 안전관리자 경력사원 채용,True,생산·현장,생산·품질·안전,False,,경력,,,False,2026-12-16,2026-12-29,2026-12-16,https://gsretail.recruiter.co.kr/career/jobs/137600,,,portal
-H&L Advanced,[H&L Advanced] 2026년 하반기 경력사원 채용,True,영업·사업,영업·세일즈,False,,경력,,서울 / 대산,False,2026-12-08,2026-12-21,2026-12-16,https://hd.recruiter.co.kr/career/jobs/136228,일반채용,영업 / 재무 / 재무회계 / 컴플라이언스 / 설비 / 경영지원,portal
-HD건설기계,[HD건설기계] 선적업무 기간제 채용(울산),True,생산·현장,생산·품질·안전,False,,,계약직,울산,False,2026-12-09,2026-12-18,2026-12-16,https://hd.recruiter.co.kr/career/jobs/136990,일반채용,생산/선적,portal
-HD한국조선해양,[HD한국조선해양] 2026년 국내변호사 경력 채용,True,경영지원,재무·회계·법무,False,,경력,,분당(GRC) / 울산,False,2026-12-14,2027-01-04,2026-12-16,https://hd.recruiter.co.kr/career/jobs/135051,일반채용,경영지원(법무),portal
-HD한국조선해양,[HD한국조선해양] 2026년 제품 및 AI 보안 경력 채용 담당자,True,개발,보안,False,,경력,,분당(GRC),False,2026-11-30,2026-12-20,2026-12-16,https://hd.recruiter.co.kr/career/jobs/135957,일반채용,정보보호센터,portal
-HD한국조선해양,[HD한국조선해양] 기간제 채용 (상시채용),True,생산·현장,생산·품질·안전,False,,,계약직,분당(GRC),False,2026-03-05,2026-12-30,2026-12-16,https://hd.recruiter.co.kr/career/jobs/102543,일반채용,경영지원(안전/환경),portal
-HD현대마린솔루션,HD현대마린솔루션 경력사원 상시 모집 인재 Pool 등록,True,기타,인재풀·비공고,False,,경력,,분당(GRC) / 분당(GRC)/부산 / 울산,False,2026-09-22,,2026-12-16,https://hd.recruiter.co.kr/career/jobs/129232,상시,영업 / 물류,portal
-HD현대마린엔진,[HD현대마린엔진] 경력사원 상시모집 인재 Pool 등록,True,기타,인재풀·비공고,False,,경력,,대구,False,2026-11-16,,2026-12-16,https://hd.recruiter.co.kr/career/jobs/134687,일반채용,생산 기술/관리,portal
-HD현대마린엔진,[HD현대마린엔진] 생산 기간제 사원 채용,True,생산·현장,생산·품질·안전,False,,,계약직,창원,False,2026-12-16,2026-12-28,2026-12-16,https://hd.recruiter.co.kr/career/jobs/137626,일반채용,시운전,portal
-HD현대삼호,[HD현대삼호] 발전소 중재전문가 (PJT계약직),True,경영지원,인사·총무,False,,,계약직,보령,False,2025-12-16,2026-12-28,2026-12-16,https://hd.recruiter.co.kr/career/jobs/137645,일반채용,경영지원(기타),portal
-HD현대삼호,[HD현대삼호] 발전소 토목시공 인력 모집 (PJT계약직),True,생산·현장,생산·품질·안전,False,,경력,계약직,보령,False,2026-12-10,2026-12-16,2026-12-16,https://hd.recruiter.co.kr/career/jobs/137136,일반채용,생산관리,portal
-HD현대삼호,[HD현대삼호] 발전소 토목시공 인력 모집 (PJT계약직),True,생산·현장,생산·품질·안전,False,,경력,계약직,보령,False,2026-12-16,2026-12-28,2026-12-16,https://hd.recruiter.co.kr/career/jobs/137649,일반채용,생산관리,portal
-HD현대삼호,[HD현대삼호] 중장비유도 일반계약직 채용,True,생산·현장,생산·품질·안전,False,,,계약직,영암,False,2026-12-01,2026-12-17,2026-12-16,https://hd.recruiter.co.kr/career/jobs/136249,일반채용,생산지원,portal
-HD현대삼호,[HD현대삼호] 항만크레인 구조설계·전기설계·PM (PJT계약직),True,기획·PM,PM·PO,False,,경력,계약직,목포 / 목포(영암)/부산/광양,False,2026-12-16,2026-12-28,2026-12-16,https://hd.recruiter.co.kr/career/jobs/137647,일반채용,설계 / 생산관리,portal
-HD현대이엔티,'26년 4/4분기 기간제 모집 (설계/품질검사/경영지원),True,경영지원,인사·총무,False,,,계약직,울산 / 영암,False,2026-12-16,2026-12-21,2026-12-16,https://hd.recruiter.co.kr/career/jobs/137630,일반채용,설계 / 품질,portal
-HD현대중공업,[HD현대중공업] 교통안전요원 기간제 모집,True,생산·현장,생산·품질·안전,False,,,계약직,울산,False,2026-12-10,2026-12-17,2026-12-16,https://hd.recruiter.co.kr/career/jobs/136998,일반채용,경영지원(안전),portal
-HD현대중공업,[HD현대중공업] 함정사업본부 상시 인재 POOL 등록,True,기타,인재풀·비공고,False,,경력,,분당(GRC) / 울산/부산 / 울산,False,2026-03-01,,2026-12-16,https://hd.recruiter.co.kr/career/jobs/102038,상시,영업 / 잠수함설계 / 함정설계,portal
+H&L Advanced,[H&L Advanced] 2026년 하반기 경력사원 채용,True,미분류,미분류,False,,경력,,,False,2026-12-08,2026-12-21,2026-12-16,https://hd.recruiter.co.kr/career/jobs/136228,,,portal
+HD건설기계,[HD건설기계] 선적업무 기간제 채용(울산),True,생산·현장,생산·품질·안전,True,0,신입,계약직,,False,2026-12-09,2026-12-18,2026-12-16,https://hd.recruiter.co.kr/career/jobs/136990,,,portal
+HD한국조선해양,[HD한국조선해양] 2026년 국내변호사 경력 채용,True,경영지원,재무·회계·법무,False,,경력,,,False,2026-12-14,2027-01-04,2026-12-16,https://hd.recruiter.co.kr/career/jobs/135051,,,portal
+HD한국조선해양,[HD한국조선해양] 2026년 제품 및 AI 보안 경력 채용 담당자,True,개발,보안,False,,경력,,,False,2026-11-30,2026-12-20,2026-12-16,https://hd.recruiter.co.kr/career/jobs/135957,,,portal
+HD한국조선해양,[HD한국조선해양] 기간제 채용 (상시채용),True,생산·현장,생산·품질·안전,True,0,신입 / 경력,계약직,,False,2026-03-05,2026-12-30,2026-12-16,https://hd.recruiter.co.kr/career/jobs/102543,,,portal
+HD현대그룹,'26년 4/4분기 기간제 모집 (설계/품질검사/경영지원),True,경영지원,인사·총무,False,,경력,계약직,,False,2026-12-16,2026-12-21,2026-12-16,https://hd.recruiter.co.kr/career/jobs/137630,,,portal
+HD현대그룹,HD현대마린솔루션 경력사원 상시 모집 인재 Pool 등록,True,기타,인재풀·비공고,False,,경력,,,False,2026-09-22,,2026-12-16,https://hd.recruiter.co.kr/career/jobs/129232,,,portal
+HD현대마린엔진,[HD현대마린엔진] 경력사원 상시모집 인재 Pool 등록,True,기타,인재풀·비공고,False,,경력,,,False,2026-11-16,,2026-12-16,https://hd.recruiter.co.kr/career/jobs/134687,,,portal
+HD현대마린엔진,[HD현대마린엔진] 생산 기간제 사원 채용,True,생산·현장,생산·품질·안전,True,0,신입,계약직,,False,2026-12-16,2026-12-28,2026-12-16,https://hd.recruiter.co.kr/career/jobs/137626,,,portal
+HD현대삼호,[HD현대삼호] 발전소 중재전문가 (PJT계약직),True,미분류,미분류,False,,경력,계약직,,False,2025-12-16,2026-12-28,2026-12-16,https://hd.recruiter.co.kr/career/jobs/137645,,,portal
+HD현대삼호,[HD현대삼호] 발전소 토목시공 인력 모집 (PJT계약직),True,생산·현장,생산·품질·안전,False,,경력,계약직,,False,2026-12-16,2026-12-28,2026-12-16,https://hd.recruiter.co.kr/career/jobs/137649,,,portal
+HD현대삼호,[HD현대삼호] 중장비유도 일반계약직 채용,True,미분류,미분류,True,0,신입,계약직,,False,2026-12-01,2026-12-17,2026-12-16,https://hd.recruiter.co.kr/career/jobs/136249,,,portal
+HD현대삼호,[HD현대삼호] 항만크레인 구조설계·전기설계·PM (PJT계약직),True,기획·PM,PM·PO,False,,경력,계약직,,False,2026-12-16,2026-12-28,2026-12-16,https://hd.recruiter.co.kr/career/jobs/137647,,,portal
+HD현대중공업,[HD현대중공업] 교통안전요원 기간제 모집,True,생산·현장,생산·품질·안전,True,0,경력무관,계약직,,False,2026-12-10,2026-12-17,2026-12-16,https://hd.recruiter.co.kr/career/jobs/136998,,,portal
+HD현대중공업,[HD현대중공업] 함정사업본부 상시 인재 POOL 등록,True,기타,인재풀·비공고,True,0,신입,,,False,2026-03-01,,2026-12-16,https://hd.recruiter.co.kr/career/jobs/102038,,,portal
 HK금융파트너스,[HK금융파트너스] GA 위임직 사업단장 채용,True,경영지원,인사·총무,False,,경력,,,False,2026-12-14,2026-12-27,2026-12-16,https://taekwang.recruiter.co.kr/career/jobs/137438,,,portal
 HK금융파트너스,[HK금융파트너스] 교육매니저 채용,True,미분류,미분류,False,,경력,,,False,2025-11-03,,2026-12-16,https://taekwang.recruiter.co.kr/career/jobs/133228,,,portal
 HK금융파트너스,[HK금융파트너스] 사업단 영업지원 채용(서울 전체),True,영업·사업,영업·세일즈,False,,경력,,,False,2026-12-14,2026-12-27,2026-12-16,https://taekwang.recruiter.co.kr/career/jobs/137367,,,portal
@@ -168,6 +167,13 @@ HK금융파트너스,[HK금융파트너스] 영업교육 담당자 채용,True,�
 HK금융파트너스,[HK금융파트너스] 영업전략 및 기획 담당자 채용,True,기획·PM,서비스·게임 기획,False,,경력,,,False,2026-12-14,2026-12-27,2026-12-16,https://taekwang.recruiter.co.kr/career/jobs/137329,,,portal
 HK금융파트너스,[HK금융파트너스] 전략채널 지사관리 담당자 채용,True,미분류,미분류,False,,경력,,,False,2026-11-03,2026-12-27,2026-12-16,https://taekwang.recruiter.co.kr/career/jobs/137306,,,portal
 HK금융파트너스,[HK금융파트너스] 준법지원팀 법무 담당자 채용,True,경영지원,재무·회계·법무,False,,경력,,,False,2026-12-14,2026-12-27,2026-12-16,https://taekwang.recruiter.co.kr/career/jobs/137363,,,portal
+KB데이타시스템,N/W 보안솔루션 운영,True,개발,보안,False,4,경력 4~15년,계약직,KB데이타시스템,False,2026-11-24,,2026-12-16,https://kbds.career.greetinghr.com/o/246019,,인프라/보안,greeting
+KB데이타시스템,[KB데이타시스템] 인재풀 등록,True,기타,인재풀·비공고,True,0,경력무관,계약직,KB데이타시스템,False,2026-10-29,,2026-12-16,https://kbds.career.greetinghr.com/o/150877,,,greeting
+KB데이타시스템,데이터베이스 운영(DBA),True,데이터·AI,데이터 엔지니어,False,2,경력 2~8년,계약직,서울 영등포구,False,2026-10-15,,2026-12-16,https://kbds.career.greetinghr.com/o/240526,,인프라/보안,greeting
+KB데이타시스템,인프라 운영 관리자 (Admin),True,개발,DevOps·인프라,False,2,경력 2~8년,계약직,KB데이타시스템,False,2026-09-02,,2026-12-16,https://kbds.career.greetinghr.com/o/235380,,인프라/보안,greeting
+KB데이타시스템,정보보호컨설팅 (관리 진단),True,개발,보안,False,10,경력 10년+,계약직,서울 마포구,False,2026-11-09,,2026-12-16,https://kbds.career.greetinghr.com/o/243945,,정보보호,greeting
+KB데이타시스템,정보보호컨설팅 (모의해킹),True,개발,보안,False,9,경력 9~5년,계약직,서울 마포구,False,2026-11-09,,2026-12-16,https://kbds.career.greetinghr.com/o/243957,,정보보호,greeting
+KB데이타시스템,통합보안관제 운영,True,개발,보안,False,3,경력 3~7년,계약직,KB데이타시스템,False,2026-11-13,,2026-12-16,https://kbds.career.greetinghr.com/o/226814,,인프라/보안,greeting
 KT,[KT] 2026년 보훈 취업지원대상자 상시채용(AICT 프로젝트),True,생산·현장,생산·품질·안전,False,,,,,False,2026-02-06,2026-12-31,2026-12-16,https://kt.recruiter.co.kr/career/jobs/98353,일반채용,보훈 취업지원대상-안전관리-수도권(강북) / 보훈 취업지원대상-안전관리-수도권(서부) / 보훈 취업지원대상-안전관리-수도권(강남) / 보훈 취업지원대상-안전관리-강원 / 보훈 취업지원대상-안전관리-충남/충북 / 보훈 취업지원대상-안전관리-전남/전북 / 보훈 취업지원대상-안전관리-대구/경북 / 보훈 취업지원대상-안전관리-부산/경남,portal
 KT,[KT] 2026년 보훈 취업지원대상자 상시채용(보건관리),True,생산·현장,생산·품질·안전,False,,,,,False,2026-02-06,2026-12-31,2026-12-16,https://kt.recruiter.co.kr/career/jobs/99151,일반채용,보훈 취업지원대상-보건관리-강원 / 보훈 취업지원대상-보건관리-제주 / 보훈 취업지원대상-보건관리-서울(광진) / 보훈 취업지원대상-보건관리-서울(광화문) / 보훈 취업지원대상-보건관리-서울(구로) / 보훈 취업지원대상-보건관리-서울(우면) / 보훈 취업지원대상-보건관리-서울(혜화) / 보훈 취업지원대상-보건관리-경기(분당),portal
 LS ITC,[LS ITC] 2027 경력직 수시채용,True,미분류,미분류,False,,경력,,,False,2024-03-04,2027-12-31,2026-12-16,https://lsitc.recruiter.co.kr/career/jobs/15021,,,portal
@@ -421,6 +427,9 @@ kt telecop,[kt telecop] 2026년 IT인프라(기술PM) 분야 채용,True,개발,
 당근,중고거래 서비스 CX Specialist,True,운영·CS,운영·CS,True,0,경력무관,계약직,당근서비스,False,2026-11-13,,2026-12-16,https://daangnservice.career.greetinghr.com/o/244840,,CX Specialist,greeting
 대한항공,2027 상반기 정비훈련원 엔진기술훈련생 모집,True,미분류,미분류,True,0,신입,,,False,2026-12-14,2026-12-29,2026-12-16,https://koreanair.recruiter.co.kr/career/jobs/136615,,,portal
 대한항공,신입 조종사(민경력) 모집,True,미분류,미분류,True,0,신입,,,False,2026-07-01,2027-06-30,2026-12-16,https://koreanair.recruiter.co.kr/career/jobs/120213,,,portal
+동국시스템즈,[KRX사업팀] 시장감시 고도화 구축사업 투입인력,True,영업·사업,사업개발·전략,True,0,경력무관,,여의도,False,2026-10-06,,2026-12-16,https://dongkuksystems.career.greetinghr.com/o/151042,,개발,greeting
+동국시스템즈,[대외ITO사업팀] 차세대 바다로시스템 구축사업 투입인력,True,영업·사업,사업개발·전략,True,0,경력무관,,,False,2026-11-24,,2026-12-16,https://dongkuksystems.career.greetinghr.com/o/246157,,개발,greeting
+동국시스템즈,프로젝트 투입인력 입사지원서 접수,True,미분류,미분류,True,0,경력무관,계약직,,False,2026-10-29,,2026-12-16,https://dongkuksystems.career.greetinghr.com/o/242373,,통합,greeting
 두들린(그리팅),[그리팅] 인사이드 세일즈 매니저(IS),True,영업·사업,영업·세일즈,False,1,경력 1년+,정규직,두들린,False,2026-12-03,,2026-12-16,https://www.doodlin.co.kr/o/247289,,Sales,greeting
 두들린(그리팅),[그리팅] 필드 세일즈 매니저,True,영업·사업,영업·세일즈,False,5,경력 5년+,정규직,두들린,False,2026-10-14,,2026-12-16,https://www.doodlin.co.kr/o/240369,,Sales,greeting
 두들린(그리팅),[두들린] 인재풀 등록,True,기타,인재풀·비공고,True,0,경력무관,,,False,2022-06-27,,2026-12-16,https://www.doodlin.co.kr/o/17129,,인재풀,greeting
@@ -1088,6 +1097,40 @@ kt telecop,[kt telecop] 2026년 IT인프라(기술PM) 분야 채용,True,개발,
 올거나이즈,[KR] Project Manager (3년 이상),True,기획·PM,PM·PO,False,3,경력 3~12년,정규직,서울,False,2025-01-15,,2026-12-16,https://allganize.career.greetinghr.com/o/117707,,Business,greeting
 올거나이즈,[KR] Project Manager Internship (6개월 / 정규직 전환형),True,기획·PM,PM·PO,True,0,경력무관,인턴,서울,False,2026-12-11,,2026-12-16,https://allganize.career.greetinghr.com/o/117688,,Business,greeting
 올거나이즈,[KR] Technical Account Manager,True,영업·사업,영업·세일즈,False,5,경력 5년+,정규직,서울,False,2026-09-18,,2026-12-16,https://allganize.career.greetinghr.com/o/237888,,Business,greeting
+우리FIS,(인재풀) 개발 부문,True,기타,인재풀·비공고,False,,,정규직 / 계약직,우리금융상암센터,False,2026-07-03,,2026-12-16,https://careers.woorifis.com/job_posting/73Fu9eGz,인재Pool,,ninehire
+우리FIS,(인재풀) 보안 부문,True,기타,인재풀·비공고,False,,,정규직 / 계약직,우리금융상암센터,False,2026-07-03,,2026-12-16,https://careers.woorifis.com/job_posting/HAqmWcxA,인재Pool,,ninehire
+우리FIS,(인재풀) 인프라 부문,True,기타,인재풀·비공고,False,,,정규직 / 계약직,우리금융상암센터,False,2026-07-03,,2026-12-16,https://careers.woorifis.com/job_posting/uqDNelUp,인재Pool,,ninehire
+우리FIS,(인재풀) 통합관제 부문,True,기타,인재풀·비공고,False,,,정규직 / 계약직,우리금융상암센터,False,2026-07-03,,2026-12-16,https://careers.woorifis.com/job_posting/fYFXkSJp,인재Pool,,ninehire
+우리FIS,(인재풀) 프로젝트 PM 부문,True,기타,인재풀·비공고,False,,,정규직 / 계약직,우리금융상암센터,False,2026-07-03,,2026-12-16,https://careers.woorifis.com/job_posting/CmYNU1Eh,인재Pool,,ninehire
+우리FIS,AI Agent 개발 및 운영(계약직) 경력 채용,True,운영·CS,운영·CS,False,5,경력 5~15년,계약직,우리금융상암센터 / 우리금융디지털타워,False,2026-09-30,,2026-12-16,https://careers.woorifis.com/job_posting/BXOH5qSE,개발,AI Agent 개발 및 운영,ninehire
+우리FIS,AI 사업기획(계약직) 경력 채용,True,영업·사업,사업개발·전략,False,5,경력 5~14년,계약직,우리금융상암센터,False,2026-07-28,,2026-12-16,https://careers.woorifis.com/job_posting/FVGIPgSQ,경영관리/지원,AI사업기획,ninehire
+우리FIS,DBA 경력 채용,True,데이터·AI,데이터 엔지니어,False,3,경력 3~15년,정규직,우리금융상암센터,False,2026-09-30,,2026-12-16,https://careers.woorifis.com/job_posting/bEhdssnF,인프라,DBA ,ninehire
+우리FIS,IT취약점 진단 및 개선,True,개발,보안,False,3,경력 3~15년,정규직,우리금융상암센터,False,2026-09-30,,2026-12-16,https://careers.woorifis.com/job_posting/HcBIcY8a,경영관리/지원,내부통제/준법감시,ninehire
+우리FIS,PCMS/원장 정정 운영 경력 채용,True,운영·CS,운영·CS,False,9,경력 9~15년,정규직,우리금융상암센터,False,2026-11-18,,2026-12-16,https://careers.woorifis.com/job_posting/MC7Udsm4,인프라,PCMS/원장정정,ninehire
+우리FIS,SAP ERP 시스템 개발 및 운영(계약직) 경력 채용,True,개발,ERP·SI,False,5,경력 5~8년,계약직,우리금융상암센터,False,2026-09-30,,2026-12-16,https://careers.woorifis.com/job_posting/M75xaEL5,개발,SAP ERP 시스템 개발 및 운영,ninehire
+우리FIS,SI 개발 프로젝트 PM/PL 경력 채용,True,개발,ERP·SI,False,9,경력 9~15년,정규직,우리금융상암센터,False,2026-12-15,,2026-12-16,https://careers.woorifis.com/job_posting/nUc2WSzy,개발,,ninehire
+우리FIS,VDI 운영/관리 경력 채용,True,운영·CS,운영·CS,False,5,경력 5~15년,정규직,우리금융상암센터,False,2026-10-22,,2026-12-16,https://careers.woorifis.com/job_posting/DsJt5G2F,인프라,VDI,ninehire
+우리FIS,x86서버 운영/관리 경력 채용,True,운영·CS,운영·CS,False,2,경력 2~15년,정규직,우리금융상암센터,False,2026-10-22,,2026-12-16,https://careers.woorifis.com/job_posting/WXI3Fr76,인프라,x86,ninehire
+우리FIS,감사 경력 채용,True,경영지원,재무·회계·법무,False,3,경력 3년+,정규직,우리금융상암센터,False,2026-09-30,,2026-12-16,https://careers.woorifis.com/job_posting/sEOeMifX,경영관리/지원,감사,ninehire
+우리FIS,네트워크 보안솔루션운영 경력 채용,True,개발,보안,False,3,경력 3~15년,정규직 / 계약직,우리금융상암센터,False,2026-10-01,,2026-12-16,https://careers.woorifis.com/job_posting/52KZ8qlE,보안,네트워크 보안솔루션 운영,ninehire
+우리FIS,네트워크 운영/관리 경력 채용,True,운영·CS,운영·CS,False,5,경력 5~15년,정규직,우리금융상암센터,False,2026-11-23,,2026-12-16,https://careers.woorifis.com/job_posting/TTYD7rpV,인프라,네트워크 운영/관리 ,ninehire
+우리FIS,단말 보안솔루션 운영 경력 채용,True,개발,보안,False,3,경력 3~10년,정규직,우리금융상암센터,False,2026-10-13,,2026-12-16,https://careers.woorifis.com/job_posting/Kyln9O5x,보안,단말 보안솔루션 운영,ninehire
+우리FIS,데이터센터 기계설비관리 경력 채용,True,생산·현장,생산·품질·안전,False,5,경력 5~8년,정규직,우리금융상암센터,False,2026-09-30,,2026-12-16,https://careers.woorifis.com/job_posting/2TWbvKDI,인프라,데이터센터 기계설비관리,ninehire
+우리FIS,데이터센터 운영서비스 현장대리인 경력 채용,True,운영·CS,운영·CS,False,10,경력 10년+,정규직,우리금융상암센터,False,2026-10-01,,2026-12-16,https://careers.woorifis.com/job_posting/BEacU1tM,보험사업,,ninehire
+우리FIS,문서보안솔루션 경력 채용,True,개발,보안,False,3,경력 3~10년,정규직 / 계약직,우리금융상암센터,False,2026-10-01,,2026-12-16,https://careers.woorifis.com/job_posting/tg1xhhPU,보안,문서보안솔루션,ninehire
+우리FIS,미들웨어 운영 경력 채용,True,운영·CS,운영·CS,False,2,경력 2년+,정규직,우리금융상암센터,False,2026-09-30,,2026-12-16,https://careers.woorifis.com/job_posting/nHEwdWhl,인프라,미들웨어 운영,ninehire
+우리FIS,보험 도메인 IT 개발 PL 경력 채용,True,개발,소프트웨어·R&D 일반,False,9,경력 9년+,정규직,우리금융상암센터 / 고객사,False,2026-09-30,,2026-12-16,https://careers.woorifis.com/job_posting/fs4xYVhk,보험사업,,ninehire
+우리FIS,보험 사업 기획 경력 채용,True,영업·사업,사업개발·전략,False,8,경력 8~15년,정규직,우리금융상암센터,False,2026-09-30,,2026-12-16,https://careers.woorifis.com/job_posting/DbyXtRj4,보험사업,,ninehire
+우리FIS,보험업무지원(채널) 경력 채용,True,경영지원,인사·총무,False,5,경력 5~8년,정규직,우리금융상암센터,False,2026-10-02,,2026-12-16,https://careers.woorifis.com/job_posting/8aeIq02d,보험사업,보험업무지원,ninehire
+우리FIS,보험업무지원(코어) 경력 채용,True,경영지원,인사·총무,False,8,경력 8년+,정규직,우리금융상암센터,False,2026-10-01,,2026-12-16,https://careers.woorifis.com/job_posting/zdf9Evlh,보험사업,,ninehire
+우리FIS,생명보험사 외주개발팀 PM 경력 채용,True,기획·PM,PM·PO,False,9,경력 9~15년,정규직,우리금융상암센터 / 고객사,False,2026-09-30,,2026-12-16,https://careers.woorifis.com/job_posting/uE3c19Qb,보험사업,,ninehire
+우리FIS,솔루션 개발 PL 경력 채용,True,개발,소프트웨어·R&D 일반,False,8,경력 8~15년,정규직,우리금융상암센터,False,2026-11-10,,2026-12-16,https://careers.woorifis.com/job_posting/8EJjdCKB,개발,솔루션 개발,ninehire
+우리FIS,시스템 개발 및 운영(책임급) 경력 채용,True,운영·CS,운영·CS,False,9,경력 9~15년,정규직,우리금융상암센터 / 광화문 우리카드 본사,False,2026-11-03,,2026-12-16,https://careers.woorifis.com/job_posting/95TSWFxh,개발,시스템 개발 및 운영,ninehire
+우리FIS,시스템 운영 경력 채용,True,운영·CS,운영·CS,False,5,경력 5년+,정규직,우리금융상암센터,False,2026-10-21,,2026-12-16,https://careers.woorifis.com/job_posting/9PoX7kBx,인프라,시스템  운영,ninehire
+우리FIS,인프라 관리자 경력 채용,True,개발,DevOps·인프라,False,12,경력 12~20년,정규직 / 계약직,우리금융상암센터,False,2026-09-30,,2026-12-16,https://careers.woorifis.com/job_posting/iIXpXdGg,인프라,,ninehire
+우리FIS,정보보안 관리자 경력 채용,True,개발,보안,False,12,경력 12~20년,정규직 / 계약직,우리금융상암센터,False,2026-09-30,,2026-12-16,https://careers.woorifis.com/job_posting/Awt06xvh,보안,,ninehire
+우리FIS,클라우드 운영/관리 경력 채용,True,운영·CS,운영·CS,False,5,경력 5년+,정규직,우리금융상암센터,False,2026-09-30,,2026-12-16,https://careers.woorifis.com/job_posting/7FdIZRDT,인프라,클라우드 운영/관리 ,ninehire
+우리FIS,퍼블릭클라우드 SA 경력 채용,True,개발,DevOps·인프라,False,9,경력 9년+,정규직,우리금융상암센터,False,2026-09-30,,2026-12-16,https://careers.woorifis.com/job_posting/NKRBN3te,인프라,,ninehire
 웅진씽크빅,'웅진마켓' 이커머스 영업지원 담당자 채용(계약직),True,영업·사업,영업·세일즈,True,0,경력무관,계약직,웅진씽크빅,False,2026-11-12,,2026-12-16,https://thinkbig.career.greetinghr.com/o/244608,영업관리,영업지원,greeting
 웅진씽크빅,'웅진주니어' 단행본(그림책) 기획편집자 채용,True,콘텐츠,콘텐츠·에디터,False,10,경력 10년+,정규직,웅진씽크빅 파주사옥,False,2026-12-16,2026-12-29,2026-12-16,https://thinkbig.career.greetinghr.com/o/248774,콘텐츠,콘텐츠개발(도서),greeting
 웅진씽크빅,인재풀 등록 (전 직군),True,기타,인재풀·비공고,True,0,경력무관,,,False,2024-10-04,,2026-12-16,https://thinkbig.career.greetinghr.com/o/129407,,,greeting
@@ -1327,6 +1370,17 @@ kt telecop,[kt telecop] 2026년 IT인프라(기술PM) 분야 채용,True,개발,
 컬리,핀테크 정보보호 담당자,True,개발,보안,False,7,경력 7년+,정규직,역삼,False,2026-07-23,,2026-12-16,https://kurly.career.greetinghr.com/o/229393,테크,보안,greeting
 컬리,핀테크 프론트엔드 개발자 (결제),True,개발,프론트엔드,False,7,경력 7년+,정규직,역삼,False,2026-04-20,,2026-12-16,https://kurly.career.greetinghr.com/o/213543,테크,개발,greeting
 코어라인소프트,기술운영실 PM,True,기획·PM,PM·PO,False,7,경력 7년+,정규직,코어라인소프트 본사,False,2026-12-02,,2026-12-16,https://coreline.career.greetinghr.com/o/239413,경영지원,,greeting
+코오롱베니트,[QA] IT품질관리,True,생산·현장,생산·품질·안전,False,5,경력 5년+,정규직,과천 본사,False,2026-11-01,2026-12-31,2026-12-16,https://kolonbenit.career.greetinghr.com/o/237708,,IT기술,greeting
+코오롱베니트,[Sales] IoT 솔루션 영업,True,영업·사업,영업·세일즈,False,5,경력 5년+,정규직,과천 본사,False,2026-10-30,2026-12-20,2026-12-16,https://kolonbenit.career.greetinghr.com/o/242726,,IT기술,greeting
+코오롱베니트,[Tech] FDE(Forward Deployed Engineer),True,개발,소프트웨어·R&D 일반,False,5,경력 5년+,정규직,과천 본사,False,2026-12-13,2026-12-31,2026-12-16,https://kolonbenit.career.greetinghr.com/o/244089,,IT기술,greeting
+코오롱베니트,[Tech] MinIO 엔지니어 (Object Storage),True,개발,소프트웨어·R&D 일반,False,3,경력 3년+,정규직,과천 본사,False,2026-11-16,2026-12-31,2026-12-16,https://kolonbenit.career.greetinghr.com/o/245093,,IT기술,greeting
+코오롱베니트,[Tech] 데이터 엔지니어,True,데이터·AI,데이터 엔지니어,False,8,경력 8년+,정규직,과천 본사,False,2026-11-16,2026-12-31,2026-12-16,https://kolonbenit.career.greetinghr.com/o/245080,,IT기술,greeting
+코오롱베니트,[Tech] 데이터&AI 엔지니어,True,데이터·AI,ML·AI 엔지니어,False,1,경력 1년+,정규직,과천 본사,False,2026-11-16,2026-12-31,2026-12-16,https://kolonbenit.career.greetinghr.com/o/245095,,IT기술,greeting
+코오롱베니트,[Tech] 데이터플랫폼 엔지니어(TA),True,데이터·AI,데이터 엔지니어,False,5,경력 5년+,정규직,과천 본사,False,2026-11-16,2026-12-31,2026-12-16,https://kolonbenit.career.greetinghr.com/o/245087,,IT기술,greeting
+코오롱베니트,[Tech] 클라우드 엔지니어,True,개발,DevOps·인프라,False,4,경력 4년+,정규직,과천 본사,False,2026-11-01,2026-12-31,2026-12-16,https://kolonbenit.career.greetinghr.com/o/238780,,IT기술,greeting
+코오롱베니트,[개발/운영] SAP PP모듈 개발운영,True,개발,ERP·SI,False,5,경력 5~10년,정규직,구미 사무소,False,2026-11-16,2026-12-31,2026-12-16,https://kolonbenit.career.greetinghr.com/o/245101,,IT기술,greeting
+코오롱베니트,[개발/운영] 플랫폼 개발운영,True,운영·CS,운영·CS,False,3,경력 3~8년,정규직,과천 본사,False,2026-12-11,2026-12-31,2026-12-16,https://kolonbenit.career.greetinghr.com/o/248177,,IT기술,greeting
+코오롱베니트,[계약직] 제조시스템 엔지니어,True,개발,DevOps·인프라,False,5,경력 5년+,계약직,과천 본사,False,2026-10-23,2026-12-31,2026-12-16,https://kolonbenit.career.greetinghr.com/o/241738,,IT기술,greeting
 쿠팡,(Senior) Executive Assistant,False,경영지원,인사·총무,False,5,경력 5년+ (본문),,"Taipei, Taiwan / Taipei",False,2026-10-11,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8179066,"Executive Assistance, Translation & Interpretation",,greenhouse
 쿠팡,(需輪班) Promotion Operations Associate 電商促銷營運專員,False,디자인,그래픽·브랜드·영상,False,,,,"Taipei, Taiwan / Taipei",False,2026-12-06,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8436820,PBS and Pricing Ops,,greenhouse
 쿠팡,Account Manager (CIC Sales),False,영업·사업,영업·세일즈,False,7,경력 7년+ (본문),,"Singapore; Singapore, Singapore / Singapore",False,2026-11-24,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8413359,Coupang Intelligent Cloud (CIC),,greenhouse
@@ -1499,8 +1553,8 @@ kt telecop,[kt telecop] 2026년 IT인프라(기술PM) 분야 채용,True,개발,
 쿠팡,Senior Associate General Counsel,False,경영지원,재무·회계·법무,False,,,,"Seattle, USA / Seattle",False,2026-12-08,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8460897,Legal,,greenhouse
 쿠팡,Senior Back-end Engineer (Cloud Infrastructure Automation),True,개발,백엔드,False,5,경력 5년+ (본문),,"Seoul, South Korea / Seoul",False,2026-08-04,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8107804,zz-Evergreen Requisition,,greenhouse
 쿠팡,Senior Back-end Engineer (Developer Experience),True,개발,백엔드,False,,,,"Seoul, South Korea / Seoul",False,2026-08-21,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8146685,zz-Evergreen Requisition,,greenhouse
-쿠팡,Senior Business Analyst,False,영업·사업,사업개발·전략,False,5,경력 5년+ (본문),,"Taipei, Taiwan / Taipei",False,2026-12-08,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8455828,Business Support (CLS),,greenhouse
 쿠팡,Senior Business Analyst,False,영업·사업,사업개발·전략,False,,,,"Tokyo, Japan / Tokyo",False,2026-05-19,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=7944593,CP One Japan (Rocket Now),,greenhouse
+쿠팡,Senior Business Analyst,False,영업·사업,사업개발·전략,False,5,경력 5년+ (본문),,"Taipei, Taiwan / Taipei",False,2026-12-08,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8455828,Business Support (CLS),,greenhouse
 쿠팡,Senior Business Analyst (Pricing),False,영업·사업,사업개발·전략,False,,,,"Taipei, Taiwan / Taipei",False,2026-09-02,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8160233,Finance,,greenhouse
 쿠팡,Senior Construction Engineer (Electrical),False,개발,소프트웨어·R&D 일반,False,7,경력 7년+ (본문),,"Taipei, Taiwan / Taipei",False,2026-09-14,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8070893,(Global)Facilities&Maintenance,,greenhouse
 쿠팡,Senior Customer Risk Specialist,False,경영지원,재무·회계·법무,False,6,경력 6년+ (본문),,"Tokyo, Japan / Tokyo",False,2026-11-15,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8391898,CP One Japan (Rocket Now),,greenhouse
@@ -1552,8 +1606,8 @@ kt telecop,[kt telecop] 2026년 IT인프라(기술PM) 분야 채용,True,개발,
 쿠팡,Senior Product Manager (Catalog Product),False,기획·PM,PM·PO,False,,,,"Taipei, Taiwan / Taipei",False,2026-12-03,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8436737,Retail Product,,greenhouse
 쿠팡,Senior Product Manager (Category CX),True,기획·PM,PM·PO,False,,,,"Seoul, South Korea / Seoul",False,2026-09-14,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8194212,Customer Experience Tech,,greenhouse
 쿠팡,Senior Product Manager (Consumer Payments),True,기획·PM,PM·PO,False,,,,"Seoul, South Korea / Seoul",False,2026-12-16,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8490825,Coupang Pay Tech,,greenhouse
-쿠팡,Senior Product Manager (Fraud Detection),False,기획·PM,PM·PO,False,6,경력 6년+ (본문),,"Taipei, Taiwan / Taipei",False,2026-12-10,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8455803,eCommerce Product,,greenhouse
 쿠팡,Senior Product Manager (Fraud Detection),False,기획·PM,PM·PO,False,6,경력 6년+ (본문),,"Taipei, Taiwan / Taipei",False,2026-12-10,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8455793,eCommerce Product,,greenhouse
+쿠팡,Senior Product Manager (Fraud Detection),False,기획·PM,PM·PO,False,6,경력 6년+ (본문),,"Taipei, Taiwan / Taipei",False,2026-12-10,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8455803,eCommerce Product,,greenhouse
 쿠팡,Senior Product Manager (Pricing),False,기획·PM,PM·PO,False,8,경력 8년+ (본문),,"Singapore; Singapore, Singapore / Singapore",False,2026-11-10,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8351633,Pricing Product,,greenhouse
 쿠팡,Senior Product Manager (Rocket Pay),True,기획·PM,PM·PO,False,7,경력 7년+ (본문),,"Seoul, South Korea / Seoul",False,2026-08-19,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8025503,Supernova,,greenhouse
 쿠팡,Senior Product Manager (Seller Financial Products),True,기획·PM,PM·PO,False,,,,"Seoul, South Korea / Seoul",False,2026-10-22,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8311926,Coupang Financial Tech,,greenhouse
@@ -1584,8 +1638,8 @@ kt telecop,[kt telecop] 2026년 IT인프라(기술PM) 분야 채용,True,개발,
 쿠팡,"Senior Staff Backend Engineer, Security",False,개발,보안,False,8,경력 8년+ (본문),,"Mountain View, USA / Mountain View",False,2026-03-31,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=7342961,zz-Evergreen Requisition,,greenhouse
 쿠팡,Senior Staff Cloud Backend Engineer,False,개발,백엔드,False,8,경력 8년+ (본문),,"Seattle, USA / Seattle",False,2026-12-03,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8436646,Coupang Intelligent Cloud (CIC),,greenhouse
 쿠팡,Senior Staff Cloud Backend Engineer,False,개발,백엔드,False,8,경력 8년+ (본문),,"Seattle, USA / Seattle",False,2026-09-16,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8205728,Coupang Intelligent Cloud (CIC),,greenhouse
-쿠팡,Senior Staff Data Scientist,True,데이터·AI,데이터 분석·사이언스,False,10,경력 10년+ (본문),,"Seoul, South Korea / Seoul",False,2026-10-12,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8239021,Search and Discovery,,greenhouse
 쿠팡,Senior Staff Data Scientist,True,데이터·AI,데이터 분석·사이언스,False,,,,"Seoul, South Korea / Seoul",False,2026-08-11,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8048155,Eats Tech,,greenhouse
+쿠팡,Senior Staff Data Scientist,True,데이터·AI,데이터 분석·사이언스,False,10,경력 10년+ (본문),,"Seoul, South Korea / Seoul",False,2026-10-12,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8239021,Search and Discovery,,greenhouse
 쿠팡,Senior Staff Data Security Engineer,False,개발,보안,False,,,,Bengaluru,False,2026-12-07,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8394976,Security & Privacy and Data Governance,,greenhouse
 쿠팡,Senior Staff Machine Learning Engineer (Coupang AI Foundations),False,데이터·AI,ML·AI 엔지니어,False,5,경력 5년+ (본문),,"Seattle, USA / Mountain View",False,2026-04-08,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=7774291,zz-Evergreen Requisition,,greenhouse
 쿠팡,"Senior Staff Machine Learning Engineer, Personalization",False,데이터·AI,ML·AI 엔지니어,False,7,경력 7년+ (본문),,"Mountain View, USA / Mountain View",False,2026-06-03,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=7977000,Search and Discovery,,greenhouse
@@ -1636,21 +1690,21 @@ kt telecop,[kt telecop] 2026년 IT인프라(기술PM) 분야 채용,True,개발,
 쿠팡,Sr. Staff Engineer,False,개발,소프트웨어·R&D 일반,False,2,경력 2년+ (본문),,India / Bengaluru,False,2026-06-15,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8002081,zz-Evergreen Requisition,,greenhouse
 쿠팡,Sr. Staff Observability Software Engineer,False,개발,소프트웨어·R&D 일반,False,8,경력 8년+ (본문),,"Mountain View, USA; Seattle, USA / Seattle",False,2026-08-05,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8107448,zz-Evergreen Requisition,,greenhouse
 쿠팡,Sr. Staff Security Engineer (IAM),True,개발,보안,False,6,경력 6년+ (본문),,"Seoul, South Korea / Seoul",False,2026-11-25,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8416015,Security & Privacy and Data Governance,,greenhouse
-쿠팡,Sr. Staff Software Engineer,False,개발,소프트웨어·R&D 일반,False,8,경력 8년+ (본문),,"Mountain View, USA; Seattle, USA / Seattle",False,2026-07-16,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8070738,Coupang Intelligent Cloud (CIC),,greenhouse
 쿠팡,Sr. Staff Software Engineer,False,개발,소프트웨어·R&D 일반,False,12,경력 12년+ (본문),,"Seattle, USA / Seattle",False,2026-12-04,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8444589,zz-Evergreen Requisition,,greenhouse
+쿠팡,Sr. Staff Software Engineer,False,개발,소프트웨어·R&D 일반,False,8,경력 8년+ (본문),,"Mountain View, USA; Seattle, USA / Seattle",False,2026-07-16,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8070738,Coupang Intelligent Cloud (CIC),,greenhouse
 쿠팡,Sr. Staff Software Engineer,False,개발,소프트웨어·R&D 일반,False,12,경력 12년+ (본문),,"Mountain View, USA / Seattle",False,2026-12-04,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8445746,zz-Evergreen Requisition,,greenhouse
 쿠팡,"Sr. Staff, Machine Learning Engineer (Search & Discovery)",True,데이터·AI,ML·AI 엔지니어,False,8,경력 8년+ (본문),,"Seoul, South Korea / Seoul",False,2026-08-17,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8130040,Search and Discovery,,greenhouse
 쿠팡,"Sr. Staff, Technical Program Management (Coupang Intelligent Cloud)",True,기획·PM,PM·PO,False,12,경력 12년+ (본문),,"Seoul, South Korea / Seoul",False,2026-09-30,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8200018,Coupang Intelligent Cloud (CIC),,greenhouse
 쿠팡,Sr.Staff Backend Engineer,False,개발,백엔드,False,12,경력 12년+ (본문),,Hyderabad / Bengaluru,False,2026-05-25,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=7925105,Global Operations Technology (Global Ops Tech),,greenhouse
 쿠팡,Staff AI Engineer,False,데이터·AI,ML·AI 엔지니어,False,4,경력 4년+ (본문),,"Seattle, USA / Seattle",False,2026-11-12,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8351526,Security & Privacy and Data Governance,,greenhouse
 쿠팡,Staff Back-end Engineer (GenAI Creative),False,개발,백엔드,False,,,,"Shanghai, China / Shanghai",False,2026-10-29,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8242187,Coupang Ads Tech,,greenhouse
-쿠팡,Staff Back-end Engineer (Rocket Pay),True,개발,백엔드,False,8,경력 8년+ (본문),,"Seoul, South Korea / Seoul",False,2026-11-09,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8345259,Supernova,,greenhouse
 쿠팡,Staff Back-end Engineer (Rocket Pay),True,개발,백엔드,False,10,경력 10년+ (본문),,"Seoul, South Korea / Seoul",False,2026-09-28,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8236155,Supernova,,greenhouse
+쿠팡,Staff Back-end Engineer (Rocket Pay),True,개발,백엔드,False,8,경력 8년+ (본문),,"Seoul, South Korea / Seoul",False,2026-11-09,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8345259,Supernova,,greenhouse
 쿠팡,Staff Back-end Engineer (Security Service Engineering),True,개발,보안,False,6,경력 6년+ (본문),,"Seoul, South Korea / Seoul",False,2026-12-13,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8472675,Security & Privacy and Data Governance,,greenhouse
 쿠팡,Staff Back-end Engineer (eCommerce Engineering; Interstellar),True,개발,백엔드,False,5,경력 5년+ (본문),,"Seoul, South Korea / Seoul",False,2026-07-21,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8076371,zz-Evergreen Requisition,,greenhouse
 쿠팡,Staff Backend Engineer,False,개발,백엔드,False,10,경력 10년+ (본문),,Hyderabad / Bengaluru,False,2026-07-08,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8051361,Global Operations Technology (Global Ops Tech),,greenhouse
-쿠팡,Staff Backend Engineer,False,개발,백엔드,False,5,경력 5년+ (본문),,"Singapore; Singapore, Singapore / Singapore ",False,2026-09-18,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8194727,zz-Evergreen Requisition,,greenhouse
 쿠팡,Staff Backend Engineer,False,개발,백엔드,False,5,경력 5년+ (본문),,"Mountain View, USA / Mountain View",False,2026-12-13,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8302815,Tech Infrastructure,,greenhouse
+쿠팡,Staff Backend Engineer,False,개발,백엔드,False,5,경력 5년+ (본문),,"Singapore; Singapore, Singapore / Singapore ",False,2026-09-18,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8194727,zz-Evergreen Requisition,,greenhouse
 쿠팡,Staff Backend Engineer (Fintech Data Platform),True,데이터·AI,데이터 엔지니어,False,8,경력 8년+ (본문),,"Seoul, South Korea / Seoul",False,2026-11-12,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8302736,Coupang Pay Tech,,greenhouse
 쿠팡,Staff Backend Engineer (GST Product Engineering),True,개발,백엔드,False,7,경력 7년+ (본문),,"Seoul, South Korea / Seoul",False,2026-12-04,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8445107,Recruiting,,greenhouse
 쿠팡,Staff Backend Engineer - Intelligent Cloud,False,개발,백엔드,False,8,경력 8년+ (본문),,Bengaluru,False,2026-10-01,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=7916740,Coupang Intelligent Cloud (CIC),,greenhouse
@@ -1674,8 +1728,8 @@ kt telecop,[kt telecop] 2026년 IT인프라(기술PM) 분야 채용,True,개발,
 쿠팡,Staff Endpoint Engineer (MacOS),False,개발,소프트웨어·R&D 일반,False,10,경력 10년+ (본문),,"Singapore; Singapore, Singapore / Singapore",False,2026-12-10,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8472601,Security & Privacy and Data Governance,,greenhouse
 쿠팡,Staff Endpoint Engineer (Windows),False,개발,소프트웨어·R&D 일반,False,10,경력 10년+ (본문),,"Singapore; Singapore, Singapore / Singapore",False,2026-12-10,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8472572,Security & Privacy and Data Governance,,greenhouse
 쿠팡,Staff Engineer,False,개발,소프트웨어·R&D 일반,False,,,,Bengaluru,False,2026-12-16,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8492697,Global Operations Technology (Global Ops Tech),,greenhouse
-쿠팡,Staff Engineer - Cloud Backend Engineering,False,개발,백엔드,False,7,경력 7년+ (본문),,Bengaluru,False,2026-11-05,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8338334,Tech Infrastructure,,greenhouse
 쿠팡,Staff Engineer - Cloud Backend Engineering,False,개발,백엔드,False,10,경력 10년+ (본문),,Bengaluru,False,2026-11-03,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8338330,Tech Infrastructure,,greenhouse
+쿠팡,Staff Engineer - Cloud Backend Engineering,False,개발,백엔드,False,7,경력 7년+ (본문),,Bengaluru,False,2026-11-05,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8338334,Tech Infrastructure,,greenhouse
 쿠팡,Staff Engineer - Cloud Backend Engineering,False,개발,백엔드,False,10,경력 10년+ (본문),,Bengaluru,False,2026-11-03,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8338332,Tech Infrastructure,,greenhouse
 쿠팡,Staff Front-end Engineer (Experimentation Platform),True,개발,프론트엔드,False,5,경력 5년+ (본문),,"Seoul, South Korea / Seoul",False,2026-12-07,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8460992,Tech Infrastructure,,greenhouse
 쿠팡,Staff Front-end Engineer[L6-1] (Instant Commerce Web Engineering),False,개발,프론트엔드,False,,,,"Shanghai, China / Shanghai",False,2026-11-09,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8370373,Eats Finance & Strategy,,greenhouse
@@ -1716,10 +1770,10 @@ kt telecop,[kt telecop] 2026년 IT인프라(기술PM) 분야 채용,True,개발,
 쿠팡,Staff Supply Chain Data Analyst (Instock Analytics),False,데이터·AI,데이터 분석·사이언스,False,10,경력 10년+ (본문),,"Taipei, Taiwan / Taipei",False,2026-09-17,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8188068,Instock,,greenhouse
 쿠팡,Staff System Engineer,False,개발,소프트웨어·R&D 일반,False,7,경력 7년+ (본문),,Bengaluru,False,2026-07-29,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8093677,Global Operations Technology (Global Ops Tech),,greenhouse
 쿠팡,Staff Web Security Engineer,False,개발,보안,False,4,경력 4년+ (본문),,"Seattle, USA / Seattle",False,2026-10-15,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8283587,Global Security,,greenhouse
-쿠팡,"Staff, Backend Engineer (Monetization) - Coupang Play",False,개발,백엔드,False,8,경력 8년+ (본문),,Singapore,False,2026-11-18,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8401284,zz-Evergreen Requisition,,greenhouse
 쿠팡,"Staff, Backend Engineer (Monetization) - Coupang Play",True,개발,백엔드,False,8,경력 8년+ (본문),,"Seoul, South Korea / Seoul",False,2026-11-18,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8394940,Coupang Play Tech,,greenhouse
-쿠팡,"Staff, Data Analyst (Analytics Team) - Coupang Play",True,데이터·AI,데이터 분석·사이언스,False,5,경력 5년+ (본문),,"Seoul, South Korea / Seoul",False,2026-11-05,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8354858,zz-Evergreen Requisition,,greenhouse
+쿠팡,"Staff, Backend Engineer (Monetization) - Coupang Play",False,개발,백엔드,False,8,경력 8년+ (본문),,Singapore,False,2026-11-18,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8401284,zz-Evergreen Requisition,,greenhouse
 쿠팡,"Staff, Data Analyst (Analytics Team) - Coupang Play",False,데이터·AI,데이터 분석·사이언스,False,5,경력 5년+ (본문),,"Singapore, Singapore / Singapore",False,2026-11-05,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8354810,zz-Evergreen Requisition,,greenhouse
+쿠팡,"Staff, Data Analyst (Analytics Team) - Coupang Play",True,데이터·AI,데이터 분석·사이언스,False,5,경력 5년+ (본문),,"Seoul, South Korea / Seoul",False,2026-11-05,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8354858,zz-Evergreen Requisition,,greenhouse
 쿠팡,"Staff, Data Scientist (Ads Analytics)",False,데이터·AI,데이터 분석·사이언스,False,4,경력 4년+ (본문),,"Mountain View, USA / Mountain View",False,2026-09-02,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=7901538,Coupang Ads Tech,,greenhouse
 쿠팡,"Staff, Machine Learning Engineer (Search & Discovery)",True,데이터·AI,ML·AI 엔지니어,False,5,경력 5년+ (본문),,"Seoul, South Korea / Seoul",False,2026-10-27,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8130045,Search and Discovery,,greenhouse
 쿠팡,"Staff, Machine Learning Engineer - Coupang Play",True,데이터·AI,ML·AI 엔지니어,False,7,경력 7년+ (본문),,"Seoul, South Korea / Seoul",False,2026-12-15,,2026-12-16,https://www.coupang.jobs/en/jobs/?gh_jid=8491763,Coupang Play Tech,,greenhouse
