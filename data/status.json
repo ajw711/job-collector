@@ -545,21 +545,21 @@
    "source": "greeting",
    "company": "코오롱베니트",
    "site": "https://kolonbenit.career.greetinghr.com",
-   "ok": true,
-   "error": "",
-   "workspace": "코오롱베니트",
-   "count": 11,
-   "korea_count": 11
+   "ok": false,
+   "error": "접속 실패(403)",
+   "workspace": "",
+   "count": 0,
+   "korea_count": 0
   },
   {
    "source": "greeting",
    "company": "동국시스템즈",
    "site": "https://dongkuksystems.career.greetinghr.com",
-   "ok": true,
-   "error": "",
-   "workspace": "동국시스템즈",
-   "count": 3,
-   "korea_count": 3
+   "ok": false,
+   "error": "접속 실패(403)",
+   "workspace": "",
+   "count": 0,
+   "korea_count": 0
   },
   {
    "source": "greeting",
@@ -1075,11 +1075,11 @@
    "source": "portal",
    "company": "LS일렉트릭",
    "site": "https://lselectric.recruiter.co.kr",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "접속 실패(ConnectionError)",
    "workspace": "",
-   "count": 1,
-   "korea_count": 1
+   "count": 0,
+   "korea_count": 0
   },
   {
    "source": "portal",
@@ -1165,28 +1165,28 @@
    "source": "portal",
    "company": "한진정보통신",
    "site": "https://hist.recruiter.co.kr",
-   "ok": false,
-   "error": "robots.txt가 수집을 막음",
+   "ok": true,
+   "error": "",
    "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "count": 4,
+   "korea_count": 4
   },
   {
    "source": "portal",
    "company": "신한DS",
    "site": "https://shinhands.recruiter.co.kr",
-   "ok": false,
-   "error": "robots.txt가 수집을 막음",
+   "ok": true,
+   "error": "",
    "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "count": 6,
+   "korea_count": 6
   },
   {
    "source": "portal",
    "company": "아시아나IDT",
    "site": "https://asianaidt.recruiter.co.kr",
-   "ok": false,
-   "error": "robots.txt가 수집을 막음",
+   "ok": true,
+   "error": "",
    "workspace": "",
    "count": 0,
    "korea_count": 0
