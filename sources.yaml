@@ -113,7 +113,7 @@ portal:
   - {company: 네이버, kind: naver, site: "https://recruit.navercorp.com"}
   - {company: 카카오, kind: kakao, site: "https://careers.kakao.com", skip_companies: [카카오모빌리티, 카카오엔터프라이즈]}  # 둘은 그리팅으로 수집
   - {company: 한화그룹, kind: hanwha, site: "https://www.hanwhain.com"}
-  - {company: HD현대그룹, kind: recruiter, site: "https://hd.recruiter.co.kr"}  # recruit.hd.com API는 GitHub 서버에서 403
+  - {company: HD현대그룹, kind: recruiter, site: "https://hd.recruiter.co.kr", group: true}  # recruit.hd.com API는 GitHub 서버에서 403
   - {company: 두산그룹, kind: doosan, site: "https://career.doosan.com"}
   # kind: recruiter — 마이다스 recruiter.co.kr 채용 사이트 (공개 API 하나에 회사별 prefix). KT·HD현대는 위 포털로 수집
   - {company: 신세계I&C, kind: recruiter, site: "https://shinsegaeinc.recruiter.co.kr"}
@@ -123,7 +123,7 @@ portal:
   - {company: 신한은행, kind: recruiter, site: "https://shinhan.recruiter.co.kr"}
   - {company: 대한항공, kind: recruiter, site: "https://koreanair.recruiter.co.kr"}
   - {company: DL이앤씨, kind: recruiter, site: "https://dlenc.recruiter.co.kr"}
-  - {company: 태광그룹, kind: recruiter, site: "https://taekwang.recruiter.co.kr"}
+  - {company: 태광그룹, kind: recruiter, site: "https://taekwang.recruiter.co.kr", group: true}
   - {company: BNK시스템, kind: recruiter, site: "https://bnksys.recruiter.co.kr"}
   - {company: 윈스, kind: recruiter, site: "https://wins21.recruiter.co.kr"}
   - {company: LX그룹, kind: recruiter, site: "https://lx.recruiter.co.kr"}

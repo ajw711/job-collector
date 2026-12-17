@@ -358,7 +358,16 @@ RECRUITER_API = "https://api-recruiter.recruiter.co.kr/position/v1/jobflex"
 RECRUITER_CAREER = {"NEW": "신입", "CAREER": "경력", "NEW_CAREER": "신입 경력", "ANY": "무관"}
 
 
-def collect_recruiter(site: str, fetcher, company: str = "") -> list[Job]:
+def _recruiter_company(title: str, company: str, group: bool) -> str:
+    """제목 앞 [대괄호]가 계열사 이름일 때만 쓴다. 단일 회사 사이트에서는 [경영지원담당]·[상시] 같은 부서·전형 이름이 오기 때문.
+    group=True(그룹 사이트)면 대괄호를 그대로, 아니면 설정의 회사 이름과 앞 두 글자가 같을 때만 계열사로 본다."""
+    b = _bracket_company(title)
+    if b and (group or not company or b.replace(" ", "")[:2].lower() == company.replace(" ", "")[:2].lower()):
+        return b
+    return company
+
+
+def collect_recruiter(site: str, fetcher, company: str = "", group: bool = False) -> list[Job]:
     host = site.split("//", 1)[-1].split("/", 1)[0]
     jobs: list[Job] = []
     for n in range(1, MAX_PAGES + 1):
@@ -374,7 +383,7 @@ def collect_recruiter(site: str, fetcher, company: str = "") -> list[Job]:
             due = ymd(d.get("endDateTime"))
             jobs.append(_job(
                 "portal", site,
-                company=_bracket_company(title) or company or host.split(".")[0], external_id=str(d["positionSn"]), title=title,
+                company=_recruiter_company(title, company, group) or host.split(".")[0], external_id=str(d["positionSn"]), title=title,
                 url=f"{site}/career/jobs/{d['positionSn']}",
                 careers=career_labels(kind, title),
                 employments=["인턴"] if "인턴" in title else (["계약직"] if re.search("계약|기간제", title) else []),
@@ -432,7 +441,8 @@ COLLECTORS = {
 }
 
 
-def collect(kind: str, site: str, fetcher, skip_companies=(), today: str | None = None, company: str = "") -> list[Job]:
+def collect(kind: str, site: str, fetcher, skip_companies=(), today: str | None = None, company: str = "",
+            group: bool = False) -> list[Job]:
     """skip_companies: 다른 소스(그리팅 등)로 이미 모으는 계열사. 같은 공고가 두 번 나오지 않게 뺀다.
     마감일이 지난 공고는 포털이 '진행 중'으로 내려줘도 뺀다 (KT처럼 채용 시 마감 공고가 오래 남는 곳이 있음)."""
     if kind not in COLLECTORS:
@@ -440,6 +450,7 @@ def collect(kind: str, site: str, fetcher, skip_companies=(), today: str | None 
     today = today or datetime.now(KST).strftime("%Y-%m-%d")
     skip = {c.replace(" ", "").lower() for c in skip_companies}
     return [
-        j for j in (COLLECTORS[kind](site.rstrip("/"), fetcher, company) if kind.startswith("recruiter") else COLLECTORS[kind](site.rstrip("/"), fetcher))
+        j for j in (collect_recruiter(site.rstrip("/"), fetcher, company, group) if kind == "recruiter" else
+                  COLLECTORS[kind](site.rstrip("/"), fetcher, company) if kind == "recruiter_classic" else COLLECTORS[kind](site.rstrip("/"), fetcher))
         if j.company.replace(" ", "").lower() not in skip and not (j.due_date and j.due_date < today)
     ]

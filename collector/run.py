@@ -150,7 +150,7 @@ def load_sources(config: dict) -> list[dict]:
         out.append({"source": "lever", "company": s["company"], "site": f"https://jobs.lever.co/{s['slug']}", "id": s["slug"]})
     for s in config.get("portal") or []:
         out.append({"source": "portal", "company": s["company"], "site": s["site"].rstrip("/"), "id": s["kind"],
-                    "skip_companies": s.get("skip_companies") or []})
+                    "skip_companies": s.get("skip_companies") or [], "group": bool(s.get("group"))})
     return out
 
 
@@ -167,7 +167,8 @@ def collect_one(s: dict, fetcher, st: dict, known: dict[str, dict] | None = None
     if s["source"] == "lever":
         return lever.collect(s["id"], s["company"], fetcher)
     if s["source"] == "portal":
-        return portals.collect(s["id"], s["site"], fetcher, s.get("skip_companies") or (), company=s["company"])
+        return portals.collect(s["id"], s["site"], fetcher, s.get("skip_companies") or (), company=s["company"],
+                               group=s.get("group", False))
     raise SourceError(f"모르는 소스: {s['source']}")
 
 

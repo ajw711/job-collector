@@ -221,3 +221,13 @@ def test_recruiter_classic_reads_main_view():
     assert [(j.company, j.careers, j.url, j.due_date) for j in jobs] == [
         ("신한DS", ["경력"], "https://shinhands.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=274587", "2026-12-31")]
     assert f.calls[1][2] == {"appsiteSn": "8190", "settingType": "B"}
+
+
+@pytest.mark.parametrize("title,company,group,out", [
+    ("[경영지원담당] 관리직 경력채용", "현대모비스", False, "현대모비스"),
+    ("[GS네트웍스] 물류 채용", "GS리테일", False, "GS네트웍스"),
+    ("[티캐스트] PD 채용", "태광그룹", True, "티캐스트"),
+    ("상시 채용", "샘표", False, "샘표"),
+])
+def test_recruiter_company(title, company, group, out):
+    assert portals._recruiter_company(title, company, group) == out
