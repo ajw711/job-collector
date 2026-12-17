@@ -26,10 +26,17 @@ export type Job = {
   closed_at: string | null;
   source: string;
   company_type: string;
+  skills: string[] | null; // 본문의 주요 업무·자격 요건에 나온 기술. null = 아직 본문을 못 읽음
+  skills_pref: string[] | null; // 우대 사항에만 나온 기술
 };
 
 const JOB_COLUMNS =
-  "key,company,title,url,job_group,job_role,careers,employments,locations,remote,korea,entry_ok,min_years,open_date,due_date,first_seen,closed_at,source,company_type";
+  "key,company,title,url,job_group,job_role,careers,employments,locations,remote,korea,entry_ok,min_years,open_date,due_date,first_seen,closed_at,source,company_type,skills,skills_pref";
+export const MAX_SKILLS = 5;
+/** 기술 이름으로 쓸 수 있는 문자 (collector/skills.py 의 이름들: C++, C#, Node.js, CI/CD, Vector DB …) */
+const SKILL_NAME = /^[\p{L}\p{N} .+#/-]{1,30}$/u;
+export const cleanSkills = (v: string[]) =>
+  [...new Set(v.map((s) => s.trim()).filter((s) => SKILL_NAME.test(s)))].slice(0, MAX_SKILLS);
 
 export type Filters = {
   q: string;
@@ -37,6 +44,7 @@ export type Filters = {
   role: string;
   company: string;
   ctype: string;
+  skills: string[];
   level: "" | "entry" | "le3" | "le5";
   emp: string;
   overseas: boolean;
@@ -48,6 +56,7 @@ export type Filters = {
 type RawParams = { [key: string]: string | string[] | undefined };
 
 const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v) ?? "";
+const all = (v: string | string[] | undefined) => (Array.isArray(v) ? v : v ? [v] : []);
 
 export function parseFilters(sp: RawParams): Filters {
   const level = one(sp.level);
@@ -58,6 +67,7 @@ export function parseFilters(sp: RawParams): Filters {
     role: one(sp.role),
     company: one(sp.company),
     ctype: (COMPANY_TYPES as readonly string[]).includes(one(sp.ctype)) ? one(sp.ctype) : "",
+    skills: cleanSkills(all(sp.skill)),
     level: level === "entry" || level === "le3" || level === "le5" ? level : "",
     emp: one(sp.emp),
     overseas: one(sp.overseas) === "1",
@@ -76,6 +86,7 @@ export function toQuery(f: Filters, patch: Partial<Filters> = {}): string {
   if (m.role) p.set("role", m.role);
   if (m.company) p.set("company", m.company);
   if (m.ctype) p.set("ctype", m.ctype);
+  for (const s of m.skills) p.append("skill", s);
   if (m.level) p.set("level", m.level);
   if (m.emp) p.set("emp", m.emp);
   if (m.overseas) p.set("overseas", "1");
@@ -93,6 +104,7 @@ export type JobQuery = {
   role?: string;
   company?: string;
   companyType?: string;
+  skills?: string[]; // 이 기술이 모두 나오는 공고 (필수·우대 어느 쪽이든)
   emp?: string;
   entryOnly?: boolean;
   maxYears?: number; // 요구 최소 연차가 이 값 이하 (신입 가능 = 0)
@@ -117,6 +129,8 @@ export async function queryJobs(o: JobQuery): Promise<{ jobs: Job[]; total: numb
   if (o.company) q = q.eq("company", o.company);
   if (o.companyType) q = q.eq("company_type", o.companyType);
   if (o.emp) q = q.contains("employments", [o.emp]);
+  // 배열 값을 따옴표로 감싸야 'Vector DB'처럼 공백이 있는 이름도 그대로 간다 (이름은 cleanSkills로 거른 값)
+  if (o.skills?.length) q = q.filter("skills_all", "cs", `{${o.skills.map((s) => `"${s}"`).join(",")}}`);
   // 신입 가능 공고는 min_years = 0 으로 저장돼 있다
   if (o.entryOnly) q = q.eq("entry_ok", true);
   if (o.maxYears !== undefined) q = q.lte("min_years", o.maxYears);
@@ -146,6 +160,7 @@ export function getJobs(f: Filters, today: string) {
     role: f.role,
     company: f.company,
     companyType: f.ctype,
+    skills: f.skills,
     emp: f.emp,
     entryOnly: f.level === "entry",
     maxYears: f.level === "le3" ? 3 : f.level === "le5" ? 5 : undefined,
@@ -162,6 +177,8 @@ export type Facets = {
   companies: { company: string; count: number; company_type: string }[];
   companyTypes: { company_type: string; count: number }[];
   employments: string[];
+  skills: { skill: string; count: number }[]; // 진행 중 공고에 나온 횟수 순
+  skillsRead: number; // 본문을 읽어 태그를 뽑은 공고 수
 };
 
 /** 필터 선택지와 개수. 진행 중 공고 전체를 1,000건씩 나눠 읽는다 (Supabase 한 번 응답 상한) */
@@ -170,9 +187,20 @@ export async function getFacets(overseas: boolean): Promise<Facets> {
   cacheLife("minutes"); // 새 수집 결과가 몇 분 안에 보이게 (데이터는 하루 몇 번만 바뀜)
   cacheTag("jobs");
 
-  const rows: { job_group: string; job_role: string; company: string; company_type: string; employments: string[] }[] = [];
+  const rows: {
+    job_group: string;
+    job_role: string;
+    company: string;
+    company_type: string;
+    employments: string[];
+    skills_all: string[] | null;
+    skills: string[] | null;
+  }[] = [];
   for (let from = 0; ; from += 1000) {
-    let q = supabase.from("open_jobs").select("job_group,job_role,company,company_type,employments").order("key");
+    let q = supabase
+      .from("open_jobs")
+      .select("job_group,job_role,company,company_type,employments,skills_all,skills")
+      .order("key");
     if (!overseas) q = q.eq("korea", true);
     const { data, error } = await q.range(from, from + 999);
     if (error) throw new Error(`필터 목록을 불러오지 못했습니다: ${error.message}`);
@@ -185,7 +213,11 @@ export async function getFacets(overseas: boolean): Promise<Facets> {
   const companyType = new Map<string, string>();
   const types = new Map<string, number>();
   const emps = new Map<string, number>();
+  const skills = new Map<string, number>();
+  let skillsRead = 0;
   for (const r of rows) {
+    if (r.skills !== null) skillsRead++;
+    for (const s of r.skills_all ?? []) skills.set(s, (skills.get(s) ?? 0) + 1);
     const g = groups.get(r.job_group) ?? new Map<string, number>();
     g.set(r.job_role, (g.get(r.job_role) ?? 0) + 1);
     groups.set(r.job_group, g);
@@ -208,6 +240,8 @@ export async function getFacets(overseas: boolean): Promise<Facets> {
       .sort((a, b) => a.company.localeCompare(b.company, "ko")),
     companyTypes: COMPANY_TYPES.filter((t) => types.has(t)).map((t) => ({ company_type: t, count: types.get(t) ?? 0 })),
     employments: [...emps.entries()].filter(([, n]) => n >= 3).sort((a, b) => b[1] - a[1]).map(([e]) => e),
+    skills: [...skills.entries()].map(([skill, count]) => ({ skill, count })).sort((a, b) => b.count - a.count),
+    skillsRead,
   };
 }
 

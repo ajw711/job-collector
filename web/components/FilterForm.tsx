@@ -2,7 +2,9 @@
 
 import { useRouter } from "next/navigation";
 import { useState, useTransition, type FormEvent } from "react";
-import type { Facets, Filters } from "@/lib/jobs";
+import { MAX_SKILLS, type Facets, type Filters } from "@/lib/jobs";
+
+const SKILLS_SHOWN = 24; // 처음에 보이는 기술 수 (많이 나온 순). 나머지는 더 보기로
 
 const LEVELS = [
   ["", "경력 전체"],
@@ -19,11 +21,20 @@ export default function FilterForm({ facets, filters }: { facets: Facets; filter
   const [ctype, setCtype] = useState(filters.ctype);
   const companies = ctype ? facets.companies.filter((c) => c.company_type === ctype) : facets.companies;
   const roles = facets.groups.find((g) => g.group === group)?.roles ?? [];
+  const [moreSkills, setMoreSkills] = useState(false);
+  const picked = new Set(filters.skills);
+  // 고른 기술은 개수가 적어도 항상 보이게
+  const skillList = moreSkills
+    ? facets.skills
+    : [
+        ...facets.skills.filter((s) => picked.has(s.skill)),
+        ...facets.skills.filter((s) => !picked.has(s.skill)).slice(0, SKILLS_SHOWN),
+      ];
 
   function go(form: HTMLFormElement) {
     const p = new URLSearchParams();
     for (const [k, v] of new FormData(form)) {
-      if (typeof v === "string" && v.trim()) p.set(k, v.trim());
+      if (typeof v === "string" && v.trim()) p.append(k, v.trim()); // skill은 여러 개
     }
     const s = p.toString();
     startTransition(() => router.push(s ? `/?${s}` : "/", { scroll: false }));
@@ -155,6 +166,40 @@ export default function FilterForm({ facets, filters }: { facets: Facets; filter
 
         {pending && <span className="text-sm text-zinc-500">불러오는 중…</span>}
       </div>
+
+      {facets.skills.length > 0 && (
+        <fieldset className="flex flex-wrap items-center gap-1.5">
+          <legend className="mb-1.5 text-xs text-zinc-500">
+            기술 스택 (공고 본문의 자격 요건·우대 사항에 나온 기술 · 여러 개 고르면 모두 나오는 공고만 · 최대 {MAX_SKILLS}개)
+          </legend>
+          {skillList.map((s) => {
+            const on = picked.has(s.skill);
+            return (
+              <label
+                key={s.skill}
+                className={`cursor-pointer select-none rounded-full border px-2.5 py-1 text-xs transition has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-zinc-400 ${
+                  on ? "border-zinc-900 bg-zinc-900 text-white" : "border-zinc-300 bg-white text-zinc-700 hover:border-zinc-500"
+                }`}
+              >
+                <input
+                  type="checkbox"
+                  name="skill"
+                  value={s.skill}
+                  defaultChecked={on}
+                  disabled={!on && picked.size >= MAX_SKILLS}
+                  className="sr-only"
+                />
+                {s.skill} <span className={on ? "text-zinc-300" : "text-zinc-400"}>{s.count}</span>
+              </label>
+            );
+          })}
+          {facets.skills.length > SKILLS_SHOWN && (
+            <button type="button" onClick={() => setMoreSkills((v) => !v)} className="px-2 text-xs text-zinc-500 underline">
+              {moreSkills ? "접기" : `더 보기 (${facets.skills.length - SKILLS_SHOWN})`}
+            </button>
+          )}
+        </fieldset>
+      )}
     </form>
   );
 }

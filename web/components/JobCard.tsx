@@ -46,6 +46,21 @@ export default function JobCard({ job, today, newSince }: { job: Job; today: str
           {job.entry_ok && <Badge tone="green">신입 가능</Badge>}
           {meta.length > 0 && <span className="text-xs text-zinc-500">{meta.join(" · ")}</span>}
         </div>
+        {((job.skills?.length ?? 0) > 0 || (job.skills_pref?.length ?? 0) > 0) && (
+          <div className="mt-2 flex flex-wrap items-center gap-1" aria-label="공고 본문에 나온 기술">
+            {job.skills?.map((s) => (
+              <span key={s} className="rounded border border-zinc-300 px-1.5 py-px text-[11px] text-zinc-700">
+                {s}
+              </span>
+            ))}
+            {(job.skills_pref?.length ?? 0) > 0 && <span className="ml-1 text-[11px] text-zinc-400">우대</span>}
+            {job.skills_pref?.map((s) => (
+              <span key={s} className="rounded border border-dashed border-zinc-300 px-1.5 py-px text-[11px] text-zinc-500">
+                {s}
+              </span>
+            ))}
+          </div>
+        )}
         <div className="mt-2 text-xs text-zinc-400">
           {closed ? `${job.closed_at}에 채용 페이지에서 내려감 · ${CLOSED_NOTE}` : job.due_date ? `마감 ${job.due_date}` : "상시·채용 시 마감"}
           {job.open_date && ` · 게시 ${job.open_date}`}
