@@ -29,9 +29,10 @@ JOB_COLUMNS = (
     "fields", "occupations", "careers", "employments", "locations", "remote", "division", "korea",
     "open_date", "due_date", "first_seen", "last_seen", "closed_at",
     "job_group", "job_role", "classified_by", "entry_ok", "min_years", "company_type",
+    "skills", "skills_pref",
 )
 # 나중에 추가한 열. Supabase에 아직 없으면(마이그레이션 전) 이 열만 빼고 동기화한다
-OPTIONAL_COLUMNS = ("company_type",)
+OPTIONAL_COLUMNS = ("company_type", "skills", "skills_pref")
 DATE_COLUMNS = ("open_date", "due_date", "closed_at")  # 빈 문자열 → null
 
 
@@ -129,16 +130,20 @@ class Supabase:
 
 def sync(db: Supabase, records: list[dict], status: dict | None) -> dict[str, int]:
     rows = [job_row(r) for r in records]
-    try:
-        db.upsert("jobs", rows, "key")
-    except SyncError as e:
-        missing = [c for c in OPTIONAL_COLUMNS if f"'{c}'" in str(e)]
-        if not missing:
-            raise
-        print(f"::warning title=Supabase 열 없음::{', '.join(missing)} 열이 없어 빼고 동기화함. "
+    dropped: list[str] = []
+    while True:  # PostgREST는 없는 열을 한 번에 하나씩 알려 준다
+        try:
+            db.upsert("jobs", rows, "key")
+            break
+        except SyncError as e:
+            missing = [c for c in OPTIONAL_COLUMNS if f"'{c}'" in str(e) and c not in dropped]
+            if not missing:
+                raise
+            dropped += missing
+            rows = [{k: v for k, v in r.items() if k not in dropped} for r in rows]
+    if dropped:
+        print(f"::warning title=Supabase 열 없음::{', '.join(dropped)} 열이 없어 빼고 동기화함. "
               "supabase/migrations 의 SQL을 실행하세요")
-        rows = [{k: v for k, v in r.items() if k not in missing} for r in rows]
-        db.upsert("jobs", rows, "key")
     stale = db.keys("jobs") - {r["key"] for r in rows}
     if stale:
         db.delete_keys("jobs", list(stale))

@@ -47,6 +47,9 @@ class Job:
     open_date: str = ""
     due_date: str = ""  # 비어 있으면 상시채용 또는 채용 시 마감
     korea: bool = True  # 국내 근무 공고인지 (해외 법인 공고 구분용)
+    # 본문에서 뽑은 기술 태그 (본문 자체는 저장하지 않는다). None = 아직 본문을 못 읽음
+    skills: list[str] | None = None  # 주요 업무·자격 요건에 나온 기술
+    skills_pref: list[str] | None = None  # 우대 사항에만 나온 기술
 
     @property
     def key(self) -> str:

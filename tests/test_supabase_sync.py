@@ -78,3 +78,16 @@ def test_sync_drops_company_type_when_column_missing():
     db = NoColumnDB({REC["key"]})
     assert ss.sync(db, [REC], None)["upserted"] == 1
     assert db.calls == [("upsert", "jobs", 1, "key")]
+
+
+def test_sync_drops_each_missing_column_in_turn():
+    class OldDB(FakeDB):
+        def upsert(self, table, rows, conflict):
+            for col in ("skills", "skills_pref"):  # 하나씩 차례로 알려 준다
+                if table == "jobs" and col in rows[0]:
+                    raise ss.SyncError(f"upsert jobs: HTTP 400 Could not find the '{col}' column")
+            super().upsert(table, rows, conflict)
+
+    db = OldDB({REC["key"]})
+    assert ss.sync(db, [REC], None)["upserted"] == 1
+    assert db.calls == [("upsert", "jobs", 1, "key")]

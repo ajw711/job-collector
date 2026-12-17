@@ -14,6 +14,7 @@ import argparse
 import csv
 import json
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import asdict
 from datetime import date, datetime, timedelta
@@ -33,7 +34,13 @@ USER_AGENT = "job-collector/0.1 (+https://github.com/ajw711/job-collector)"
 UA_TOKEN = "job-collector"
 KEEP_CLOSED_DAYS = 90  # 마감 공고를 기록에 남겨 두는 기간
 CLOSE_AFTER_MISSED_DAYS = 2  # 정상 수집한 날 연속 이만큼 안 보여야 마감 처리 (일시적 누락으로 마감되지 않게)
-LIST_FIELDS = ("fields", "occupations", "careers", "employments", "locations")
+SKILL_FETCH_LIMIT = 150  # 기술 태그용 상세 페이지를 한 사이트에서 하루에 읽는 최대 수 (나머지는 다음 날)
+SKILL_FETCH_DELAY = 1.0
+DETAIL_SKILLS = {  # 목록에 본문이 없는 수집기: 상세 페이지 주소, 상세 페이지 → 기술 태그
+    "greeting": (lambda j: f"{j.site}/ko/o/{j.external_id}", greeting.skills_from_detail),
+    "ninehire": (lambda j: j.url, ninehire.skills_from_detail),
+}
+LIST_FIELDS = ("fields", "occupations", "careers", "employments", "locations", "skills", "skills_pref")
 
 
 def today_kst() -> str:
@@ -97,12 +104,13 @@ def write_outputs(state: dict[str, dict], prev: dict[str, dict], status: list[di
 
     open_jobs = [r for r in records if not r["closed_at"]]
     cols = ["company", "company_type", "title", "korea", "job_group", "job_role", "entry_ok", "min_years", "careers", "employments",
-            "locations", "remote", "open_date", "due_date", "first_seen", "url", "fields", "occupations", "source"]
+            "locations", "skills", "skills_pref", "remote", "open_date", "due_date", "first_seen", "url", "fields",
+            "occupations", "source"]
     with (out / "jobs.csv").open("w", newline="", encoding="utf-8-sig") as f:
         w = csv.writer(f)
         w.writerow(cols)
         for r in open_jobs:
-            w.writerow([" / ".join(r[c]) if c in LIST_FIELDS else r[c] for c in cols])
+            w.writerow([" / ".join(r.get(c) or []) if c in LIST_FIELDS else r[c] for c in cols])
 
     new = [r for r in open_jobs if r["key"] not in prev]
     closed = [r for r in records if r["closed_at"] == today]
@@ -186,6 +194,40 @@ def collect_one(s: dict, fetcher, st: dict, known: dict[str, dict] | None = None
     raise SourceError(f"모르는 소스: {s['source']}")
 
 
+def fill_skills(jobs: list[Job], prev: dict[str, dict], fetcher, limit: int = SKILL_FETCH_LIMIT,
+                delay: float = SKILL_FETCH_DELAY) -> int:
+    """기술 태그가 없는 공고를 채운다. 읽은 상세 페이지 수를 돌려준다.
+
+    지난 기록에 태그가 있으면 그대로 쓰고, 없으면 상세 페이지를 읽는다 (처음 보는 공고만, 하루 limit 건까지).
+    상세 페이지를 못 읽어도 사이트를 실패로 보지 않는다. 태그는 None으로 남고 다음 날 다시 시도한다.
+    """
+    fetched = 0
+    for job in jobs:
+        if job.skills is not None:
+            continue
+        old = prev.get(job.key) or {}
+        if old.get("skills") is not None:
+            job.skills, job.skills_pref = old["skills"], old.get("skills_pref") or []
+            continue
+        how = DETAIL_SKILLS.get(job.source)
+        if not how or fetched >= limit:
+            continue
+        url, parse = how
+        if fetched:
+            time.sleep(delay)
+        fetched += 1
+        page = fetcher.get(url(job))
+        if not page.ok:
+            continue
+        try:
+            found = parse(page.html)
+        except Exception:  # 상세 페이지 구조가 달라도 수집은 계속
+            found = None
+        if found:
+            job.skills, job.skills_pref = found
+    return fetched
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description="채용공고 수집")
     ap.add_argument("--sources", default="sources.yaml")
@@ -211,6 +253,7 @@ def main(argv: list[str] | None = None) -> int:
         st = {"source": s["source"], "company": s["company"], "site": s["site"], "ok": True, "error": "", "workspace": ""}
         try:
             jobs = collect_one(s, fetcher, st, open_by_site.get(s["site"]))
+            st["skill_pages"] = fill_skills(jobs, prev, fetcher)
         except (greeting.NotGreetingSite, ninehire.NinehireError, SourceError) as e:
             jobs, st["ok"], st["error"] = [], False, str(e)
         except Exception as e:  # 한 사이트의 예상 못 한 오류가 전체 수집을 멈추지 않게

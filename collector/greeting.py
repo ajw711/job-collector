@@ -13,6 +13,7 @@ import json
 import re
 import time
 from collector.models import Job, is_korea, job_from_record, uniq as _uniq
+from collector.skills import extract as extract_skills
 
 ROOT_PATHS = ("/", "/ko/home", "/ko", "/ko/career", "/ko/intro")
 DETAIL_DELAY = 1.0  # 상세 페이지를 여러 장 읽을 때 사이 간격(초)
@@ -110,6 +111,8 @@ def normalize(opening: dict, site: str, company: str) -> Job:
         open_date=(opening.get("openDate") or "")[:10],
         due_date=(opening.get("dueDate") or "")[:10],
         korea=is_korea(locations),
+        skills=opening.get("skills"),
+        skills_pref=opening.get("skills_pref"),
     )
 
 
@@ -134,10 +137,17 @@ def parse_opening_page(html: str) -> dict | None:
             if not info.get("openingId") or info.get("status") not in (None, "OPEN"):
                 return None
             positions = (data.get("jobPositionSetting") or {}).get("jobPositions") or []
-            opening = {k: v for k, v in info.items() if k != "detail"}  # 본문은 버린다
+            opening = {k: v for k, v in info.items() if k != "detail"}  # 본문은 버린다 (기술 태그만 남김)
+            opening["skills"], opening["skills_pref"] = extract_skills(info.get("detail") or "")
             opening["openingJobPosition"] = {"openingJobPositions": positions}
             return opening
     raise NotGreetingSite("getOpeningById 없음")
+
+
+def skills_from_detail(html: str) -> tuple[list[str], list[str]] | None:
+    """상세 페이지에서 기술 태그만. 공고가 없거나 마감됐으면 None."""
+    opening = parse_opening_page(html)
+    return (opening["skills"], opening["skills_pref"]) if opening else None
 
 
 def opening_ids_in(html: str, site: str) -> list[str]:

@@ -7,7 +7,7 @@
 
 robots.txt는 `/api/`와 `?page=` 같은 목록 넘기기를 막는다. 그래서 다음 순서로 모은다.
   1) sitemap에서 공고 주소 전체 → 2) 목록 페이지 첫 페이지로 채움 → 3) 남은 공고만 상세 페이지를 하나씩.
-공고 본문(reception)은 읽지만 저장하지 않는다.
+공고 본문(jobPosting.content)은 기술 태그만 뽑고 저장하지 않는다.
 """
 from __future__ import annotations
 
@@ -18,6 +18,7 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 
 from collector.models import Job, is_korea, job_from_record, uniq
+from collector.skills import extract as extract_skills
 
 NEXT_DATA = re.compile(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', re.S)
 POSTING_KEY = re.compile(r"/job_posting/([A-Za-z0-9]+)")
@@ -66,8 +67,22 @@ def list_page_postings(html: str) -> tuple[list[dict], int]:
 
 
 def detail_posting(html: str) -> dict | None:
-    rec = _props(html).get("recruitment")
-    return rec if isinstance(rec, dict) else None
+    """상세 페이지의 공고 정보. 본문(jobPosting.content)은 기술 태그만 뽑아 붙이고 버린다."""
+    props = _props(html)
+    rec = props.get("recruitment")
+    if not isinstance(rec, dict):
+        return None
+    body = (props.get("jobPosting") or {}).get("content") if isinstance(props.get("jobPosting"), dict) else None
+    if body:
+        rec = rec | dict(zip(("skills", "skills_pref"), extract_skills(body)))
+    return rec
+
+
+def skills_from_detail(html: str) -> tuple[list[str], list[str]] | None:
+    rec = detail_posting(html)
+    if not rec or "skills" not in rec:
+        return None
+    return rec["skills"], rec["skills_pref"]
 
 
 def is_open(rec: dict) -> bool:
@@ -125,6 +140,8 @@ def normalize(rec: dict, site: str, company: str) -> Job:
         # 마감일은 '날짜 지정' 공고만 의미가 있다 (상시·채용 시 마감 공고의 endAt은 내부 값)
         due_date=kst_date(rec.get("endAt")) if rec.get("deadlineType") == "custom_deadline" else "",
         korea=is_korea(addresses),
+        skills=rec.get("skills"),
+        skills_pref=rec.get("skills_pref"),
     )
 
 

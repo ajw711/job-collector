@@ -1,7 +1,7 @@
 """Greenhouse 채용 게시판 수집기.
 
 공개 API `boards-api.greenhouse.io/v1/boards/{token}/jobs?content=true` 한 번으로 회사의 전체 공고를 받는다.
-경력 조건은 구조화돼 있지 않아 본문의 '자격 요건' 구역에서 연차만 뽑고, 본문은 저장하지 않는다.
+경력 조건은 구조화돼 있지 않아 본문의 '자격 요건' 구역에서 연차를, 본문 전체에서 기술 태그를 뽑고, 본문은 저장하지 않는다.
 쿠팡처럼 해외 법인 공고가 섞인 곳이 있어 근무지로 국내 여부(korea)를 표시한다.
 """
 from __future__ import annotations
@@ -9,6 +9,7 @@ from __future__ import annotations
 from collector.ats_common import SourceError, employment_label, get_json
 from collector.experience import html_to_text, infer_careers, requirement_section
 from collector.models import Job, is_korea, uniq
+from collector.skills import extract as extract_skills
 
 API = "https://boards-api.greenhouse.io/v1/boards/{token}/jobs?content=true"
 REMOTE_WORDS = ("remote", "재택", "원격")
@@ -31,7 +32,9 @@ def normalize(job: dict, token: str, company: str) -> Job:
     location = ((job.get("location") or {}).get("name") or "").strip()
     offices = [o.get("name") for o in job.get("offices") or []]
     locations = uniq([location] + offices) if location else uniq(offices)
-    req = requirement_section(html_to_text(job.get("content") or ""))
+    body = html_to_text(job.get("content") or "")
+    req = requirement_section(body)
+    skills, skills_pref = extract_skills(body, is_html=False)
     return Job(
         source="greenhouse",
         site=f"https://boards.greenhouse.io/{token}",
@@ -48,6 +51,8 @@ def normalize(job: dict, token: str, company: str) -> Job:
         open_date=(job.get("first_published") or job.get("updated_at") or "")[:10],
         due_date=(job.get("application_deadline") or "")[:10],
         korea=is_korea(locations),
+        skills=skills,
+        skills_pref=skills_pref,
     )
 
 
