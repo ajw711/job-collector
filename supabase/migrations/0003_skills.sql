@@ -3,8 +3,10 @@
 -- Supabase 대시보드 → SQL Editor에 붙여 넣고 Run. 여러 번 실행해도 안전하다.
 alter table public.jobs add column if not exists skills text[];
 alter table public.jobs add column if not exists skills_pref text[];
-create index if not exists jobs_skills_idx on public.jobs using gin (skills);
-create index if not exists jobs_skills_pref_idx on public.jobs using gin (skills_pref);
+-- 필터용: 필수 + 우대를 합친 목록 ('Java와 Kubernetes가 나오는 공고' 검색). 수집기는 이 열을 쓰지 않는다
+alter table public.jobs add column if not exists skills_all text[]
+  generated always as (coalesce(skills, '{}') || coalesce(skills_pref, '{}')) stored;
+create index if not exists jobs_skills_all_idx on public.jobs using gin (skills_all);
 
 -- open_jobs 뷰는 select * 로 만들어 새 열이 자동으로 들어가지 않으므로 다시 만든다
 create or replace view public.open_jobs with (security_invoker = true) as
