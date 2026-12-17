@@ -106,7 +106,7 @@ export type JobQuery = {
 
 export async function queryJobs(o: JobQuery): Promise<{ jobs: Job[]; total: number }> {
   "use cache";
-  cacheLife("hours");
+  cacheLife("minutes"); // 새 수집 결과가 몇 분 안에 보이게 (데이터는 하루 몇 번만 바뀜)
   cacheTag("jobs");
 
   let q = supabase.from("jobs").select(JOB_COLUMNS, { count: "exact" });
@@ -167,7 +167,7 @@ export type Facets = {
 /** 필터 선택지와 개수. 진행 중 공고 전체를 1,000건씩 나눠 읽는다 (Supabase 한 번 응답 상한) */
 export async function getFacets(overseas: boolean): Promise<Facets> {
   "use cache";
-  cacheLife("hours");
+  cacheLife("minutes"); // 새 수집 결과가 몇 분 안에 보이게 (데이터는 하루 몇 번만 바뀜)
   cacheTag("jobs");
 
   const rows: { job_group: string; job_role: string; company: string; company_type: string; employments: string[] }[] = [];
@@ -225,7 +225,7 @@ export type Run = {
 /** 가장 최근 수집 날짜의 사이트별 결과 */
 export async function getLatestRuns(): Promise<Run[]> {
   "use cache";
-  cacheLife("hours");
+  cacheLife("minutes"); // 새 수집 결과가 몇 분 안에 보이게 (데이터는 하루 몇 번만 바뀜)
   cacheTag("jobs");
 
   const latest = await supabase.from("collect_runs").select("run_date").order("run_date", { ascending: false }).limit(1);
