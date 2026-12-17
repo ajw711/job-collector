@@ -16,25 +16,25 @@ from dataclasses import dataclass
 # (직군, 직무, 정규식). 대소문자 무시.
 RULES: list[tuple[str, str, str]] = [
     # ── 실제 공고가 아닌 것
-    ("기타", "인재풀·비공고", r"talent\s*pool|인재\s*(풀|pool|등록|DB)|상시\s*지원서|coffee\s*chat|커피\s*챗|티타임|employee\s*referral|사내\s*추천"),
+    ("기타", "인재풀·비공고", r"talent\s*pool|인재\s*(풀|pool|등록|DB)|상시\s*지원서|coffee\s*chat|커피\s*챗|티타임|(employee|external)\s*referral|referral\s*program|사내\s*추천"),
     # ── 개발 중 다른 분야와 헷갈리기 쉬운 것부터 (보안 연구원 ≠ AI 연구, NPU 컴파일러 ≠ 하드웨어)
     ("개발", "보안", r"보안|security|pentest|모의\s*해킹|침해|\bCERT\b|red\s*(team|ops)|취약점|정보\s*보호|exploit|리버싱|역공학|멀웨어|malware|위협\s*분석|threat|\bCTI\b|data\s*protection|개인\s*정보"),
     ("개발", "ERP·SI", r"\bSAP\b|\bERP\b|\bMES\b|\bSI\s*(사업|프로젝트|개발)|\bITO\b"),
-    ("개발", "임베디드·시스템SW", r"임베디드|embedded|firmware|펌웨어|compiler|컴파일러|kernel|커널|driver\s*(개발|engineer)|드라이버\s*개발|runtime|런타임|system\s*software|시스템\s*소프트웨어|\bSDK\b|\bBSP\b"),
+    ("개발", "임베디드·시스템SW", r"임베디드|embedded|firmware|펌웨어|compiler|컴파일러|kernel|커널|driver\s*(개발|engineer)|드라이버\s*개발|runtime|런타임|system\s*software|시스템\s*소프트웨어|\bSDK\b|\bBSP\b|\bFW\b"),
     # ── 데이터·AI
-    ("데이터·AI", "데이터 엔지니어", r"data\s*engineer|data\s*pipeline|데이터\s*엔지니어|데이터\s*플랫폼|data\s*platform|\bDBA\b"),
+    ("데이터·AI", "데이터 엔지니어", r"data\s*engineer|data\s*pipeline|데이터\s*엔지니어|데이터\s*플랫폼|data\s*platform|\bDBA\b|database\s*engineer|DB\s*엔지니어"),
     ("데이터·AI", "데이터 분석·사이언스", r"data\s*(analyst|scien|analytics|&\s*analytics)|applied\s*scien|데이터\s*(분석|사이언)|\bBI\b|analytics\s*engineer"),
     ("데이터·AI", "AI 리서치", r"research\s*scientist|ai\s*research|ai\s*연구|딥러닝\s*연구|리서처|researcher"),
     ("데이터·AI", "ML·AI 엔지니어", r"machine\s*learning|\bML\b|mlops|머신\s*러닝|딥\s*러닝|\bAI\s*(엔지니어|engineer|개발)|\bLLM\b|inference|추론|경량화|model\s*optim|quantization|vision\s*ai|컴퓨터\s*비전|computer\s*vision|perception|자연어|\bNLP\b|\bDNN\b"),
     # ── 반도체·하드웨어 (Physical Design - Backend, NoC Design 같은 칩 설계 용어를 웹·디자인보다 먼저)
-    ("개발", "반도체·하드웨어", r"\bHW\b|\bRTL\b|\bFPGA\b|\bSoC\b|\bASIC\b|\bNPU\b|\bNoC\b|\bPCIe\b|\bDDR\b|\bSI/PI\b|반도체|하드웨어|hardware|회로|\bDV\b|design\s*(verification|validation)|physical\s*design|ip\s*design|subsystem|\bPCB\b|\bFAE\b|field\s*application|silicon|칩\s*설계|\bPHY\b|yield|foundry|파운드리|\brack\b|thermal|mechanical\s*engineer|power\s*engineer|기구\s*설계"),
+    ("개발", "반도체·하드웨어", r"\bH/?W\b|\bRTL\b|\bFPGA\b|\bSoC\b|\bASIC\b|\bNPU\b|\bNoC\b|\bPCIe\b|\bDDR\b|\bSI/PI\b|반도체|하드웨어|hardware|회로|\bDV\b|design\s*(verification|validation)|physical\s*design|ip\s*design|subsystem|\bPCB\b|\bFAE\b|field\s*application|silicon|칩\s*설계|\bPHY\b|yield|foundry|파운드리|\brack\b|thermal|mechanical\s*engineer|power\s*engineer|기구\s*설계"),
     # ── 개발: 구체적인 것부터
     ("개발", "QA·테스트", r"\bQA\b|\bSQA\b|\bSDET\b|test\s*engineer|테스트\s*엔지니어|품질\s*보증|quality\s*engineer|software\s*quality"),
     ("개발", "모바일", r"\biOS\b|android|안드로이드|모바일\s*(앱|개발|엔지니어)|mobile\s*(engineer|developer)|flutter|react\s*native"),
     ("개발", "프론트엔드", r"front[\s-]*end|프론트\s*엔드|프론트엔드|웹\s*프론트|web\s*front|웹\s*퍼블리|퍼블리셔"),
     ("개발", "백엔드", r"back[\s-]*end|백\s*엔드|서버\s*(개발|엔지니어|프로그래머)|server\s*(engineer|developer)|API\s*개발"),
     ("개발", "풀스택", r"full[\s-]*stack|풀\s*스택|product\s*engineer|프로덕트\s*엔지니어"),
-    ("개발", "DevOps·인프라", r"devops|데브옵스|\bSRE\b|site\s*reliability|인프라(?!\s*(금융|투자|사업|자산))|infra(?!structure\s*(finance|invest))|cloud\s*(engineer|platform)|클라우드\s*엔지니어|네트워크\s*엔지니어|network\s*engineer|시스템\s*엔지니어|kubernetes|platform\s*engineer|플랫폼\s*엔지니어|technical\s*architect|\bTA\b"),
+    ("개발", "DevOps·인프라", r"devops|데브옵스|\bSRE\b|site\s*reliability|인프라(?!\s*(금융|투자|사업|자산))|infra(?!structure\s*(finance|invest))|cloud\s*(engineer|platform)|클라우드\s*엔지니어|네트워크\s*엔지니어|network\s*engineer|시스템\s*엔지니어|코어망|kubernetes|platform\s*engineer|플랫폼\s*엔지니어|technical\s*architect|\bTA\b"),
     ("개발", "게임 클라이언트", r"\bunity\b|unreal|언리얼|유니티|클라이언트\s*(개발|프로그래머|엔지니어)|client\s*(developer|engineer|programmer)|게임\s*프로그래머"),
     # ── 기획 (레벨 디자인은 디자인보다 먼저)
     ("기획·PM", "서비스·게임 기획", r"게임\s*기획|레벨\s*디자|(system|level|combat|game)\s*designer|game\s*director|게임\s*디렉터"),
@@ -46,17 +46,23 @@ RULES: list[tuple[str, str, str]] = [
     ("기획·PM", "서비스·게임 기획", r"서비스\s*기획|기획자|기획\s*담당|product\s*planner|planner|콘텐츠\s*기획|시스템\s*기획"),
     # ── 비즈니스 (팀 이름 'Growth실'에 끌려가지 않게 영업·사업을 마케팅보다 먼저)
     ("영업·사업", "영업·세일즈", r"sales|세일즈|영업|account\s*(manager|executive|management)|\bAE\b|key\s*account|고객\s*성공|customer\s*success|solutions?\s*architect|솔루션즈?\s*아키텍트|consultant|컨설턴트|기술\s*영업|수익화|monetiz"),
-    ("영업·사업", "사업개발·전략", r"business\s*development|\bBD\b|사업\s*개발|신사업|사업\s*기획|사업\s*전략|전략\s*기획|경영\s*기획|제휴|corporate\s*development|business\s*analyst|strategy|strategic|파트너십|partnership|\bCoS\b|chief\s*of\s*staff|deployment\s*strategist|entrepreneur\s*in\s*residence|\bEIR\b|비즈니스\s*(기획|분석)|process\s*innovation|\bPI\b|\bESG\b"),
+    ("영업·사업", "사업개발·전략", r"business\s*development|\bBD\b|사업\s*개발|신사업|사업\s*기획|사업\s*전략|전략\s*기획|경영\s*기획|제휴|corporate\s*development|business\s*analyst|strategy|strategic|파트너십|partnership|\bCoS\b|chief\s*of\s*staff|deployment\s*strategist|entrepreneur\s*in\s*residence|\bEIR\b|비즈니스\s*(기획|분석)|(점포|부동산|지점|매장|입지)\s*개발|출점|process\s*innovation|\bPI\b|\bESG\b"),
     ("마케팅", "마케팅", r"마케터|마케팅|marketing|marketer|그로스|growth|\bCRM\b|브랜드\s*매니저|brand\s*manager|퍼포먼스|\bPR\b|public\s*relations|brand\s*management|홍보|커뮤니케이션|커뮤니티|community"),
     ("MD·커머스", "MD·커머스", r"\bA?MD\b|머천다이|상품\s*기획|바이어|buyer|카테고리\s*매니저|category\s*manager|소싱|sourcing|commerce\s*lead|커머스\s*리드"),
     ("경영지원", "재무·회계·법무", r"재무|회계|예산|특허|지식\s*재산|financ|accounting|FP&A|세무|\bIR\b|투자|investment|venture|법무|legal|compliance|컴플라이언스|\bAML\b|감사|audit|리스크|risk|변호사|counsel"),
-    ("경영지원", "인사·총무", r"\bHR\b|인사|채용\s*(담당|스크리닝)|노무|employee\s*relation|\bER\b|executive\s*assist|리크루터|recruit|talent\s*acq|people|피플|총무|\bGA\b|admin|경영\s*지원|비서|assistant(?!\s*manager)|업무\s*(보조|지원)|헤드헌|compensation|payroll|급여|\bHRM\b|\bHRD\b|기업\s*문화"),
-    ("운영·CS", "운영·CS", r"\bCX\b|\bCS\b|고객\s*(지원|상담|경험|이슈)|customer\s*service|supply\s*(chain|planning)|\bSCM\b|지점\s*관리|branch\s*manage|상담|운영|operation|로컬라이|localiz|배차|모니터링|어드민|번역|통역|translat"),
+    ("경영지원", "인사·총무", r"\bHR\b|인사|채용\s*(담당|스크리닝)|노무|employee\s*relation|\bER\b|executive\s*assist|리크루터|recruit|talent\s*acq|people|피플|총무|\bGA\b|admin|경영\s*지원|비서|assistant(?!\s*manager)|(업무|사무)\s*(보조|지원)|헤드헌|compensation|payroll|급여|\bHRM\b|\bHRD\b|기업\s*문화"),
+    ("운영·CS", "운영·CS", r"\bCX\b|\bCS\b|고객\s*(지원|상담|경험|이슈)|customer\s*service|supply\s*(chain|planning)|\bSCM\b|지점\s*관리|branch\s*manage|상담|운영|operation|로컬라이|localiz|배차|모니터링|어드민|번역|통역|translat|라벨링|labell?ing|data\s*collection"),
     ("콘텐츠", "콘텐츠·에디터", r"콘텐츠|컨텐츠|contents?|에디터|editor|작가|writer|크리에이터|creator|\bPD\b|웹툰|스토리"),
+    # ── 소프트웨어가 아닌 연구개발·엔지니어링 (대기업 공고의 '연구개발', '엔지니어'가 SW 개발로 가지 않게)
+    ("엔지니어링·R&D(비SW)", "건설·설비·장비", r"건축|토목|construction|HVAC|공조|계장|전기\s*(설계|엔지니어)|electrical|플랜트\s*설계|기계\s*설계|장비\s*개발|기술\s*감독|제품\s*인증|인증\s*취득"),
     ("생산·현장", "생산·품질·안전", r"생산|제조|manufactur|품질\s*관리|quality|\bEHS\b|안전|safety|보건|물류|logistics|센터|약사|driver|드라이버|현장|시공|인테리어|설계\s*관리|\bPCM\b|설비|구매|purchas|procurement|조달|\bFC\b|풀필먼트|fulfil|운전원|검수|운송|배관|플랜트|plant|기술직|오퍼레이터|operator|유지\s*보수|maint|검사원|비파괴|공정\s*관리|후공정|기간제"),
+    # 생산직(베이커리 생산 등)은 위 생산 규칙이 먼저 가져간다
+    ("엔지니어링·R&D(비SW)", "연구개발(식품·화학·바이오 등)", r"식품|발효|제빵|베이커리|메뉴\s*개발|프리믹스|빙과|소재\s*(개발|연구)|화학|화장품|제약|신약|바이오|배양|합성|제형|임상|배터리|이차\s*전지|양극|음극|전해질|\bfood\b"),
     ("경영지원", "연구기획·과제관리", r"연구\s*기획|과제|국책|R&D\s*project|정산"),
     ("교육", "강사·코칭", r"강사|선생님|코칭|tutor|교사|튜터"),
     ("영업·사업", "사업개발·전략", r"\bbusiness\b|\bbiz\b|사업|\bplanning\b"),
+    # ── AI 관련 말이 있지만 위의 PM·백엔드 등에 안 걸린 것 (AI Agent Engineer, Research Engineer 등)
+    ("데이터·AI", "ML·AI 엔지니어", r"AI\s*agent|gen\s*AI|LLMOps|AI\s*모델|foundation\s*model|research\s*engineer"),
     # ── 마지막: 개발 일반
     ("개발", "소프트웨어·R&D 일반", r"개발자|developer|engineer|엔지니어|programmer|프로그래머|소프트웨어|software|\bSW\b|개발|technical\s*staff|연구원|연구\s*요원|\bR&D\b"),
 ]
