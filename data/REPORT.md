@@ -1,18 +1,14 @@
 # 수집 리포트 (2026-12-17)
 
 - 진행 중 공고: **2576건** (국내 2199 · 해외 377) / 회사 206곳
-- 오늘 새로 뜬 공고: **5건**
+- 오늘 새로 뜬 공고: **0건**
 - 오늘 마감된 공고: 8건 (어제·오늘 연속으로 안 보인 공고)
 - 마감 대기: 26건 (오늘 처음 안 보임, 내일도 없으면 마감)
-- 수집 실패 사이트: 0곳
+- 수집 실패 사이트: 1곳
 
 ## 새로 뜬 공고
 
-- **CJ 4DPLEX** [[CJ 4DPLEX] 인사 운영 지원(계약직) 모집](https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=J20261217040699) · 인사·총무 · 신입 · 서울
-- **SK바이오팜** [IP Senior 구성원 영입](https://www.skcareers.com/Recruit/Detail/R262744) · 재무·회계·법무 · 경력 · 경기/인천
-- **쿠팡** [Senior Program Manager (Process Excellence)](https://www.coupang.jobs/en/jobs/?gh_jid=8497245) · PM·PO · 경력 8년+ (본문) · Seoul, South Korea / Seoul
-- **쿠팡** [Senior Program Manager (Process Excellence)](https://www.coupang.jobs/en/jobs/?gh_jid=8497298) · PM·PO · 경력 8년+ (본문) · Seoul, South Korea / Seoul
-- **흥국생명** [[흥국생명] U/C기획팀 지급심사 품질관리자 채용](https://taekwang.recruiter.co.kr/career/jobs/137702) · 생산·품질·안전 · 경력 · 
+- 없음
 
 ## 마감된 공고
 
@@ -31,10 +27,10 @@
 |---|---|---:|---:|
 | MD·커머스 | MD·커머스 | 43 | 8 |
 | 개발 | 보안 | 154 | 18 |
-| 개발 | 소프트웨어·R&D 일반 | 82 | 12 |
 | 개발 | 반도체·하드웨어 | 82 | 7 |
+| 개발 | 소프트웨어·R&D 일반 | 81 | 12 |
+| 개발 | DevOps·인프라 | 66 | 0 |
 | 개발 | 백엔드 | 64 | 3 |
-| 개발 | DevOps·인프라 | 64 | 0 |
 | 개발 | 임베디드·시스템SW | 35 | 1 |
 | 개발 | ERP·SI | 33 | 1 |
 | 개발 | QA·테스트 | 22 | 3 |
@@ -42,28 +38,30 @@
 | 개발 | 풀스택 | 15 | 3 |
 | 개발 | 프론트엔드 | 13 | 0 |
 | 개발 | 게임 클라이언트 | 1 | 0 |
-| 경영지원 | 재무·회계·법무 | 111 | 3 |
-| 경영지원 | 인사·총무 | 94 | 24 |
+| 경영지원 | 재무·회계·법무 | 118 | 7 |
+| 경영지원 | 인사·총무 | 101 | 31 |
 | 경영지원 | 연구기획·과제관리 | 4 | 0 |
-| 교육 | 강사·코칭 | 1 | 0 |
+| 교육 | 강사·코칭 | 4 | 1 |
 | 기획·PM | PM·PO | 127 | 8 |
-| 기획·PM | 서비스·게임 기획 | 45 | 3 |
-| 데이터·AI | ML·AI 엔지니어 | 91 | 24 |
+| 기획·PM | 서비스·게임 기획 | 46 | 3 |
+| 데이터·AI | ML·AI 엔지니어 | 93 | 24 |
 | 데이터·AI | 데이터 분석·사이언스 | 40 | 0 |
 | 데이터·AI | 데이터 엔지니어 | 36 | 3 |
 | 데이터·AI | AI 리서치 | 15 | 5 |
 | 디자인 | 그래픽·브랜드·영상 | 76 | 6 |
 | 디자인 | 프로덕트 디자인 | 16 | 0 |
 | 마케팅 | 마케팅 | 92 | 12 |
-| 미분류 | 미분류 | 72 | 32 |
-| 생산·현장 | 생산·품질·안전 | 177 | 36 |
-| 엔지니어링·R&D(비SW) | 건설·설비·장비 | 22 | 1 |
-| 엔지니어링·R&D(비SW) | 연구개발(식품·화학·바이오 등) | 3 | 1 |
-| 영업·사업 | 영업·세일즈 | 147 | 33 |
+| 미분류 | 미분류 | 4 | 2 |
+| 생산·현장 | 생산·품질·안전 | 186 | 40 |
+| 엔지니어링·R&D(비SW) | 건설·설비·장비 | 24 | 1 |
+| 엔지니어링·R&D(비SW) | 연구개발(식품·화학·바이오 등) | 6 | 3 |
+| 영업·사업 | 영업·세일즈 | 149 | 34 |
 | 영업·사업 | 사업개발·전략 | 138 | 19 |
-| 운영·CS | 운영·CS | 168 | 35 |
+| 운영·CS | 운영·CS | 171 | 35 |
 | 콘텐츠 | 콘텐츠·에디터 | 22 | 8 |
-| 기타 | 인재풀·비공고 | 79 | 28 |
+| 기타 | 인재풀·비공고 | 80 | 28 |
+| 기타 | 여러 직무 통합 채용 | 24 | 10 |
+| 기타 | 기타 직무 | 3 | 1 |
 
 ## 사이트별 현황
 
@@ -91,7 +89,6 @@
 | [피플펀드](https://pfct.career.greetinghr.com) | greeting | 31 | 31 | 정상 |
 | [핀다](https://finda.career.greetinghr.com) | greeting | 28 | 28 | 정상 |
 | [마키나락스](https://makinarocks.career.greetinghr.com) | greeting | 27 | 26 | 정상 |
-| [카카오](https://careers.kakao.com) | portal | 27 | 27 | 정상 |
 | [엔키화이트햇](https://enki.career.greetinghr.com) | greeting | 26 | 26 | 정상 |
 | [KT그룹](https://recruit.kt.com) | portal | 24 | 24 | 정상 |
 | [여기어때컴퍼니](https://gccompany.career.greetinghr.com) | greeting | 24 | 24 | 정상 |
@@ -188,3 +185,4 @@
 | [아시아나IDT](https://asianaidt.recruiter.co.kr) | portal | 0 | 0 | 정상 |
 | [야놀자](https://careers.yanolja.co) | greeting | 0 | 0 | 정상 |
 | [전북은행](https://jbbank.recruiter.co.kr) | portal | 0 | 0 | 정상 |
+| [카카오](https://careers.kakao.com) | portal | 0 | 0 | 실패: 접속 실패(ConnectTimeout) |

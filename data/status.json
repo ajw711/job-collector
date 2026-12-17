@@ -835,11 +835,11 @@
    "source": "portal",
    "company": "카카오",
    "site": "https://careers.kakao.com",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "접속 실패(ConnectTimeout)",
    "workspace": "",
-   "count": 27,
-   "korea_count": 27
+   "count": 0,
+   "korea_count": 0
   },
   {
    "source": "portal",
