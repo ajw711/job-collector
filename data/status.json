@@ -8,7 +8,7 @@
    "ok": true,
    "error": "",
    "workspace": "당근서비스",
-   "skill_pages": 5,
+   "skill_pages": 0,
    "count": 5,
    "korea_count": 5
   },
@@ -30,7 +30,7 @@
    "ok": true,
    "error": "",
    "workspace": "카카오엔터프라이즈",
-   "skill_pages": 13,
+   "skill_pages": 0,
    "count": 13,
    "korea_count": 13
   },
@@ -41,7 +41,7 @@
    "ok": true,
    "error": "",
    "workspace": "카카오모빌리티",
-   "skill_pages": 21,
+   "skill_pages": 0,
    "count": 21,
    "korea_count": 21
   },
@@ -52,7 +52,7 @@
    "ok": true,
    "error": "",
    "workspace": "FINDA",
-   "skill_pages": 28,
+   "skill_pages": 0,
    "count": 28,
    "korea_count": 28
   },
@@ -63,7 +63,7 @@
    "ok": true,
    "error": "",
    "workspace": "PFCT",
-   "skill_pages": 31,
+   "skill_pages": 0,
    "count": 31,
    "korea_count": 31
   },
@@ -74,7 +74,7 @@
    "ok": true,
    "error": "",
    "workspace": "포트원 (PortOne)",
-   "skill_pages": 11,
+   "skill_pages": 0,
    "count": 11,
    "korea_count": 11
   },
@@ -85,7 +85,7 @@
    "ok": true,
    "error": "",
    "workspace": "컬리 채용(Kurly Talent)",
-   "skill_pages": 72,
+   "skill_pages": 0,
    "count": 72,
    "korea_count": 72
   },
@@ -96,7 +96,7 @@
    "ok": true,
    "error": "",
    "workspace": "11번가",
-   "skill_pages": 1,
+   "skill_pages": 0,
    "count": 1,
    "korea_count": 1
   },
@@ -107,7 +107,7 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "skill_pages": 60,
+   "skill_pages": 0,
    "count": 60,
    "korea_count": 59
   },
@@ -118,7 +118,7 @@
    "ok": true,
    "error": "",
    "workspace": "백패커",
-   "skill_pages": 17,
+   "skill_pages": 0,
    "count": 17,
    "korea_count": 17
   },
@@ -140,7 +140,7 @@
    "ok": true,
    "error": "",
    "workspace": "놀유니버스",
-   "skill_pages": 6,
+   "skill_pages": 0,
    "count": 6,
    "korea_count": 6
   },
@@ -151,7 +151,7 @@
    "ok": true,
    "error": "",
    "workspace": "마이리얼트립",
-   "skill_pages": 9,
+   "skill_pages": 0,
    "count": 9,
    "korea_count": 9
   },
@@ -162,7 +162,7 @@
    "ok": true,
    "error": "",
    "workspace": "여기어때",
-   "skill_pages": 23,
+   "skill_pages": 0,
    "count": 23,
    "korea_count": 23
   },
@@ -173,7 +173,7 @@
    "ok": true,
    "error": "",
    "workspace": "트립비토즈",
-   "skill_pages": 1,
+   "skill_pages": 0,
    "count": 1,
    "korea_count": 1
   },
@@ -184,7 +184,7 @@
    "ok": true,
    "error": "",
    "workspace": "로지스팟",
-   "skill_pages": 2,
+   "skill_pages": 1,
    "count": 2,
    "korea_count": 2
   },
@@ -195,7 +195,7 @@
    "ok": true,
    "error": "",
    "workspace": "스트라드비젼(STRADVISION)",
-   "skill_pages": 36,
+   "skill_pages": 0,
    "count": 36,
    "korea_count": 36
   },
@@ -206,7 +206,7 @@
    "ok": true,
    "error": "",
    "workspace": "모빌린트",
-   "skill_pages": 23,
+   "skill_pages": 0,
    "count": 23,
    "korea_count": 23
   },
@@ -217,7 +217,7 @@
    "ok": true,
    "error": "",
    "workspace": "스캐터랩 - ScatterLab",
-   "skill_pages": 17,
+   "skill_pages": 0,
    "count": 17,
    "korea_count": 17
   },
@@ -228,7 +228,7 @@
    "ok": true,
    "error": "",
    "workspace": "마키나락스",
-   "skill_pages": 27,
+   "skill_pages": 2,
    "count": 27,
    "korea_count": 26
   },
@@ -239,7 +239,7 @@
    "ok": true,
    "error": "",
    "workspace": "Nota AI",
-   "skill_pages": 22,
+   "skill_pages": 0,
    "count": 22,
    "korea_count": 22
   },
@@ -250,7 +250,7 @@
    "ok": true,
    "error": "",
    "workspace": "크라우드웍스",
-   "skill_pages": 21,
+   "skill_pages": 4,
    "count": 21,
    "korea_count": 21
   },
@@ -261,7 +261,7 @@
    "ok": true,
    "error": "",
    "workspace": "주식회사 모레",
-   "skill_pages": 9,
+   "skill_pages": 1,
    "count": 9,
    "korea_count": 9
   },
@@ -272,7 +272,7 @@
    "ok": true,
    "error": "",
    "workspace": "VUNO",
-   "skill_pages": 9,
+   "skill_pages": 5,
    "count": 9,
    "korea_count": 9
   },
@@ -280,51 +280,56 @@
    "source": "greeting",
    "company": "코어라인소프트",
    "site": "https://coreline.career.greetinghr.com",
-   "ok": false,
-   "error": "접속 실패(403)",
-   "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "ok": true,
+   "error": "",
+   "workspace": "(주)코어라인소프트",
+   "skill_pages": 1,
+   "count": 1,
+   "korea_count": 1
   },
   {
    "source": "greeting",
    "company": "올거나이즈",
    "site": "https://allganize.career.greetinghr.com",
-   "ok": false,
-   "error": "접속 실패(403)",
-   "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "ok": true,
+   "error": "",
+   "workspace": "allganize",
+   "skill_pages": 10,
+   "count": 10,
+   "korea_count": 10
   },
   {
    "source": "greeting",
    "company": "뤼이드",
    "site": "https://socraai.career.greetinghr.com",
-   "ok": false,
-   "error": "접속 실패(403)",
-   "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "ok": true,
+   "error": "",
+   "workspace": "Socra.ai",
+   "skill_pages": 3,
+   "count": 3,
+   "korea_count": 3
   },
   {
    "source": "greeting",
    "company": "리벨리온",
    "site": "https://rebellions.career.greetinghr.com",
-   "ok": false,
-   "error": "접속 실패(403)",
-   "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "ok": true,
+   "error": "",
+   "workspace": " Rebellions | 리벨리온",
+   "skill_pages": 34,
+   "count": 34,
+   "korea_count": 34
   },
   {
    "source": "greeting",
    "company": "딥엑스",
    "site": "https://deepx.career.greetinghr.com",
-   "ok": false,
-   "error": "접속 실패(403)",
-   "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "ok": true,
+   "error": "",
+   "workspace": "㈜딥엑스",
+   "skill_pages": 64,
+   "count": 64,
+   "korea_count": 62
   },
   {
    "source": "greeting",
@@ -341,41 +346,45 @@
    "source": "greeting",
    "company": "아이지에이웍스",
    "site": "https://igaworks.career.greetinghr.com",
-   "ok": false,
-   "error": "접속 실패(403)",
-   "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "ok": true,
+   "error": "",
+   "workspace": "아이지에이웍스",
+   "skill_pages": 9,
+   "count": 9,
+   "korea_count": 9
   },
   {
    "source": "greeting",
    "company": "버즈빌",
    "site": "https://buzzvil.career.greetinghr.com",
-   "ok": false,
-   "error": "접속 실패(403)",
-   "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "ok": true,
+   "error": "",
+   "workspace": "Buzzvil",
+   "skill_pages": 11,
+   "count": 11,
+   "korea_count": 11
   },
   {
    "source": "greeting",
    "company": "한글과컴퓨터",
    "site": "https://hancom.career.greetinghr.com",
-   "ok": false,
-   "error": "접속 실패(403)",
-   "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "ok": true,
+   "error": "",
+   "workspace": "한컴",
+   "skill_pages": 3,
+   "count": 3,
+   "korea_count": 3
   },
   {
    "source": "greeting",
    "company": "티오리",
    "site": "https://careers.theori.io",
-   "ok": false,
-   "error": "접속 실패(403)",
-   "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "ok": true,
+   "error": "",
+   "workspace": "Theori",
+   "skill_pages": 2,
+   "count": 2,
+   "korea_count": 2
   },
   {
    "source": "greeting",
@@ -384,7 +393,7 @@
    "ok": true,
    "error": "",
    "workspace": "S2W",
-   "skill_pages": 11,
+   "skill_pages": 8,
    "count": 11,
    "korea_count": 11
   },
@@ -392,19 +401,21 @@
    "source": "greeting",
    "company": "엔키화이트햇",
    "site": "https://enki.career.greetinghr.com",
-   "ok": false,
-   "error": "접속 실패(403)",
-   "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "ok": true,
+   "error": "",
+   "workspace": "주식회사 엔키화이트햇",
+   "skill_pages": 26,
+   "count": 26,
+   "korea_count": 26
   },
   {
    "source": "greeting",
    "company": "데브시스터즈",
    "site": "https://devsisters.career.greetinghr.com",
-   "ok": false,
-   "error": "접속 실패(403)",
-   "workspace": "",
+   "ok": true,
+   "error": "",
+   "workspace": "데브시스터즈",
+   "skill_pages": 0,
    "count": 0,
    "korea_count": 0
   },
@@ -412,79 +423,87 @@
    "source": "greeting",
    "company": "111퍼센트",
    "site": "https://111percent.career.greetinghr.com",
-   "ok": false,
-   "error": "접속 실패(403)",
-   "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "ok": true,
+   "error": "",
+   "workspace": "111퍼센트 채용",
+   "skill_pages": 10,
+   "count": 10,
+   "korea_count": 10
   },
   {
    "source": "greeting",
    "company": "베이글코드",
    "site": "https://bagelcode.career.greetinghr.com",
-   "ok": false,
-   "error": "접속 실패(403)",
-   "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "ok": true,
+   "error": "",
+   "workspace": "주식회사 베이글코드",
+   "skill_pages": 11,
+   "count": 11,
+   "korea_count": 11
   },
   {
    "source": "greeting",
    "company": "스푼랩스",
    "site": "https://career.spoonlabs.com",
-   "ok": false,
-   "error": "접속 실패(403)",
-   "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "ok": true,
+   "error": "",
+   "workspace": "스푼랩스",
+   "skill_pages": 4,
+   "count": 4,
+   "korea_count": 4
   },
   {
    "source": "greeting",
    "company": "키다리스튜디오",
    "site": "https://kstd-lezhin.career.greetinghr.com",
-   "ok": false,
-   "error": "접속 실패(403)",
-   "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "ok": true,
+   "error": "",
+   "workspace": "키다리/레진",
+   "skill_pages": 42,
+   "count": 42,
+   "korea_count": 42
   },
   {
    "source": "greeting",
    "company": "멋쟁이사자처럼",
    "site": "https://likelion.career.greetinghr.com",
-   "ok": false,
-   "error": "접속 실패(404)",
-   "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "ok": true,
+   "error": "",
+   "workspace": "멋쟁이사자처럼",
+   "skill_pages": 5,
+   "count": 5,
+   "korea_count": 5
   },
   {
    "source": "greeting",
    "company": "웅진씽크빅",
    "site": "https://thinkbig.career.greetinghr.com",
-   "ok": false,
-   "error": "접속 실패(403)",
-   "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "ok": true,
+   "error": "",
+   "workspace": "웅진씽크빅",
+   "skill_pages": 5,
+   "count": 5,
+   "korea_count": 5
   },
   {
    "source": "greeting",
    "company": "아이스크림미디어",
    "site": "https://i-screammedia.career.greetinghr.com",
-   "ok": false,
-   "error": "접속 실패(403)",
-   "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "ok": true,
+   "error": "",
+   "workspace": "(주)아이스크림미디어",
+   "skill_pages": 12,
+   "count": 12,
+   "korea_count": 12
   },
   {
    "source": "greeting",
    "company": "똑닥(비브로스)",
    "site": "https://bbros.career.greetinghr.com",
-   "ok": false,
-   "error": "접속 실패(403)",
-   "workspace": "",
+   "ok": true,
+   "error": "",
+   "workspace": "BBROS",
+   "skill_pages": 0,
    "count": 0,
    "korea_count": 0
   },
@@ -492,31 +511,34 @@
    "source": "greeting",
    "company": "직방",
    "site": "https://zigbang.career.greetinghr.com",
-   "ok": false,
-   "error": "접속 실패(403)",
-   "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "ok": true,
+   "error": "",
+   "workspace": "zigbang",
+   "skill_pages": 15,
+   "count": 15,
+   "korea_count": 15
   },
   {
    "source": "greeting",
    "company": "알스퀘어",
    "site": "https://rsquare.career.greetinghr.com",
-   "ok": false,
-   "error": "접속 실패(403)",
-   "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "ok": true,
+   "error": "",
+   "workspace": "알스퀘어",
+   "skill_pages": 17,
+   "count": 17,
+   "korea_count": 17
   },
   {
    "source": "greeting",
    "company": "숨고(브레이브모바일)",
    "site": "https://soomgo.career.greetinghr.com",
-   "ok": false,
-   "error": "접속 실패(403)",
-   "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "ok": true,
+   "error": "",
+   "workspace": "숨고 (Soomgo)",
+   "skill_pages": 9,
+   "count": 9,
+   "korea_count": 9
   },
   {
    "source": "greeting",
@@ -533,11 +555,12 @@
    "source": "greeting",
    "company": "스마트스코어",
    "site": "https://smartscore.career.greetinghr.com",
-   "ok": false,
-   "error": "접속 실패(404)",
-   "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "ok": true,
+   "error": "",
+   "workspace": "스마트스코어",
+   "skill_pages": 6,
+   "count": 6,
+   "korea_count": 6
   },
   {
    "source": "greeting",
@@ -554,11 +577,12 @@
    "source": "greeting",
    "company": "현대오토에버",
    "site": "https://career.hyundai-autoever.com",
-   "ok": false,
-   "error": "접속 실패(403)",
-   "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "ok": true,
+   "error": "",
+   "workspace": "현대오토에버",
+   "skill_pages": 55,
+   "count": 55,
+   "korea_count": 55
   },
   {
    "source": "greeting",
@@ -575,31 +599,34 @@
    "source": "greeting",
    "company": "코오롱베니트",
    "site": "https://kolonbenit.career.greetinghr.com",
-   "ok": false,
-   "error": "접속 실패(404)",
-   "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "ok": true,
+   "error": "",
+   "workspace": "코오롱베니트",
+   "skill_pages": 12,
+   "count": 12,
+   "korea_count": 12
   },
   {
    "source": "greeting",
    "company": "동국시스템즈",
    "site": "https://dongkuksystems.career.greetinghr.com",
-   "ok": false,
-   "error": "접속 실패(403)",
-   "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "ok": true,
+   "error": "",
+   "workspace": "동국시스템즈",
+   "skill_pages": 3,
+   "count": 3,
+   "korea_count": 3
   },
   {
    "source": "greeting",
    "company": "KB데이타시스템",
    "site": "https://kbds.career.greetinghr.com",
-   "ok": false,
-   "error": "접속 실패(403)",
-   "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "ok": true,
+   "error": "",
+   "workspace": "KB데이타시스템",
+   "skill_pages": 7,
+   "count": 7,
+   "korea_count": 7
   },
   {
    "source": "greenhouse",
@@ -674,7 +701,7 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "skill_pages": 10,
+   "skill_pages": 0,
    "count": 10,
    "korea_count": 10
   },
@@ -685,7 +712,7 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "skill_pages": 4,
+   "skill_pages": 0,
    "count": 4,
    "korea_count": 4
   },
@@ -696,7 +723,7 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "skill_pages": 17,
+   "skill_pages": 0,
    "count": 17,
    "korea_count": 17
   },
@@ -707,7 +734,7 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "skill_pages": 17,
+   "skill_pages": 0,
    "count": 17,
    "korea_count": 17
   },
@@ -718,7 +745,7 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "skill_pages": 3,
+   "skill_pages": 0,
    "count": 3,
    "korea_count": 3
   },
@@ -729,7 +756,7 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "skill_pages": 37,
+   "skill_pages": 0,
    "count": 37,
    "korea_count": 37
   },
@@ -740,7 +767,7 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "skill_pages": 5,
+   "skill_pages": 0,
    "count": 5,
    "korea_count": 5
   },
@@ -751,7 +778,7 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "skill_pages": 21,
+   "skill_pages": 0,
    "count": 21,
    "korea_count": 21
   },
@@ -762,7 +789,7 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "skill_pages": 44,
+   "skill_pages": 0,
    "count": 44,
    "korea_count": 44
   },
@@ -773,7 +800,7 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "skill_pages": 4,
+   "skill_pages": 2,
    "count": 4,
    "korea_count": 1
   },
@@ -784,7 +811,7 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "skill_pages": 1,
+   "skill_pages": 0,
    "count": 1,
    "korea_count": 1
   },
@@ -806,7 +833,7 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "skill_pages": 34,
+   "skill_pages": 0,
    "count": 34,
    "korea_count": 34
   },
@@ -891,12 +918,11 @@
    "source": "portal",
    "company": "카카오",
    "site": "https://careers.kakao.com",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "접속 실패(ConnectTimeout)",
    "workspace": "",
-   "skill_pages": 0,
-   "count": 27,
-   "korea_count": 27
+   "count": 0,
+   "korea_count": 0
   },
   {
    "source": "portal",
