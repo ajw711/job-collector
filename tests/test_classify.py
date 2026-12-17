@@ -42,6 +42,18 @@ from collector.classify import classify, classify_level, classify_role
         ("AI Agent TPM (Technical Project Manager)", "기획·PM", "PM·PO"),
         ("Staff Back-end Engineer (GenAI Creative)", "개발", "백엔드"),
         ("[Tech Infra] Staff Database Engineer", "데이터·AI", "데이터 엔지니어"),
+        # 미분류였던 것들
+        ("[BGF리테일] 경력사원 상시채용", "기타", "여러 직무 통합 채용"),
+        ("[Mottrol]각 분야별 경력사원 채용", "기타", "여러 직무 통합 채용"),
+        ("BNK부산은행 코어타이머(단시간 텔러) 상시 채용 공고", "운영·CS", "운영·CS"),
+        ("현대글로비스 평택국제터미널 보세사 계약직 채용", "생산·현장", "생산·품질·안전"),
+        ("[티캐스트] 공시 담당 채용 (팀원급)", "경영지원", "재무·회계·법무"),
+        ("신입 조종사(민경력) 모집", "기타", "기타 직무"),
+        ("(주)오리온 IT기획 경력직 채용", "기획·PM", "서비스·게임 기획"),
+        ("[HK금융파트너스] 교육매니저 채용", "교육", "강사·코칭"),
+        ("[커피챗] 핀다 크루와 이야기 나눠보세요", "기타", "인재풀·비공고"),
+        ("[티캐스트] 광고 상품 기획 및 판매 전략 담당 채용", "MD·커머스", "MD·커머스"),
+        ("Software QA Engineer - Data Analysis and Test Operation", "개발", "QA·테스트"),
         # 실제로 틀렸던 것들 (회귀 방지)
         ("Physical Design Engineer - Backend", "개발", "반도체·하드웨어"),
         ("[HW] NoC (Network-on-Chip) Design Engineer", "개발", "반도체·하드웨어"),
@@ -106,3 +118,9 @@ def test_classify_record():
     c = classify({"title": "[핀다] 백엔드 개발자", "occupations": ["Tech"], "fields": ["핀다"],
                   "careers": ["신입"], "employments": ["정규직"]})
     assert (c.job_group, c.job_role, c.classified_by, c.entry_ok, c.min_years) == ("개발", "백엔드", "title", True, 0)
+
+
+def test_general_hiring_only_when_nothing_else_matches():
+    # 제목은 '경력사원 채용'뿐이어도 회사가 붙인 직무가 있으면 그걸 따른다
+    assert classify_role("2026년 경력사원 채용", ["백엔드 개발"], [])[:2] == ("개발", "백엔드")
+    assert classify_role("2026년 경력사원 채용", [], [])[:2] == ("기타", "여러 직무 통합 채용")
