@@ -1842,6 +1842,44 @@
   "source": "portal",
   "site": "https://recruit.cj.net",
   "company": "CJ ENM",
+  "external_id": "J20261217040701",
+  "title": "[ONECEAD] 글로벌 아티스트 매니저_경력채용",
+  "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=J20261217040701",
+  "fields": [],
+  "occupations": [
+   "아티스트 매니저"
+  ],
+  "careers": [
+   "신입"
+  ],
+  "employments": [],
+  "locations": [
+   "서울"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-12-17",
+  "due_date": "2026-12-27",
+  "korea": true,
+  "skills": null,
+  "skills_pref": null,
+  "key": "portal:https://recruit.cj.net:J20261217040701",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "기타",
+  "job_role": "여러 직무 통합 채용",
+  "classified_by": "title",
+  "entry_ok": true,
+  "min_years": 0,
+  "company_type": "대기업·중견"
+ },
+ {
+  "source": "portal",
+  "site": "https://recruit.cj.net",
+  "company": "CJ ENM",
   "external_id": "J20261217041182",
   "title": "[ONECEAD] 아티스트 기획 및 제작_경력채용",
   "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=J20261217041182",

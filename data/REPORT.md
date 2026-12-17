@@ -1,14 +1,14 @@
 # 수집 리포트 (2026-12-17)
 
-- 진행 중 공고: **2602건** (국내 2224 · 해외 378) / 회사 206곳
+- 진행 중 공고: **2603건** (국내 2225 · 해외 378) / 회사 206곳
 - 오늘 새로 뜬 공고: **1건**
 - 오늘 마감된 공고: 8건 (어제·오늘 연속으로 안 보인 공고)
 - 마감 대기: 39건 (오늘 처음 안 보임, 내일도 없으면 마감)
-- 수집 실패 사이트: 1곳
+- 수집 실패 사이트: 0곳
 
 ## 새로 뜬 공고
 
-- **코오롱베니트** [[계약직] IT 프로젝트 PMO](https://kolonbenit.career.greetinghr.com/o/248898) · 미분류 · 경력 3~10년 · 한국거래소
+- **CJ ENM** [[ONECEAD] 글로벌 아티스트 매니저_경력채용](https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=J20261217040701) · 여러 직무 통합 채용 · 신입 · 서울
 
 ## 마감된 공고
 
@@ -60,7 +60,7 @@
 | 운영·CS | 운영·CS | 173 | 35 |
 | 콘텐츠 | 콘텐츠·에디터 | 22 | 8 |
 | 기타 | 인재풀·비공고 | 80 | 28 |
-| 기타 | 여러 직무 통합 채용 | 25 | 10 |
+| 기타 | 여러 직무 통합 채용 | 26 | 11 |
 | 기타 | 기타 직무 | 3 | 1 |
 
 ## 사이트별 현황
@@ -69,7 +69,7 @@
 |---|---|---:|---:|---|
 | [쿠팡](https://boards.greenhouse.io/coupang) | greenhouse | 670 | 378 | 정상 |
 | [SK그룹](https://www.skcareers.com) | portal | 158 | 158 | 정상 |
-| [CJ그룹](https://recruit.cj.net) | portal | 113 | 113 | 정상 |
+| [CJ그룹](https://recruit.cj.net) | portal | 114 | 114 | 정상 |
 | [채널코퍼레이션](https://jobs.lever.co/zoyi) | lever | 77 | 51 | 정상 |
 | [컬리](https://kurly.career.greetinghr.com) | greeting | 72 | 72 | 정상 |
 | [크래프톤](https://boards.greenhouse.io/krafton) | greenhouse | 66 | 66 | 정상 |
@@ -89,6 +89,7 @@
 | [피플펀드](https://pfct.career.greetinghr.com) | greeting | 31 | 31 | 정상 |
 | [핀다](https://finda.career.greetinghr.com) | greeting | 28 | 28 | 정상 |
 | [마키나락스](https://makinarocks.career.greetinghr.com) | greeting | 27 | 26 | 정상 |
+| [카카오](https://careers.kakao.com) | portal | 27 | 27 | 정상 |
 | [엔키화이트햇](https://enki.career.greetinghr.com) | greeting | 26 | 26 | 정상 |
 | [KT그룹](https://recruit.kt.com) | portal | 25 | 25 | 정상 |
 | [모빌린트](https://mobilinthire.career.greetinghr.com) | greeting | 23 | 23 | 정상 |
@@ -185,4 +186,3 @@
 | [아시아나IDT](https://asianaidt.recruiter.co.kr) | portal | 0 | 0 | 정상 |
 | [야놀자](https://careers.yanolja.co) | greeting | 0 | 0 | 정상 |
 | [전북은행](https://jbbank.recruiter.co.kr) | portal | 0 | 0 | 정상 |
-| [카카오](https://careers.kakao.com) | portal | 0 | 0 | 실패: 접속 실패(ConnectTimeout) |
