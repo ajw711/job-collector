@@ -34,8 +34,11 @@ USER_AGENT = "job-collector/0.1 (+https://github.com/ajw711/job-collector)"
 UA_TOKEN = "job-collector"
 KEEP_CLOSED_DAYS = 90  # 마감 공고를 기록에 남겨 두는 기간
 CLOSE_AFTER_MISSED_DAYS = 2  # 정상 수집한 날 연속 이만큼 안 보여야 마감 처리 (일시적 누락으로 마감되지 않게)
-SKILL_FETCH_LIMIT = 150  # 기술 태그용 상세 페이지를 한 사이트에서 하루에 읽는 최대 수 (나머지는 다음 날)
-SKILL_FETCH_DELAY = 1.0
+# 기술 태그용 상세 페이지는 모든 사이트 수집이 끝난 뒤 한 줄로 천천히 읽는다.
+# (사이트별로 동시에 읽었더니 그리팅이 403으로 막아 다른 회사 목록까지 못 읽었다)
+SKILL_FETCH_LIMIT = 300  # 하루에 읽는 상세 페이지 최대 수 (나머지는 다음 날)
+SKILL_FETCH_DELAY = 1.5
+SKILL_FETCH_MAX_FAILS = 3  # 연달아 이만큼 못 읽으면 막힌 것으로 보고 오늘은 그만
 DETAIL_SKILLS = {  # 목록에 본문이 없는 수집기: 상세 페이지 주소, 상세 페이지 → 기술 태그
     "greeting": (lambda j: f"{j.site}/ko/o/{j.external_id}", greeting.skills_from_detail),
     "ninehire": (lambda j: j.url, ninehire.skills_from_detail),
@@ -195,13 +198,13 @@ def collect_one(s: dict, fetcher, st: dict, known: dict[str, dict] | None = None
 
 
 def fill_skills(jobs: list[Job], prev: dict[str, dict], fetcher, limit: int = SKILL_FETCH_LIMIT,
-                delay: float = SKILL_FETCH_DELAY) -> int:
+                delay: float = SKILL_FETCH_DELAY, max_fails: int = SKILL_FETCH_MAX_FAILS) -> int:
     """기술 태그가 없는 공고를 채운다. 읽은 상세 페이지 수를 돌려준다.
 
     지난 기록에 태그가 있으면 그대로 쓰고, 없으면 상세 페이지를 읽는다 (처음 보는 공고만, 하루 limit 건까지).
     상세 페이지를 못 읽어도 사이트를 실패로 보지 않는다. 태그는 None으로 남고 다음 날 다시 시도한다.
     """
-    fetched = 0
+    fetched = fails = 0
     for job in jobs:
         if job.skills is not None:
             continue
@@ -210,7 +213,7 @@ def fill_skills(jobs: list[Job], prev: dict[str, dict], fetcher, limit: int = SK
             job.skills, job.skills_pref = old["skills"], old.get("skills_pref") or []
             continue
         how = DETAIL_SKILLS.get(job.source)
-        if not how or fetched >= limit:
+        if not how or fetched >= limit or fails >= max_fails:
             continue
         url, parse = how
         if fetched:
@@ -218,7 +221,9 @@ def fill_skills(jobs: list[Job], prev: dict[str, dict], fetcher, limit: int = SK
         fetched += 1
         page = fetcher.get(url(job))
         if not page.ok:
+            fails += page.status != 404  # 내려간 공고는 막힌 것이 아니다
             continue
+        fails = 0
         try:
             found = parse(page.html)
         except Exception:  # 상세 페이지 구조가 달라도 수집은 계속
@@ -253,7 +258,6 @@ def main(argv: list[str] | None = None) -> int:
         st = {"source": s["source"], "company": s["company"], "site": s["site"], "ok": True, "error": "", "workspace": ""}
         try:
             jobs = collect_one(s, fetcher, st, open_by_site.get(s["site"]))
-            st["skill_pages"] = fill_skills(jobs, prev, fetcher)
         except (greeting.NotGreetingSite, ninehire.NinehireError, SourceError) as e:
             jobs, st["ok"], st["error"] = [], False, str(e)
         except Exception as e:  # 한 사이트의 예상 못 한 오류가 전체 수집을 멈추지 않게
@@ -268,13 +272,15 @@ def main(argv: list[str] | None = None) -> int:
         results = list(pool.map(run, sites))
     status = [st for st, _ in results]
     fetched = [j for _, jobs in results for j in jobs]
+    skill_pages = fill_skills(fetched, prev, fetcher)
+    print(f"skills: 상세 페이지 {skill_pages}건 읽음", file=sys.stderr)
     ok_sites = {st["site"] for st in status if st["ok"]}
 
     known = None if args.only else {s["site"] for s in sites}  # --only 때는 다른 사이트를 지우지 않는다
     state = merge(prev, fetched, ok_sites, today, known)
     write_outputs(state, prev, status, out, today, {s["site"]: s["type"] for s in sites if s.get("type")})
     (out / "status.json").write_text(
-        json.dumps({"run_date": today, "sites": status}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        json.dumps({"run_date": today, "skill_pages": skill_pages, "sites": status}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"done: {len(fetched)} jobs from {len(ok_sites)}/{len(sites)} sites", file=sys.stderr)
     return 0
 

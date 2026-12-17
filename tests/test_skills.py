@@ -95,3 +95,10 @@ def test_go_only_as_language():
 def test_common_english_words_are_not_skills():
     assert find("You react quickly in spring, bring unity, and take the helm") == []
     assert find("물류 컨테이너 하역") == []
+
+
+def test_fill_skills_stops_after_consecutive_failures():
+    jobs = [_job(str(i)) for i in range(6)]
+    f = FakeFetcher({})  # 모두 실패 (500)
+    assert fill_skills(jobs, {}, f, delay=0, max_fails=3) == 3
+    assert len(f.calls) == 3
