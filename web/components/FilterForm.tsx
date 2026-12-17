@@ -16,6 +16,8 @@ export default function FilterForm({ facets, filters }: { facets: Facets; filter
   const router = useRouter();
   const [pending, startTransition] = useTransition();
   const [group, setGroup] = useState(filters.group);
+  const [ctype, setCtype] = useState(filters.ctype);
+  const companies = ctype ? facets.companies.filter((c) => c.company_type === ctype) : facets.companies;
   const roles = facets.groups.find((g) => g.group === group)?.roles ?? [];
 
   function go(form: HTMLFormElement) {
@@ -63,6 +65,27 @@ export default function FilterForm({ facets, filters }: { facets: Facets; filter
 
       <div className="grid grid-cols-2 items-center gap-2 sm:flex sm:flex-wrap">
         <select
+          name="ctype"
+          value={ctype}
+          onChange={(e) => {
+            setCtype(e.target.value);
+            // 다른 구분의 회사가 골라져 있으면 풀어 준다
+            const company = e.currentTarget.form?.elements.namedItem("company") as HTMLSelectElement | null;
+            const picked = facets.companies.find((c) => c.company === company?.value);
+            if (company && picked && e.target.value && picked.company_type !== e.target.value) company.value = "";
+          }}
+          className={select}
+          aria-label="기업 구분"
+        >
+          <option value="">기업 구분 전체</option>
+          {facets.companyTypes.map((t) => (
+            <option key={t.company_type} value={t.company_type}>
+              {t.company_type} ({t.count})
+            </option>
+          ))}
+        </select>
+
+        <select
           name="group"
           value={group}
           onChange={(e) => {
@@ -109,7 +132,7 @@ export default function FilterForm({ facets, filters }: { facets: Facets; filter
 
         <select name="company" defaultValue={filters.company} className={`${select} sm:max-w-48`} aria-label="회사">
           <option value="">회사 전체</option>
-          {facets.companies.map((c) => (
+          {companies.map((c) => (
             <option key={c.company} value={c.company}>
               {c.company} ({c.count})
             </option>

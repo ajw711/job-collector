@@ -1,6 +1,6 @@
 import { createMcpHandler } from "mcp-handler";
 import { z } from "zod";
-import { CLOSED_VISIBLE_DAYS, daysBefore, getFacets, getFirstDay, getLatestRuns, queryJobs, type Job } from "@/lib/jobs";
+import { CLOSED_VISIBLE_DAYS, COMPANY_TYPES, daysBefore, getFacets, getFirstDay, getLatestRuns, queryJobs, type Job } from "@/lib/jobs";
 
 /**
  * 채용공고 MCP 서버 (읽기 전용, 인증 없음).
@@ -14,6 +14,7 @@ const INSTRUCTIONS = `국내 테크 회사·대기업(SK·KT·삼성·CJ·네이
 - 직무는 회사마다 다른 표기를 공통 분류(job_group / job_role)로 맞췄다. 정확한 이름은 list_filters로 확인한 뒤 search_jobs에 넘긴다.
 - 경력: entry_ok=true면 신입·인턴·경력무관 지원 가능, min_years는 요구 최소 연차(0=신입 가능, null=정보 없음).
   careers에 '(본문)'이 붙은 값은 공고 본문의 자격 요건에서 추정한 값이라 원문 확인이 필요하다.
+- 기업 구분(company_type): 대기업·중견 / IT서비스(SI, 그룹 IT 계열사) / 금융 / 테크·플랫폼(네이버·카카오·스타트업) / 외국계.
 - 기본은 국내 근무 공고만. 해외 법인 공고까지 보려면 include_overseas=true.
 - 기본은 진행 중 공고만. 채용 페이지에서 이틀 연속 안 보이면 마감으로 본다. 최근 마감까지 보려면 include_recently_closed=true.
 - 공고 본문은 없다. 자세한 내용과 지원은 url(원문)에서.`;
@@ -23,6 +24,7 @@ const LIMIT_MAX = 50;
 function compact(j: Job) {
   return {
     company: j.company,
+    company_type: j.company_type,
     title: j.title,
     url: j.url,
     job_group: j.job_group,
@@ -64,6 +66,7 @@ const handler = createMcpHandler(
           job_group: z.string().optional().describe("공통 직군 (예: 개발, 데이터·AI, 디자인, 기획·PM)"),
           job_role: z.string().optional().describe("공통 직무 (예: 백엔드, 프론트엔드, ML·AI 엔지니어)"),
           company: z.string().optional().describe("회사 이름 (정확히 일치)"),
+          company_type: z.enum(COMPANY_TYPES).optional().describe("기업 구분 (예: IT서비스(SI)는 그룹 IT 계열사만)"),
           employment: z.string().optional().describe("고용형태 (예: 정규직, 계약직, 인턴)"),
           entry_only: z.boolean().optional().describe("true면 신입·인턴·경력무관 지원 가능 공고만"),
           max_years: z.number().int().min(0).max(20).optional().describe("요구 최소 연차가 이 값 이하인 공고만 (연차 정보 없는 공고는 빠짐)"),
@@ -93,6 +96,7 @@ const handler = createMcpHandler(
             group: a.job_group,
             role: a.job_role,
             company: a.company,
+            companyType: a.company_type,
             emp: a.employment,
             entryOnly: a.entry_only,
             maxYears: a.max_years,
@@ -120,7 +124,7 @@ const handler = createMcpHandler(
       {
         title: "직무·회사 목록",
         description:
-          "search_jobs에 쓸 수 있는 공통 직군·직무, 회사, 고용형태 이름과 각각의 진행 중 공고 수를 돌려준다.",
+          "search_jobs에 쓸 수 있는 공통 직군·직무, 기업 구분, 회사, 고용형태 이름과 각각의 진행 중 공고 수를 돌려준다.",
         inputSchema: z.object({
           include_overseas: z.boolean().optional().describe("해외 근무 공고도 세기 (기본 false)"),
         }),
@@ -131,6 +135,7 @@ const handler = createMcpHandler(
           const f = await getFacets(a.include_overseas ?? false);
           return json({
             job_groups: f.groups.map((g) => ({ job_group: g.group, count: g.total, job_roles: g.roles.map((r) => ({ job_role: r.role, count: r.count })) })),
+            company_types: f.companyTypes,
             companies: f.companies,
             employments: f.employments,
           });

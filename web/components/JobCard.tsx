@@ -34,6 +34,7 @@ export default function JobCard({ job, today, newSince }: { job: Job; today: str
       >
         <div className="flex items-center gap-2 text-sm text-zinc-500">
           <span className="font-medium text-zinc-800">{job.company}</span>
+          {job.company_type && <span className="text-xs text-zinc-400">{job.company_type}</span>}
           {closed && <Badge>마감됨 {job.closed_at?.slice(5)}</Badge>}
           {isNew && <Badge tone="blue">NEW</Badge>}
           {left !== null && left >= 0 && left <= 7 && <Badge tone="red">{left === 0 ? "오늘 마감" : `D-${left}`}</Badge>}

@@ -3,6 +3,8 @@ import { supabase } from "./supabase";
 
 export const PAGE_SIZE = 40;
 export const CLOSED_VISIBLE_DAYS = 7; // 마감 뒤 이 기간 동안은 '마감' 표시로 목록 끝에 남긴다
+/** 기업 구분 (collector/company_type.py 와 같은 이름, 표시 순서) */
+export const COMPANY_TYPES = ["대기업·중견", "IT서비스(SI)", "금융", "테크·플랫폼", "외국계"] as const;
 
 export type Job = {
   key: string;
@@ -23,16 +25,18 @@ export type Job = {
   first_seen: string;
   closed_at: string | null;
   source: string;
+  company_type: string;
 };
 
 const JOB_COLUMNS =
-  "key,company,title,url,job_group,job_role,careers,employments,locations,remote,korea,entry_ok,min_years,open_date,due_date,first_seen,closed_at,source";
+  "key,company,title,url,job_group,job_role,careers,employments,locations,remote,korea,entry_ok,min_years,open_date,due_date,first_seen,closed_at,source,company_type";
 
 export type Filters = {
   q: string;
   group: string;
   role: string;
   company: string;
+  ctype: string;
   level: "" | "entry" | "le3" | "le5";
   emp: string;
   overseas: boolean;
@@ -53,6 +57,7 @@ export function parseFilters(sp: RawParams): Filters {
     group: one(sp.group),
     role: one(sp.role),
     company: one(sp.company),
+    ctype: (COMPANY_TYPES as readonly string[]).includes(one(sp.ctype)) ? one(sp.ctype) : "",
     level: level === "entry" || level === "le3" || level === "le5" ? level : "",
     emp: one(sp.emp),
     overseas: one(sp.overseas) === "1",
@@ -70,6 +75,7 @@ export function toQuery(f: Filters, patch: Partial<Filters> = {}): string {
   if (m.group) p.set("group", m.group);
   if (m.role) p.set("role", m.role);
   if (m.company) p.set("company", m.company);
+  if (m.ctype) p.set("ctype", m.ctype);
   if (m.level) p.set("level", m.level);
   if (m.emp) p.set("emp", m.emp);
   if (m.overseas) p.set("overseas", "1");
@@ -86,6 +92,7 @@ export type JobQuery = {
   group?: string;
   role?: string;
   company?: string;
+  companyType?: string;
   emp?: string;
   entryOnly?: boolean;
   maxYears?: number; // 요구 최소 연차가 이 값 이하 (신입 가능 = 0)
@@ -108,6 +115,7 @@ export async function queryJobs(o: JobQuery): Promise<{ jobs: Job[]; total: numb
   if (o.group) q = q.eq("job_group", o.group);
   if (o.role) q = q.eq("job_role", o.role);
   if (o.company) q = q.eq("company", o.company);
+  if (o.companyType) q = q.eq("company_type", o.companyType);
   if (o.emp) q = q.contains("employments", [o.emp]);
   // 신입 가능 공고는 min_years = 0 으로 저장돼 있다
   if (o.entryOnly) q = q.eq("entry_ok", true);
@@ -137,6 +145,7 @@ export function getJobs(f: Filters, today: string) {
     group: f.group,
     role: f.role,
     company: f.company,
+    companyType: f.ctype,
     emp: f.emp,
     entryOnly: f.level === "entry",
     maxYears: f.level === "le3" ? 3 : f.level === "le5" ? 5 : undefined,
@@ -150,7 +159,8 @@ export function getJobs(f: Filters, today: string) {
 
 export type Facets = {
   groups: { group: string; total: number; roles: { role: string; count: number }[] }[];
-  companies: { company: string; count: number }[];
+  companies: { company: string; count: number; company_type: string }[];
+  companyTypes: { company_type: string; count: number }[];
   employments: string[];
 };
 
@@ -160,9 +170,9 @@ export async function getFacets(overseas: boolean): Promise<Facets> {
   cacheLife("hours");
   cacheTag("jobs");
 
-  const rows: { job_group: string; job_role: string; company: string; employments: string[] }[] = [];
+  const rows: { job_group: string; job_role: string; company: string; company_type: string; employments: string[] }[] = [];
   for (let from = 0; ; from += 1000) {
-    let q = supabase.from("open_jobs").select("job_group,job_role,company,employments").order("key");
+    let q = supabase.from("open_jobs").select("job_group,job_role,company,company_type,employments").order("key");
     if (!overseas) q = q.eq("korea", true);
     const { data, error } = await q.range(from, from + 999);
     if (error) throw new Error(`필터 목록을 불러오지 못했습니다: ${error.message}`);
@@ -172,12 +182,16 @@ export async function getFacets(overseas: boolean): Promise<Facets> {
 
   const groups = new Map<string, Map<string, number>>();
   const companies = new Map<string, number>();
+  const companyType = new Map<string, string>();
+  const types = new Map<string, number>();
   const emps = new Map<string, number>();
   for (const r of rows) {
     const g = groups.get(r.job_group) ?? new Map<string, number>();
     g.set(r.job_role, (g.get(r.job_role) ?? 0) + 1);
     groups.set(r.job_group, g);
     companies.set(r.company, (companies.get(r.company) ?? 0) + 1);
+    companyType.set(r.company, r.company_type);
+    if (r.company_type) types.set(r.company_type, (types.get(r.company_type) ?? 0) + 1);
     for (const e of r.employments ?? []) emps.set(e, (emps.get(e) ?? 0) + 1);
   }
   const last = (g: string) => (g === "기타" || g === "미분류" ? 1 : 0);
@@ -190,8 +204,9 @@ export async function getFacets(overseas: boolean): Promise<Facets> {
       }))
       .sort((a, b) => last(a.group) - last(b.group) || b.total - a.total),
     companies: [...companies.entries()]
-      .map(([company, count]) => ({ company, count }))
+      .map(([company, count]) => ({ company, count, company_type: companyType.get(company) ?? "" }))
       .sort((a, b) => a.company.localeCompare(b.company, "ko")),
+    companyTypes: COMPANY_TYPES.filter((t) => types.has(t)).map((t) => ({ company_type: t, count: types.get(t) ?? 0 })),
     employments: [...emps.entries()].filter(([, n]) => n >= 3).sort((a, b) => b[1] - a[1]).map(([e]) => e),
   };
 }
