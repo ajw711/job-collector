@@ -26,6 +26,7 @@ from urllib import robotparser
 from urllib.parse import urljoin, urlparse
 
 import requests
+import urllib3
 import yaml
 from bs4 import BeautifulSoup
 
@@ -253,7 +254,8 @@ class Fetcher:
             if "html" in ctype or "json" in ctype or "xml" in ctype or ctype.startswith("text/") or not ctype:
                 page.html = r.raw.read(max_bytes, decode_content=True).decode(r.encoding or "utf-8", "replace")
             r.close()
-        except requests.RequestException as e:
+        except (requests.RequestException, urllib3.exceptions.HTTPError, OSError) as e:
+            # 본문을 읽는 도중 끊기면 requests가 아니라 urllib3 예외가 난다
             page.error = type(e).__name__
         return page
 
@@ -271,7 +273,8 @@ class Fetcher:
             page.final_url = r.url
             page.html = r.raw.read(max_bytes, decode_content=True).decode(r.encoding or "utf-8", "replace")
             r.close()
-        except requests.RequestException as e:
+        except (requests.RequestException, urllib3.exceptions.HTTPError, OSError) as e:
+            # 본문을 읽는 도중 끊기면 requests가 아니라 urllib3 예외가 난다
             page.error = type(e).__name__
         return page
 

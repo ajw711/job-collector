@@ -110,3 +110,27 @@ def test_robots_longest_match_wins():
     _longest_match_first(rp)
     assert not rp.can_fetch("bot", "https://recruit.hd.com/hdcareerAdministrator/x")
     assert rp.can_fetch("bot", "https://recruit.hd.com/kr")
+
+
+def test_fetcher_turns_body_read_timeout_into_error():
+    """본문을 읽다 끊기는 urllib3 예외도 page.error로 바꿔야 한다 (전체 수집이 멈췄던 버그)."""
+    import urllib3
+    from survey.detect_ats import Fetcher
+
+    class Raw:
+        def read(self, *a, **k):
+            raise urllib3.exceptions.ReadTimeoutError(None, None, "Read timed out.")
+
+    class Resp:
+        status_code, url, encoding, headers, raw = 200, "https://x.test/a", "utf-8", {"content-type": "application/json"}, Raw()
+        def close(self): pass
+
+    class Session:
+        def get(self, *a, **k): return Resp()
+        def post(self, *a, **k): return Resp()
+
+    f = Fetcher("ua", "ua")
+    f.session = Session()
+    f._robots["https://x.test"] = None
+    assert f.post("https://x.test/a").error == "ReadTimeoutError"
+    assert f.get("https://x.test/a").error == "ReadTimeoutError"

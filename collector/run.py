@@ -199,6 +199,8 @@ def main(argv: list[str] | None = None) -> int:
             jobs = collect_one(s, fetcher, st, open_by_site.get(s["site"]))
         except (greeting.NotGreetingSite, ninehire.NinehireError, SourceError) as e:
             jobs, st["ok"], st["error"] = [], False, str(e)
+        except Exception as e:  # 한 사이트의 예상 못 한 오류가 전체 수집을 멈추지 않게
+            jobs, st["ok"], st["error"] = [], False, f"{type(e).__name__}: {e}"[:200]
         st["count"] = len(jobs)
         st["korea_count"] = sum(j.korea for j in jobs)
         print(f"{'ok' if st['ok'] else 'FAIL':>4} {st['count']:>4}  {s['source']:<10} {s['company']}  {st['error']}",
