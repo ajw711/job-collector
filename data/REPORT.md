@@ -1,17 +1,14 @@
 # 수집 리포트 (2026-12-17)
 
 - 진행 중 공고: **2571건** (국내 2194 · 해외 377) / 회사 206곳
-- 오늘 새로 뜬 공고: **4건**
+- 오늘 새로 뜬 공고: **0건**
 - 오늘 마감된 공고: 8건 (어제·오늘 연속으로 안 보인 공고)
 - 마감 대기: 20건 (오늘 처음 안 보임, 내일도 없으면 마감)
 - 수집 실패 사이트: 0곳
 
 ## 새로 뜬 공고
 
-- **CJ제일제당** [[CJ제일제당] Consumer Insight 경력 채용](https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=J20260831039552) · 마케팅 · 경력 · 서울
-- **GS리테일** [[GS리테일] AX추진부문 AI-CoE팀 AI/ML Ops Foundation 담당 경력사원 채용](https://gsretail.recruiter.co.kr/career/jobs/137687) · ML·AI 엔지니어 · 경력 · 
-- **HD건설기계** [[HD건설기계] 기술직 기간제 사원 채용 (보령시험장)](https://hd.recruiter.co.kr/career/jobs/132948) · 생산·품질·안전 · 신입 · 
-- **여기어때컴퍼니** [Brand Marketer](https://gccompany.career.greetinghr.com/o/246116) · 마케팅 · 경력 7~12년 · 서울
+- 없음
 
 ## 마감된 공고
 
