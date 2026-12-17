@@ -58755,43 +58755,6 @@
   "source": "greenhouse",
   "site": "https://boards.greenhouse.io/coupang",
   "company": "쿠팡",
-  "external_id": "8440128",
-  "title": "Principal, Program Management (Logistics Operation Center)",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8440128",
-  "fields": [
-   "Coupang Logistics Services (CLS)"
-  ],
-  "occupations": [],
-  "careers": [
-   "경력 8년+ (본문)"
-  ],
-  "employments": [],
-  "locations": [
-   "Taipei, Taiwan",
-   "Taipei"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-12-07",
-  "due_date": "",
-  "korea": false,
-  "key": "greenhouse:https://boards.greenhouse.io/coupang:8440128",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-17",
-  "closed_at": "",
-  "missed_days": 0,
-  "last_missed": "",
-  "job_group": "기획·PM",
-  "job_role": "PM·PO",
-  "classified_by": "title",
-  "entry_ok": false,
-  "min_years": 8,
-  "company_type": "테크·플랫폼"
- },
- {
-  "source": "greenhouse",
-  "site": "https://boards.greenhouse.io/coupang",
-  "company": "쿠팡",
   "external_id": "8040821",
   "title": "Principal, Program Management (Logistics Operation Center)",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8040821",
@@ -58813,6 +58776,43 @@
   "due_date": "",
   "korea": false,
   "key": "greenhouse:https://boards.greenhouse.io/coupang:8040821",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "기획·PM",
+  "job_role": "PM·PO",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 8,
+  "company_type": "테크·플랫폼"
+ },
+ {
+  "source": "greenhouse",
+  "site": "https://boards.greenhouse.io/coupang",
+  "company": "쿠팡",
+  "external_id": "8440128",
+  "title": "Principal, Program Management (Logistics Operation Center)",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8440128",
+  "fields": [
+   "Coupang Logistics Services (CLS)"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 8년+ (본문)"
+  ],
+  "employments": [],
+  "locations": [
+   "Taipei, Taiwan",
+   "Taipei"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-12-07",
+  "due_date": "",
+  "korea": false,
+  "key": "greenhouse:https://boards.greenhouse.io/coupang:8440128",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-17",
   "closed_at": "",
@@ -59513,8 +59513,8 @@
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-17",
   "closed_at": "",
-  "missed_days": 0,
-  "last_missed": "",
+  "missed_days": 1,
+  "last_missed": "2026-12-17",
   "job_group": "생산·현장",
   "job_role": "생산·품질·안전",
   "classified_by": "title",
@@ -60142,6 +60142,41 @@
   "source": "greenhouse",
   "site": "https://boards.greenhouse.io/coupang",
   "company": "쿠팡",
+  "external_id": "7944593",
+  "title": "Senior Business Analyst",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=7944593",
+  "fields": [
+   "CP One Japan (Rocket Now)"
+  ],
+  "occupations": [],
+  "careers": [],
+  "employments": [],
+  "locations": [
+   "Tokyo, Japan",
+   "Tokyo"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-05-19",
+  "due_date": "",
+  "korea": false,
+  "key": "greenhouse:https://boards.greenhouse.io/coupang:7944593",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "영업·사업",
+  "job_role": "사업개발·전략",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": null,
+  "company_type": "테크·플랫폼"
+ },
+ {
+  "source": "greenhouse",
+  "site": "https://boards.greenhouse.io/coupang",
+  "company": "쿠팡",
   "external_id": "8455828",
   "title": "Senior Business Analyst",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8455828",
@@ -60173,41 +60208,6 @@
   "classified_by": "title",
   "entry_ok": false,
   "min_years": 5,
-  "company_type": "테크·플랫폼"
- },
- {
-  "source": "greenhouse",
-  "site": "https://boards.greenhouse.io/coupang",
-  "company": "쿠팡",
-  "external_id": "7944593",
-  "title": "Senior Business Analyst",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=7944593",
-  "fields": [
-   "CP One Japan (Rocket Now)"
-  ],
-  "occupations": [],
-  "careers": [],
-  "employments": [],
-  "locations": [
-   "Tokyo, Japan",
-   "Tokyo"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-05-19",
-  "due_date": "",
-  "korea": false,
-  "key": "greenhouse:https://boards.greenhouse.io/coupang:7944593",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-17",
-  "closed_at": "",
-  "missed_days": 0,
-  "last_missed": "",
-  "job_group": "영업·사업",
-  "job_role": "사업개발·전략",
-  "classified_by": "title",
-  "entry_ok": false,
-  "min_years": null,
   "company_type": "테크·플랫폼"
  },
  {
@@ -61743,43 +61743,6 @@
   "source": "greenhouse",
   "site": "https://boards.greenhouse.io/coupang",
   "company": "쿠팡",
-  "external_id": "8375920",
-  "title": "Senior Principal/Director, Public Relations - Coupang Play",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8375920",
-  "fields": [
-   "zz-Evergreen Requisition"
-  ],
-  "occupations": [],
-  "careers": [
-   "경력 10년+ (본문)"
-  ],
-  "employments": [],
-  "locations": [
-   "Seoul, South Korea",
-   "Seoul"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-11-10",
-  "due_date": "",
-  "korea": true,
-  "key": "greenhouse:https://boards.greenhouse.io/coupang:8375920",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-17",
-  "closed_at": "",
-  "missed_days": 0,
-  "last_missed": "",
-  "job_group": "마케팅",
-  "job_role": "마케팅",
-  "classified_by": "title",
-  "entry_ok": false,
-  "min_years": 10,
-  "company_type": "테크·플랫폼"
- },
- {
-  "source": "greenhouse",
-  "site": "https://boards.greenhouse.io/coupang",
-  "company": "쿠팡",
   "external_id": "8344979",
   "title": "Senior Principal/Director, Public Relations - Coupang Play",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8344979",
@@ -61801,6 +61764,43 @@
   "due_date": "",
   "korea": true,
   "key": "greenhouse:https://boards.greenhouse.io/coupang:8344979",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "마케팅",
+  "job_role": "마케팅",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 10,
+  "company_type": "테크·플랫폼"
+ },
+ {
+  "source": "greenhouse",
+  "site": "https://boards.greenhouse.io/coupang",
+  "company": "쿠팡",
+  "external_id": "8375920",
+  "title": "Senior Principal/Director, Public Relations - Coupang Play",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8375920",
+  "fields": [
+   "zz-Evergreen Requisition"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 10년+ (본문)"
+  ],
+  "employments": [],
+  "locations": [
+   "Seoul, South Korea",
+   "Seoul"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-10",
+  "due_date": "",
+  "korea": true,
+  "key": "greenhouse:https://boards.greenhouse.io/coupang:8375920",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-17",
   "closed_at": "",
@@ -62105,43 +62105,6 @@
   "source": "greenhouse",
   "site": "https://boards.greenhouse.io/coupang",
   "company": "쿠팡",
-  "external_id": "8455793",
-  "title": "Senior Product Manager (Fraud Detection)",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8455793",
-  "fields": [
-   "eCommerce Product"
-  ],
-  "occupations": [],
-  "careers": [
-   "경력 6년+ (본문)"
-  ],
-  "employments": [],
-  "locations": [
-   "Taipei, Taiwan",
-   "Taipei"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-12-10",
-  "due_date": "",
-  "korea": false,
-  "key": "greenhouse:https://boards.greenhouse.io/coupang:8455793",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-17",
-  "closed_at": "",
-  "missed_days": 0,
-  "last_missed": "",
-  "job_group": "기획·PM",
-  "job_role": "PM·PO",
-  "classified_by": "title",
-  "entry_ok": false,
-  "min_years": 6,
-  "company_type": "테크·플랫폼"
- },
- {
-  "source": "greenhouse",
-  "site": "https://boards.greenhouse.io/coupang",
-  "company": "쿠팡",
   "external_id": "8455803",
   "title": "Senior Product Manager (Fraud Detection)",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8455803",
@@ -62163,6 +62126,43 @@
   "due_date": "",
   "korea": false,
   "key": "greenhouse:https://boards.greenhouse.io/coupang:8455803",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "기획·PM",
+  "job_role": "PM·PO",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 6,
+  "company_type": "테크·플랫폼"
+ },
+ {
+  "source": "greenhouse",
+  "site": "https://boards.greenhouse.io/coupang",
+  "company": "쿠팡",
+  "external_id": "8455793",
+  "title": "Senior Product Manager (Fraud Detection)",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8455793",
+  "fields": [
+   "eCommerce Product"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 6년+ (본문)"
+  ],
+  "employments": [],
+  "locations": [
+   "Taipei, Taiwan",
+   "Taipei"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-12-10",
+  "due_date": "",
+  "korea": false,
+  "key": "greenhouse:https://boards.greenhouse.io/coupang:8455793",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-17",
   "closed_at": "",
@@ -63278,6 +63278,41 @@
   "source": "greenhouse",
   "site": "https://boards.greenhouse.io/coupang",
   "company": "쿠팡",
+  "external_id": "8048155",
+  "title": "Senior Staff Data Scientist",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8048155",
+  "fields": [
+   "Eats Tech"
+  ],
+  "occupations": [],
+  "careers": [],
+  "employments": [],
+  "locations": [
+   "Seoul, South Korea",
+   "Seoul"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-08-11",
+  "due_date": "",
+  "korea": true,
+  "key": "greenhouse:https://boards.greenhouse.io/coupang:8048155",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "데이터·AI",
+  "job_role": "데이터 분석·사이언스",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": null,
+  "company_type": "테크·플랫폼"
+ },
+ {
+  "source": "greenhouse",
+  "site": "https://boards.greenhouse.io/coupang",
+  "company": "쿠팡",
   "external_id": "8239021",
   "title": "Senior Staff Data Scientist",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8239021",
@@ -63309,41 +63344,6 @@
   "classified_by": "title",
   "entry_ok": false,
   "min_years": 10,
-  "company_type": "테크·플랫폼"
- },
- {
-  "source": "greenhouse",
-  "site": "https://boards.greenhouse.io/coupang",
-  "company": "쿠팡",
-  "external_id": "8048155",
-  "title": "Senior Staff Data Scientist",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8048155",
-  "fields": [
-   "Eats Tech"
-  ],
-  "occupations": [],
-  "careers": [],
-  "employments": [],
-  "locations": [
-   "Seoul, South Korea",
-   "Seoul"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-08-11",
-  "due_date": "",
-  "korea": true,
-  "key": "greenhouse:https://boards.greenhouse.io/coupang:8048155",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-17",
-  "closed_at": "",
-  "missed_days": 0,
-  "last_missed": "",
-  "job_group": "데이터·AI",
-  "job_role": "데이터 분석·사이언스",
-  "classified_by": "title",
-  "entry_ok": false,
-  "min_years": null,
   "company_type": "테크·플랫폼"
  },
  {
@@ -65218,6 +65218,43 @@
   "source": "greenhouse",
   "site": "https://boards.greenhouse.io/coupang",
   "company": "쿠팡",
+  "external_id": "8444589",
+  "title": "Sr. Staff Software Engineer",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8444589",
+  "fields": [
+   "zz-Evergreen Requisition"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 12년+ (본문)"
+  ],
+  "employments": [],
+  "locations": [
+   "Seattle, USA",
+   "Seattle"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-12-04",
+  "due_date": "",
+  "korea": false,
+  "key": "greenhouse:https://boards.greenhouse.io/coupang:8444589",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "개발",
+  "job_role": "소프트웨어·R&D 일반",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 12,
+  "company_type": "테크·플랫폼"
+ },
+ {
+  "source": "greenhouse",
+  "site": "https://boards.greenhouse.io/coupang",
+  "company": "쿠팡",
   "external_id": "8070738",
   "title": "Sr. Staff Software Engineer",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8070738",
@@ -65276,43 +65313,6 @@
   "due_date": "",
   "korea": false,
   "key": "greenhouse:https://boards.greenhouse.io/coupang:8445746",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-17",
-  "closed_at": "",
-  "missed_days": 0,
-  "last_missed": "",
-  "job_group": "개발",
-  "job_role": "소프트웨어·R&D 일반",
-  "classified_by": "title",
-  "entry_ok": false,
-  "min_years": 12,
-  "company_type": "테크·플랫폼"
- },
- {
-  "source": "greenhouse",
-  "site": "https://boards.greenhouse.io/coupang",
-  "company": "쿠팡",
-  "external_id": "8444589",
-  "title": "Sr. Staff Software Engineer",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8444589",
-  "fields": [
-   "zz-Evergreen Requisition"
-  ],
-  "occupations": [],
-  "careers": [
-   "경력 12년+ (본문)"
-  ],
-  "employments": [],
-  "locations": [
-   "Seattle, USA",
-   "Seattle"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-12-04",
-  "due_date": "",
-  "korea": false,
-  "key": "greenhouse:https://boards.greenhouse.io/coupang:8444589",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-17",
   "closed_at": "",
@@ -65512,43 +65512,6 @@
   "source": "greenhouse",
   "site": "https://boards.greenhouse.io/coupang",
   "company": "쿠팡",
-  "external_id": "8236155",
-  "title": "Staff Back-end Engineer (Rocket Pay)",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8236155",
-  "fields": [
-   "Supernova"
-  ],
-  "occupations": [],
-  "careers": [
-   "경력 10년+ (본문)"
-  ],
-  "employments": [],
-  "locations": [
-   "Seoul, South Korea",
-   "Seoul"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-09-28",
-  "due_date": "",
-  "korea": true,
-  "key": "greenhouse:https://boards.greenhouse.io/coupang:8236155",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-17",
-  "closed_at": "",
-  "missed_days": 0,
-  "last_missed": "",
-  "job_group": "개발",
-  "job_role": "백엔드",
-  "classified_by": "title",
-  "entry_ok": false,
-  "min_years": 10,
-  "company_type": "테크·플랫폼"
- },
- {
-  "source": "greenhouse",
-  "site": "https://boards.greenhouse.io/coupang",
-  "company": "쿠팡",
   "external_id": "8345259",
   "title": "Staff Back-end Engineer (Rocket Pay)",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8345259",
@@ -65580,6 +65543,43 @@
   "classified_by": "title",
   "entry_ok": false,
   "min_years": 8,
+  "company_type": "테크·플랫폼"
+ },
+ {
+  "source": "greenhouse",
+  "site": "https://boards.greenhouse.io/coupang",
+  "company": "쿠팡",
+  "external_id": "8236155",
+  "title": "Staff Back-end Engineer (Rocket Pay)",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8236155",
+  "fields": [
+   "Supernova"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 10년+ (본문)"
+  ],
+  "employments": [],
+  "locations": [
+   "Seoul, South Korea",
+   "Seoul"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-09-28",
+  "due_date": "",
+  "korea": true,
+  "key": "greenhouse:https://boards.greenhouse.io/coupang:8236155",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "개발",
+  "job_role": "백엔드",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 10,
   "company_type": "테크·플랫폼"
  },
  {
@@ -67889,42 +67889,6 @@
   "source": "greenhouse",
   "site": "https://boards.greenhouse.io/coupang",
   "company": "쿠팡",
-  "external_id": "8458480",
-  "title": "Staff Security Software Engineer",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8458480",
-  "fields": [
-   "Global Security"
-  ],
-  "occupations": [],
-  "careers": [
-   "경력 8년+ (본문)"
-  ],
-  "employments": [],
-  "locations": [
-   "Bengaluru"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-12-16",
-  "due_date": "",
-  "korea": false,
-  "key": "greenhouse:https://boards.greenhouse.io/coupang:8458480",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-17",
-  "closed_at": "",
-  "missed_days": 0,
-  "last_missed": "",
-  "job_group": "개발",
-  "job_role": "보안",
-  "classified_by": "title",
-  "entry_ok": false,
-  "min_years": 8,
-  "company_type": "테크·플랫폼"
- },
- {
-  "source": "greenhouse",
-  "site": "https://boards.greenhouse.io/coupang",
-  "company": "쿠팡",
   "external_id": "8417787",
   "title": "Staff Security Software Engineer",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8417787",
@@ -67955,6 +67919,42 @@
   "classified_by": "title",
   "entry_ok": false,
   "min_years": 6,
+  "company_type": "테크·플랫폼"
+ },
+ {
+  "source": "greenhouse",
+  "site": "https://boards.greenhouse.io/coupang",
+  "company": "쿠팡",
+  "external_id": "8458480",
+  "title": "Staff Security Software Engineer",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8458480",
+  "fields": [
+   "Global Security"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 8년+ (본문)"
+  ],
+  "employments": [],
+  "locations": [
+   "Bengaluru"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-12-16",
+  "due_date": "",
+  "korea": false,
+  "key": "greenhouse:https://boards.greenhouse.io/coupang:8458480",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "개발",
+  "job_role": "보안",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 8,
   "company_type": "테크·플랫폼"
  },
  {
@@ -68255,43 +68255,6 @@
   "source": "greenhouse",
   "site": "https://boards.greenhouse.io/coupang",
   "company": "쿠팡",
-  "external_id": "8354810",
-  "title": "Staff, Data Analyst (Analytics Team) - Coupang Play",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8354810",
-  "fields": [
-   "zz-Evergreen Requisition"
-  ],
-  "occupations": [],
-  "careers": [
-   "경력 5년+ (본문)"
-  ],
-  "employments": [],
-  "locations": [
-   "Singapore, Singapore",
-   "Singapore"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-11-05",
-  "due_date": "",
-  "korea": false,
-  "key": "greenhouse:https://boards.greenhouse.io/coupang:8354810",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-17",
-  "closed_at": "",
-  "missed_days": 0,
-  "last_missed": "",
-  "job_group": "데이터·AI",
-  "job_role": "데이터 분석·사이언스",
-  "classified_by": "title",
-  "entry_ok": false,
-  "min_years": 5,
-  "company_type": "테크·플랫폼"
- },
- {
-  "source": "greenhouse",
-  "site": "https://boards.greenhouse.io/coupang",
-  "company": "쿠팡",
   "external_id": "8354858",
   "title": "Staff, Data Analyst (Analytics Team) - Coupang Play",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8354858",
@@ -68313,6 +68276,43 @@
   "due_date": "",
   "korea": true,
   "key": "greenhouse:https://boards.greenhouse.io/coupang:8354858",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "데이터·AI",
+  "job_role": "데이터 분석·사이언스",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 5,
+  "company_type": "테크·플랫폼"
+ },
+ {
+  "source": "greenhouse",
+  "site": "https://boards.greenhouse.io/coupang",
+  "company": "쿠팡",
+  "external_id": "8354810",
+  "title": "Staff, Data Analyst (Analytics Team) - Coupang Play",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8354810",
+  "fields": [
+   "zz-Evergreen Requisition"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 5년+ (본문)"
+  ],
+  "employments": [],
+  "locations": [
+   "Singapore, Singapore",
+   "Singapore"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-11-05",
+  "due_date": "",
+  "korea": false,
+  "key": "greenhouse:https://boards.greenhouse.io/coupang:8354810",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-17",
   "closed_at": "",
@@ -69170,43 +69170,6 @@
   "source": "greenhouse",
   "site": "https://boards.greenhouse.io/coupang",
   "company": "쿠팡",
-  "external_id": "8260912",
-  "title": "[CLS]RNS Specialist (RNS Supply and Equipment)",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8260912",
-  "fields": [
-   "Logistics (CLS)"
-  ],
-  "occupations": [],
-  "careers": [
-   "경력 4년+ (본문)"
-  ],
-  "employments": [],
-  "locations": [
-   "Taipei, Taiwan",
-   "Taipei"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-10-15",
-  "due_date": "",
-  "korea": false,
-  "key": "greenhouse:https://boards.greenhouse.io/coupang:8260912",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-17",
-  "closed_at": "",
-  "missed_days": 0,
-  "last_missed": "",
-  "job_group": "생산·현장",
-  "job_role": "생산·품질·안전",
-  "classified_by": "field",
-  "entry_ok": false,
-  "min_years": 4,
-  "company_type": "테크·플랫폼"
- },
- {
-  "source": "greenhouse",
-  "site": "https://boards.greenhouse.io/coupang",
-  "company": "쿠팡",
   "external_id": "8348658",
   "title": "[CLS]RNS Specialist (RNS Supply and Equipment)",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8348658",
@@ -69264,6 +69227,43 @@
   "due_date": "",
   "korea": false,
   "key": "greenhouse:https://boards.greenhouse.io/coupang:8348656",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "생산·현장",
+  "job_role": "생산·품질·안전",
+  "classified_by": "field",
+  "entry_ok": false,
+  "min_years": 4,
+  "company_type": "테크·플랫폼"
+ },
+ {
+  "source": "greenhouse",
+  "site": "https://boards.greenhouse.io/coupang",
+  "company": "쿠팡",
+  "external_id": "8260912",
+  "title": "[CLS]RNS Specialist (RNS Supply and Equipment)",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8260912",
+  "fields": [
+   "Logistics (CLS)"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 4년+ (본문)"
+  ],
+  "employments": [],
+  "locations": [
+   "Taipei, Taiwan",
+   "Taipei"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-10-15",
+  "due_date": "",
+  "korea": false,
+  "key": "greenhouse:https://boards.greenhouse.io/coupang:8260912",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-17",
   "closed_at": "",
@@ -70493,43 +70493,6 @@
   "source": "greenhouse",
   "site": "https://boards.greenhouse.io/coupang",
   "company": "쿠팡",
-  "external_id": "8176507",
-  "title": "[RFC] Principal, Financial Planning & Analysis",
-  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8176507",
-  "fields": [
-   "RFC Finance"
-  ],
-  "occupations": [],
-  "careers": [
-   "경력 6년+ (본문)"
-  ],
-  "employments": [],
-  "locations": [
-   "Taoyuan, Taiwan",
-   "Taoyuan"
-  ],
-  "remote": false,
-  "division": "",
-  "open_date": "2026-10-25",
-  "due_date": "",
-  "korea": false,
-  "key": "greenhouse:https://boards.greenhouse.io/coupang:8176507",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-17",
-  "closed_at": "",
-  "missed_days": 0,
-  "last_missed": "",
-  "job_group": "경영지원",
-  "job_role": "재무·회계·법무",
-  "classified_by": "title",
-  "entry_ok": false,
-  "min_years": 6,
-  "company_type": "테크·플랫폼"
- },
- {
-  "source": "greenhouse",
-  "site": "https://boards.greenhouse.io/coupang",
-  "company": "쿠팡",
   "external_id": "8222251",
   "title": "[RFC] Principal, Financial Planning & Analysis",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8222251",
@@ -70561,6 +70524,43 @@
   "classified_by": "title",
   "entry_ok": false,
   "min_years": 7,
+  "company_type": "테크·플랫폼"
+ },
+ {
+  "source": "greenhouse",
+  "site": "https://boards.greenhouse.io/coupang",
+  "company": "쿠팡",
+  "external_id": "8176507",
+  "title": "[RFC] Principal, Financial Planning & Analysis",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8176507",
+  "fields": [
+   "RFC Finance"
+  ],
+  "occupations": [],
+  "careers": [
+   "경력 6년+ (본문)"
+  ],
+  "employments": [],
+  "locations": [
+   "Taoyuan, Taiwan",
+   "Taoyuan"
+  ],
+  "remote": false,
+  "division": "",
+  "open_date": "2026-10-25",
+  "due_date": "",
+  "korea": false,
+  "key": "greenhouse:https://boards.greenhouse.io/coupang:8176507",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
+  "closed_at": "",
+  "missed_days": 0,
+  "last_missed": "",
+  "job_group": "경영지원",
+  "job_role": "재무·회계·법무",
+  "classified_by": "title",
+  "entry_ok": false,
+  "min_years": 6,
   "company_type": "테크·플랫폼"
  },
  {

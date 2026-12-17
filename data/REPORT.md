@@ -3,8 +3,8 @@
 - 진행 중 공고: **2571건** (국내 2194 · 해외 377) / 회사 206곳
 - 오늘 새로 뜬 공고: **0건**
 - 오늘 마감된 공고: 8건 (어제·오늘 연속으로 안 보인 공고)
-- 마감 대기: 20건 (오늘 처음 안 보임, 내일도 없으면 마감)
-- 수집 실패 사이트: 0곳
+- 마감 대기: 21건 (오늘 처음 안 보임, 내일도 없으면 마감)
+- 수집 실패 사이트: 2곳
 
 ## 새로 뜬 공고
 
@@ -63,10 +63,9 @@
 
 | 회사 | 출처 | 공고 수 | 국내 | 상태 |
 |---|---|---:|---:|---|
-| [쿠팡](https://boards.greenhouse.io/coupang) | greenhouse | 667 | 372 | 정상 |
+| [쿠팡](https://boards.greenhouse.io/coupang) | greenhouse | 666 | 372 | 정상 |
 | [SK그룹](https://www.skcareers.com) | portal | 154 | 154 | 정상 |
 | [CJ그룹](https://recruit.cj.net) | portal | 108 | 108 | 정상 |
-| [채널코퍼레이션](https://jobs.lever.co/zoyi) | lever | 77 | 51 | 정상 |
 | [컬리](https://kurly.career.greetinghr.com) | greeting | 72 | 72 | 정상 |
 | [크래프톤](https://boards.greenhouse.io/krafton) | greenhouse | 67 | 67 | 정상 |
 | [딥엑스](https://deepx.career.greetinghr.com) | greeting | 64 | 62 | 정상 |
@@ -85,7 +84,6 @@
 | [피플펀드](https://pfct.career.greetinghr.com) | greeting | 31 | 31 | 정상 |
 | [핀다](https://finda.career.greetinghr.com) | greeting | 29 | 29 | 정상 |
 | [마키나락스](https://makinarocks.career.greetinghr.com) | greeting | 27 | 26 | 정상 |
-| [카카오](https://careers.kakao.com) | portal | 27 | 27 | 정상 |
 | [엔키화이트햇](https://enki.career.greetinghr.com) | greeting | 26 | 26 | 정상 |
 | [KT그룹](https://recruit.kt.com) | portal | 24 | 24 | 정상 |
 | [여기어때컴퍼니](https://gccompany.career.greetinghr.com) | greeting | 24 | 24 | 정상 |
@@ -182,3 +180,5 @@
 | [아시아나IDT](https://asianaidt.recruiter.co.kr) | portal | 0 | 0 | 정상 |
 | [야놀자](https://careers.yanolja.co) | greeting | 0 | 0 | 정상 |
 | [전북은행](https://jbbank.recruiter.co.kr) | portal | 0 | 0 | 정상 |
+| [채널코퍼레이션](https://jobs.lever.co/zoyi) | lever | 0 | 0 | 실패: 접속 실패(ReadTimeout) |
+| [카카오](https://careers.kakao.com) | portal | 0 | 0 | 실패: 접속 실패(ConnectTimeout) |

@@ -578,7 +578,7 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 667,
+   "count": 666,
    "korea_count": 372
   },
   {
@@ -765,11 +765,11 @@
    "source": "lever",
    "company": "채널코퍼레이션",
    "site": "https://jobs.lever.co/zoyi",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "접속 실패(ReadTimeout)",
    "workspace": "",
-   "count": 77,
-   "korea_count": 51
+   "count": 0,
+   "korea_count": 0
   },
   {
    "source": "lever",
@@ -835,11 +835,11 @@
    "source": "portal",
    "company": "카카오",
    "site": "https://careers.kakao.com",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "접속 실패(ConnectTimeout)",
    "workspace": "",
-   "count": 27,
-   "korea_count": 27
+   "count": 0,
+   "korea_count": 0
   },
   {
    "source": "portal",
