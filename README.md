@@ -186,3 +186,18 @@ python -m survey.detect_ats               # 전체
 2. ~~Supabase(Postgres) 저장소~~ (코드 완료, 프로젝트 생성·시크릿 등록 필요)
 3. ~~Vercel 웹사이트~~ (완료: https://job-collector-three.vercel.app)
 4. ~~Claude용 MCP 엔드포인트~~ (완료: `https://job-collector-three.vercel.app/api/mcp`, 사용법은 web/README.md)
+
+## 기업 구분
+
+공고마다 `company_type`을 붙인다 (`collector/company_type.py`). 사이트·MCP의 '기업 구분' 필터에 쓴다.
+
+| 구분 | 정하는 방법 |
+|---|---|
+| IT서비스(SI) | 회사 이름이 그룹 IT 계열사 (SK AX, CJ올리브네트웍스, 현대오토에버, 신한DS 등) |
+| 금융 | 그룹·기업 채용 포털에서 온 은행·보험·증권 등 |
+| 대기업·중견 | 그 밖의 그룹·기업 채용 포털 공고 |
+| 테크·플랫폼 | 그리팅·나인하이어·Greenhouse·Lever, 네이버·카카오 |
+| 외국계 | `sources.yaml`에 `type: 외국계`로 적은 곳 |
+
+`sources.yaml`에서 사이트별로 `type:`을 적으면 그 값이 우선이다 (단, SI 계열사 이름 규칙이 가장 먼저).
+Supabase에는 `supabase/migrations/0002_company_type.sql`로 열을 추가한다.

@@ -26,6 +26,7 @@ from collector import greenhouse, greeting, lever, ninehire, portals
 from collector.ats_common import SourceError
 from collector.models import Job
 from collector.classify import classify
+from collector.company_type import TYPES, company_type
 from survey.detect_ats import Fetcher
 
 USER_AGENT = "job-collector/0.1 (+https://github.com/ajw711/job-collector)"
@@ -77,22 +78,25 @@ def merge(prev: dict[str, dict], fetched: list[Job], ok_sites: set[str], today: 
     return state
 
 
-def add_classification(state: dict[str, dict]) -> None:
-    """모든 공고에 공통 직무 분류를 다시 매긴다. 규칙을 고치면 과거 공고에도 바로 반영된다."""
+def add_classification(state: dict[str, dict], site_types: dict[str, str] | None = None) -> None:
+    """모든 공고에 공통 직무 분류와 기업 구분을 다시 매긴다. 규칙을 고치면 과거 공고에도 바로 반영된다.
+    site_types: 사이트 → sources.yaml 에 적은 기업 구분(type)"""
     for rec in state.values():
         rec.update(asdict(classify(rec)))
+        rec["company_type"] = company_type(rec["source"], rec["company"], (site_types or {}).get(rec["site"], ""))
 
 
-def write_outputs(state: dict[str, dict], prev: dict[str, dict], status: list[dict], out: Path, today: str) -> None:
+def write_outputs(state: dict[str, dict], prev: dict[str, dict], status: list[dict], out: Path, today: str,
+                  site_types: dict[str, str] | None = None) -> None:
     out.mkdir(parents=True, exist_ok=True)
-    add_classification(state)
+    add_classification(state, site_types)
     for rec in state.values():
         rec.setdefault("korea", True)  # korea 필드가 생기기 전 기록 (그리팅, 전부 국내)
     records = sorted(state.values(), key=lambda r: (r["company"], r["title"]))
     (out / "jobs.json").write_text(json.dumps(records, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     open_jobs = [r for r in records if not r["closed_at"]]
-    cols = ["company", "title", "korea", "job_group", "job_role", "entry_ok", "min_years", "careers", "employments",
+    cols = ["company", "company_type", "title", "korea", "job_group", "job_role", "entry_ok", "min_years", "careers", "employments",
             "locations", "remote", "open_date", "due_date", "first_seen", "url", "fields", "occupations", "source"]
     with (out / "jobs.csv").open("w", newline="", encoding="utf-8-sig") as f:
         w = csv.writer(f)
@@ -151,6 +155,16 @@ def load_sources(config: dict) -> list[dict]:
     for s in config.get("portal") or []:
         out.append({"source": "portal", "company": s["company"], "site": s["site"].rstrip("/"), "id": s["kind"],
                     "skip_companies": s.get("skip_companies") or [], "group": bool(s.get("group"))})
+    types = {}
+    for kind in ("greeting", "greenhouse", "ninehire", "lever", "portal"):
+        for s in config.get(kind) or []:
+            if s.get("type"):
+                if s["type"] not in TYPES:
+                    raise ValueError(f"sources.yaml: {s['company']}의 type '{s['type']}'은 {TYPES} 중 하나여야 함")
+                types[s["company"]] = s["type"]
+    for s in out:
+        if s["company"] in types:
+            s["type"] = types[s["company"]]
     return out
 
 
@@ -215,7 +229,7 @@ def main(argv: list[str] | None = None) -> int:
 
     known = None if args.only else {s["site"] for s in sites}  # --only 때는 다른 사이트를 지우지 않는다
     state = merge(prev, fetched, ok_sites, today, known)
-    write_outputs(state, prev, status, out, today)
+    write_outputs(state, prev, status, out, today, {s["site"]: s["type"] for s in sites if s.get("type")})
     (out / "status.json").write_text(
         json.dumps({"run_date": today, "sites": status}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"done: {len(fetched)} jobs from {len(ok_sites)}/{len(sites)} sites", file=sys.stderr)
