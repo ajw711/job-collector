@@ -1,21 +1,17 @@
 # 수집 리포트 (2026-12-17)
 
-- 진행 중 공고: **2567건** (국내 2190 · 해외 377) / 회사 206곳
-- 오늘 새로 뜬 공고: **8건**
+- 진행 중 공고: **2571건** (국내 2194 · 해외 377) / 회사 206곳
+- 오늘 새로 뜬 공고: **4건**
 - 오늘 마감된 공고: 8건 (어제·오늘 연속으로 안 보인 공고)
-- 마감 대기: 18건 (오늘 처음 안 보임, 내일도 없으면 마감)
+- 마감 대기: 20건 (오늘 처음 안 보임, 내일도 없으면 마감)
 - 수집 실패 사이트: 0곳
 
 ## 새로 뜬 공고
 
-- **HD하이드로젠** [[HD하이드로젠] 기술서비스직 경력 채용](https://hd.recruiter.co.kr/career/jobs/137669) · 미분류 · 경력 · 
-- **HD현대일렉트릭** [[HD현대일렉트릭] 사무행정보조 기간제 모집(울산)](https://hd.recruiter.co.kr/career/jobs/137672) · 생산·품질·안전 · 신입 · 
-- **네오위즈** [[NOUGH Studio] P의 거짓 차기작 라이팅 아티스트](https://jobs.lever.co/neowiz/3f3c88fa-3f9e-454f-af83-b7c605229582) · 그래픽·브랜드·영상 · 경력 5년+ (본문) · NEOWIZ
-- **카카오엔터프라이즈** [[인프라실] Cloud Database Engineer 영입](https://careers.kakaoenterprise.com/o/247699) · 소프트웨어·R&D 일반 · 경력 3~10년 · 카카오엔터프라이즈
-- 🌏 **쿠팡** [Staff Network Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8493256) · DevOps·인프라 · 경력 6년+ (본문) · Bengaluru
-- **쿠팡** [[쿠팡] 리테일 운영기획 매니저 (프로세스 개선 및 AI 활용)](https://www.coupang.jobs/en/jobs/?gh_jid=8258113) · 운영·CS · 경력 10년+ (본문) · Seoul, South Korea / Seoul
-- **한화투자증권** [[한화투자증권] 컴플라이언스팀 책무구조도 등 내부통제 업무 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20296) · 재무·회계·법무 · 경력 · 
-- **한화투자증권** [[한화투자증권] 해외주식팀 Desk(Night포함) 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20297) · 재무·회계·법무 · 경력 · 
+- **CJ제일제당** [[CJ제일제당] Consumer Insight 경력 채용](https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=J20260831039552) · 마케팅 · 경력 · 서울
+- **GS리테일** [[GS리테일] AX추진부문 AI-CoE팀 AI/ML Ops Foundation 담당 경력사원 채용](https://gsretail.recruiter.co.kr/career/jobs/137687) · ML·AI 엔지니어 · 경력 · 
+- **HD건설기계** [[HD건설기계] 기술직 기간제 사원 채용 (보령시험장)](https://hd.recruiter.co.kr/career/jobs/132948) · 생산·품질·안전 · 신입 · 
+- **여기어때컴퍼니** [Brand Marketer](https://gccompany.career.greetinghr.com/o/246116) · 마케팅 · 경력 7~12년 · 서울
 
 ## 마감된 공고
 
@@ -51,15 +47,15 @@
 | 교육 | 강사·코칭 | 1 | 0 |
 | 기획·PM | PM·PO | 125 | 8 |
 | 기획·PM | 서비스·게임 기획 | 45 | 3 |
-| 데이터·AI | ML·AI 엔지니어 | 72 | 19 |
+| 데이터·AI | ML·AI 엔지니어 | 73 | 19 |
 | 데이터·AI | 데이터 분석·사이언스 | 40 | 0 |
 | 데이터·AI | 데이터 엔지니어 | 34 | 2 |
 | 데이터·AI | AI 리서치 | 15 | 5 |
 | 디자인 | 그래픽·브랜드·영상 | 76 | 6 |
 | 디자인 | 프로덕트 디자인 | 16 | 0 |
-| 마케팅 | 마케팅 | 90 | 12 |
+| 마케팅 | 마케팅 | 92 | 12 |
 | 미분류 | 미분류 | 74 | 32 |
-| 생산·현장 | 생산·품질·안전 | 188 | 36 |
+| 생산·현장 | 생산·품질·안전 | 189 | 37 |
 | 영업·사업 | 영업·세일즈 | 147 | 33 |
 | 영업·사업 | 사업개발·전략 | 133 | 19 |
 | 운영·CS | 운영·CS | 166 | 34 |
@@ -70,9 +66,9 @@
 
 | 회사 | 출처 | 공고 수 | 국내 | 상태 |
 |---|---|---:|---:|---|
-| [쿠팡](https://boards.greenhouse.io/coupang) | greenhouse | 668 | 373 | 정상 |
+| [쿠팡](https://boards.greenhouse.io/coupang) | greenhouse | 667 | 372 | 정상 |
 | [SK그룹](https://www.skcareers.com) | portal | 154 | 154 | 정상 |
-| [CJ그룹](https://recruit.cj.net) | portal | 107 | 107 | 정상 |
+| [CJ그룹](https://recruit.cj.net) | portal | 108 | 108 | 정상 |
 | [채널코퍼레이션](https://jobs.lever.co/zoyi) | lever | 77 | 51 | 정상 |
 | [컬리](https://kurly.career.greetinghr.com) | greeting | 72 | 72 | 정상 |
 | [크래프톤](https://boards.greenhouse.io/krafton) | greenhouse | 67 | 67 | 정상 |
@@ -95,16 +91,16 @@
 | [카카오](https://careers.kakao.com) | portal | 27 | 27 | 정상 |
 | [엔키화이트햇](https://enki.career.greetinghr.com) | greeting | 26 | 26 | 정상 |
 | [KT그룹](https://recruit.kt.com) | portal | 24 | 24 | 정상 |
+| [여기어때컴퍼니](https://gccompany.career.greetinghr.com) | greeting | 24 | 24 | 정상 |
 | [모빌린트](https://mobilinthire.career.greetinghr.com) | greeting | 23 | 23 | 정상 |
-| [여기어때컴퍼니](https://gccompany.career.greetinghr.com) | greeting | 23 | 23 | 정상 |
 | [노타](https://career.nota.ai) | greeting | 22 | 22 | 정상 |
 | [네이버](https://recruit.navercorp.com) | portal | 21 | 21 | 정상 |
 | [미소](https://miso.ninehire.site) | ninehire | 21 | 21 | 정상 |
 | [크라우드웍스](https://crowdworks.career.greetinghr.com) | greeting | 21 | 21 | 정상 |
 | [카카오모빌리티](https://kakaomobility.career.greetinghr.com) | greeting | 20 | 20 | 정상 |
+| [HD현대그룹](https://hd.recruiter.co.kr) | portal | 18 | 18 | 정상 |
 | [매드엔진](https://recruit.madngine.com) | ninehire | 18 | 18 | 정상 |
 | [태광그룹](https://taekwang.recruiter.co.kr) | portal | 18 | 18 | 정상 |
-| [HD현대그룹](https://hd.recruiter.co.kr) | portal | 17 | 17 | 정상 |
 | [네오위즈](https://jobs.lever.co/neowiz) | lever | 17 | 16 | 정상 |
 | [백패커(아이디어스)](https://team.backpac.kr) | greeting | 17 | 17 | 정상 |
 | [슈퍼캣](https://apply.supercat.co.kr) | ninehire | 17 | 17 | 정상 |
@@ -121,10 +117,10 @@
 | [포트원](https://portone.career.greetinghr.com) | greeting | 11 | 11 | 정상 |
 | [111퍼센트](https://111percent.career.greetinghr.com) | greeting | 10 | 10 | 정상 |
 | [GS ITM](https://gsitm.career.greetinghr.com) | greeting | 10 | 10 | 정상 |
+| [GS리테일](https://gsretail.recruiter.co.kr) | portal | 10 | 10 | 정상 |
 | [샘표](https://sempio.recruiter.co.kr) | portal | 10 | 10 | 정상 |
 | [올거나이즈](https://allganize.career.greetinghr.com) | greeting | 10 | 10 | 정상 |
 | [클로봇](https://clobotroas-recruit.com) | ninehire | 10 | 10 | 정상 |
-| [GS리테일](https://gsretail.recruiter.co.kr) | portal | 9 | 9 | 정상 |
 | [마이리얼트립](https://myrealtrip.career.greetinghr.com) | greeting | 9 | 9 | 정상 |
 | [모레](https://moreh.career.greetinghr.com) | greeting | 9 | 9 | 정상 |
 | [뷰노](https://vunohire.career.greetinghr.com) | greeting | 9 | 9 | 정상 |
@@ -134,8 +130,8 @@
 | [KB데이타시스템](https://kbds.career.greetinghr.com) | greeting | 7 | 7 | 정상 |
 | [현대해상](https://hi.recruiter.co.kr) | portal | 7 | 7 | 정상 |
 | [놀유니버스(인터파크트리플)](https://careers.nol-universe.com) | greeting | 6 | 6 | 정상 |
-| [당근](https://daangnservice.career.greetinghr.com) | greeting | 6 | 6 | 정상 |
 | [신한DS](https://shinhands.recruiter.co.kr) | portal | 6 | 6 | 정상 |
+| [당근](https://daangnservice.career.greetinghr.com) | greeting | 5 | 5 | 정상 |
 | [멋쟁이사자처럼](https://likelion.career.greetinghr.com) | greeting | 5 | 5 | 정상 |
 | [센드버드](https://boards.greenhouse.io/sendbird) | greenhouse | 5 | 3 | 정상 |
 | [스마트스코어](https://smartscore.career.greetinghr.com) | greeting | 5 | 5 | 정상 |

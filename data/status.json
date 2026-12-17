@@ -8,8 +8,8 @@
    "ok": true,
    "error": "",
    "workspace": "당근서비스",
-   "count": 6,
-   "korea_count": 6
+   "count": 5,
+   "korea_count": 5
   },
   {
    "source": "greeting",
@@ -148,8 +148,8 @@
    "ok": true,
    "error": "",
    "workspace": "여기어때",
-   "count": 23,
-   "korea_count": 23
+   "count": 24,
+   "korea_count": 24
   },
   {
    "source": "greeting",
@@ -578,8 +578,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 668,
-   "korea_count": 373
+   "count": 667,
+   "korea_count": 372
   },
   {
    "source": "greenhouse",
@@ -818,8 +818,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 107,
-   "korea_count": 107
+   "count": 108,
+   "korea_count": 108
   },
   {
    "source": "portal",
@@ -858,8 +858,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 17,
-   "korea_count": 17
+   "count": 18,
+   "korea_count": 18
   },
   {
    "source": "portal",
@@ -898,8 +898,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 9,
-   "korea_count": 9
+   "count": 10,
+   "korea_count": 10
   },
   {
    "source": "portal",
