@@ -1,5 +1,5 @@
 {
- "run_date": "2026-12-16",
+ "run_date": "2026-12-17",
  "sites": [
   {
    "source": "greeting",
@@ -508,8 +508,8 @@
    "ok": true,
    "error": "",
    "workspace": "스마트스코어",
-   "count": 6,
-   "korea_count": 6
+   "count": 5,
+   "korea_count": 5
   },
   {
    "source": "greeting",
@@ -538,28 +538,28 @@
    "ok": true,
    "error": "",
    "workspace": "GS ITM",
-   "count": 11,
-   "korea_count": 11
+   "count": 10,
+   "korea_count": 10
   },
   {
    "source": "greeting",
    "company": "코오롱베니트",
    "site": "https://kolonbenit.career.greetinghr.com",
-   "ok": false,
-   "error": "접속 실패(403)",
-   "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "ok": true,
+   "error": "",
+   "workspace": "코오롱베니트",
+   "count": 11,
+   "korea_count": 11
   },
   {
    "source": "greeting",
    "company": "동국시스템즈",
    "site": "https://dongkuksystems.career.greetinghr.com",
-   "ok": false,
-   "error": "접속 실패(403)",
-   "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "ok": true,
+   "error": "",
+   "workspace": "동국시스템즈",
+   "count": 3,
+   "korea_count": 3
   },
   {
    "source": "greeting",
@@ -718,8 +718,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 45,
-   "korea_count": 45
+   "count": 43,
+   "korea_count": 43
   },
   {
    "source": "ninehire",
@@ -778,8 +778,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 16,
-   "korea_count": 15
+   "count": 17,
+   "korea_count": 16
   },
   {
    "source": "portal",
@@ -818,8 +818,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 111,
-   "korea_count": 111
+   "count": 107,
+   "korea_count": 107
   },
   {
    "source": "portal",
@@ -858,8 +858,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 16,
-   "korea_count": 16
+   "count": 17,
+   "korea_count": 17
   },
   {
    "source": "portal",
@@ -868,8 +868,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 33,
-   "korea_count": 33
+   "count": 31,
+   "korea_count": 31
   },
   {
    "source": "portal",
@@ -1075,11 +1075,11 @@
    "source": "portal",
    "company": "LS일렉트릭",
    "site": "https://lselectric.recruiter.co.kr",
-   "ok": false,
-   "error": "접속 실패(ConnectionError)",
+   "ok": true,
+   "error": "",
    "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "count": 1,
+   "korea_count": 1
   },
   {
    "source": "portal",
@@ -1098,8 +1098,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 4,
-   "korea_count": 4
+   "count": 2,
+   "korea_count": 2
   },
   {
    "source": "portal",
