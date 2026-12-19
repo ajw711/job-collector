@@ -1,6 +1,6 @@
 {
- "run_date": "2026-12-19",
- "skill_pages": 3,
+ "run_date": "2026-12-20",
+ "skill_pages": 19,
  "sites": [
   {
    "source": "greeting",
@@ -159,8 +159,8 @@
    "ok": true,
    "error": "",
    "workspace": "트립비토즈",
-   "count": 1,
-   "korea_count": 1
+   "count": 0,
+   "korea_count": 0
   },
   {
    "source": "greeting",
@@ -239,8 +239,8 @@
    "ok": true,
    "error": "",
    "workspace": "주식회사 모레",
-   "count": 9,
-   "korea_count": 9
+   "count": 8,
+   "korea_count": 8
   },
   {
    "source": "greeting",
@@ -836,31 +836,31 @@
    "source": "portal",
    "company": "카카오",
    "site": "https://careers.kakao.com",
-   "ok": false,
-   "error": "접속 실패(ConnectTimeout)",
+   "ok": true,
+   "error": "",
    "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "count": 28,
+   "korea_count": 28
   },
   {
    "source": "portal",
    "company": "한화그룹",
    "site": "https://www.hanwhain.com",
-   "ok": false,
-   "error": "접속 실패(ConnectTimeout)",
+   "ok": true,
+   "error": "",
    "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "count": 43,
+   "korea_count": 43
   },
   {
    "source": "portal",
    "company": "HD현대그룹",
    "site": "https://hd.recruiter.co.kr",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "접속 실패(200)",
    "workspace": "",
-   "count": 22,
-   "korea_count": 22
+   "count": 0,
+   "korea_count": 0
   },
   {
    "source": "portal",
@@ -1009,8 +1009,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 3,
-   "korea_count": 3
+   "count": 2,
+   "korea_count": 2
   },
   {
    "source": "portal",
