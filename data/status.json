@@ -1,6 +1,6 @@
 {
- "run_date": "2026-12-20",
- "skill_pages": 19,
+ "run_date": "2026-12-21",
+ "skill_pages": 3,
  "sites": [
   {
    "source": "greeting",
@@ -79,8 +79,8 @@
    "ok": true,
    "error": "",
    "workspace": "컬리 채용(Kurly Talent)",
-   "count": 72,
-   "korea_count": 72
+   "count": 73,
+   "korea_count": 73
   },
   {
    "source": "greeting",
@@ -539,8 +539,8 @@
    "ok": true,
    "error": "",
    "workspace": "GS ITM",
-   "count": 9,
-   "korea_count": 9
+   "count": 8,
+   "korea_count": 8
   },
   {
    "source": "greeting",
@@ -549,8 +549,8 @@
    "ok": true,
    "error": "",
    "workspace": "코오롱베니트",
-   "count": 12,
-   "korea_count": 12
+   "count": 11,
+   "korea_count": 11
   },
   {
    "source": "greeting",
@@ -789,8 +789,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 169,
-   "korea_count": 169
+   "count": 165,
+   "korea_count": 165
   },
   {
    "source": "portal",
@@ -799,8 +799,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 24,
-   "korea_count": 24
+   "count": 21,
+   "korea_count": 21
   },
   {
    "source": "portal",
@@ -819,8 +819,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 117,
-   "korea_count": 117
+   "count": 112,
+   "korea_count": 112
   },
   {
    "source": "portal",
@@ -829,38 +829,38 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 22,
-   "korea_count": 22
+   "count": 21,
+   "korea_count": 21
   },
   {
    "source": "portal",
    "company": "카카오",
    "site": "https://careers.kakao.com",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "접속 실패(ConnectTimeout)",
    "workspace": "",
-   "count": 28,
-   "korea_count": 28
+   "count": 0,
+   "korea_count": 0
   },
   {
    "source": "portal",
    "company": "한화그룹",
    "site": "https://www.hanwhain.com",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "접속 실패(ConnectTimeout)",
    "workspace": "",
-   "count": 43,
-   "korea_count": 43
+   "count": 0,
+   "korea_count": 0
   },
   {
    "source": "portal",
    "company": "HD현대그룹",
    "site": "https://hd.recruiter.co.kr",
-   "ok": false,
-   "error": "접속 실패(200)",
+   "ok": true,
+   "error": "",
    "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "count": 20,
+   "korea_count": 20
   },
   {
    "source": "portal",
@@ -939,8 +939,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 13,
-   "korea_count": 13
+   "count": 12,
+   "korea_count": 12
   },
   {
    "source": "portal",
@@ -949,8 +949,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 20,
-   "korea_count": 20
+   "count": 19,
+   "korea_count": 19
   },
   {
    "source": "portal",
@@ -959,8 +959,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "count": 2,
+   "korea_count": 2
   },
   {
    "source": "portal",
@@ -969,8 +969,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 4,
-   "korea_count": 4
+   "count": 3,
+   "korea_count": 3
   },
   {
    "source": "portal",
@@ -1059,8 +1059,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 5,
-   "korea_count": 5
+   "count": 1,
+   "korea_count": 1
   },
   {
    "source": "portal",
@@ -1089,8 +1089,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 1,
-   "korea_count": 1
+   "count": 0,
+   "korea_count": 0
   },
   {
    "source": "portal",
@@ -1099,8 +1099,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 2,
-   "korea_count": 2
+   "count": 1,
+   "korea_count": 1
   },
   {
    "source": "portal",
@@ -1109,8 +1109,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 9,
-   "korea_count": 9
+   "count": 8,
+   "korea_count": 8
   },
   {
    "source": "portal",
@@ -1119,8 +1119,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 7,
-   "korea_count": 7
+   "count": 8,
+   "korea_count": 8
   },
   {
    "source": "portal",
@@ -1169,8 +1169,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 4,
-   "korea_count": 4
+   "count": 0,
+   "korea_count": 0
   },
   {
    "source": "portal",
