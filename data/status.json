@@ -1,6 +1,6 @@
 {
- "run_date": "2026-12-22",
- "skill_pages": 21,
+ "run_date": "2026-12-23",
+ "skill_pages": 13,
  "sites": [
   {
    "source": "greeting",
@@ -99,8 +99,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 61,
-   "korea_count": 60
+   "count": 60,
+   "korea_count": 59
   },
   {
    "source": "greeting",
@@ -189,8 +189,8 @@
    "ok": true,
    "error": "",
    "workspace": "모빌린트",
-   "count": 26,
-   "korea_count": 26
+   "count": 28,
+   "korea_count": 28
   },
   {
    "source": "greeting",
@@ -209,8 +209,8 @@
    "ok": true,
    "error": "",
    "workspace": "마키나락스",
-   "count": 28,
-   "korea_count": 27
+   "count": 31,
+   "korea_count": 30
   },
   {
    "source": "greeting",
@@ -239,8 +239,8 @@
    "ok": true,
    "error": "",
    "workspace": "주식회사 모레",
-   "count": 8,
-   "korea_count": 8
+   "count": 9,
+   "korea_count": 9
   },
   {
    "source": "greeting",
@@ -359,8 +359,8 @@
    "ok": true,
    "error": "",
    "workspace": "S2W",
-   "count": 11,
-   "korea_count": 11
+   "count": 10,
+   "korea_count": 10
   },
   {
    "source": "greeting",
@@ -389,8 +389,8 @@
    "ok": true,
    "error": "",
    "workspace": "111퍼센트 채용",
-   "count": 7,
-   "korea_count": 7
+   "count": 6,
+   "korea_count": 6
   },
   {
    "source": "greeting",
@@ -419,8 +419,8 @@
    "ok": true,
    "error": "",
    "workspace": "키다리/레진",
-   "count": 42,
-   "korea_count": 42
+   "count": 41,
+   "korea_count": 41
   },
   {
    "source": "greeting",
@@ -479,8 +479,8 @@
    "ok": true,
    "error": "",
    "workspace": "알스퀘어",
-   "count": 16,
-   "korea_count": 16
+   "count": 15,
+   "korea_count": 15
   },
   {
    "source": "greeting",
@@ -499,8 +499,8 @@
    "ok": true,
    "error": "",
    "workspace": "kmong career",
-   "count": 5,
-   "korea_count": 5
+   "count": 4,
+   "korea_count": 4
   },
   {
    "source": "greeting",
@@ -539,8 +539,8 @@
    "ok": true,
    "error": "",
    "workspace": "GS ITM",
-   "count": 8,
-   "korea_count": 8
+   "count": 9,
+   "korea_count": 9
   },
   {
    "source": "greeting",
@@ -569,8 +569,8 @@
    "ok": true,
    "error": "",
    "workspace": "KB데이타시스템",
-   "count": 7,
-   "korea_count": 7
+   "count": 8,
+   "korea_count": 8
   },
   {
    "source": "greenhouse",
@@ -619,8 +619,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 46,
-   "korea_count": 8
+   "count": 45,
+   "korea_count": 7
   },
   {
    "source": "greenhouse",
@@ -649,8 +649,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 4,
-   "korea_count": 4
+   "count": 0,
+   "korea_count": 0
   },
   {
    "source": "ninehire",
@@ -659,8 +659,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 16,
-   "korea_count": 16
+   "count": 15,
+   "korea_count": 15
   },
   {
    "source": "ninehire",
@@ -689,8 +689,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 36,
-   "korea_count": 36
+   "count": 38,
+   "korea_count": 38
   },
   {
    "source": "ninehire",
@@ -769,8 +769,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 79,
-   "korea_count": 53
+   "count": 76,
+   "korea_count": 51
   },
   {
    "source": "lever",
@@ -789,8 +789,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 173,
-   "korea_count": 173
+   "count": 181,
+   "korea_count": 181
   },
   {
    "source": "portal",
@@ -799,8 +799,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 19,
-   "korea_count": 19
+   "count": 20,
+   "korea_count": 20
   },
   {
    "source": "portal",
@@ -819,8 +819,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 117,
-   "korea_count": 117
+   "count": 121,
+   "korea_count": 121
   },
   {
    "source": "portal",
@@ -829,8 +829,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 27,
-   "korea_count": 27
+   "count": 25,
+   "korea_count": 25
   },
   {
    "source": "portal",
@@ -849,8 +849,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 38,
-   "korea_count": 38
+   "count": 40,
+   "korea_count": 40
   },
   {
    "source": "portal",
@@ -929,8 +929,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 2,
-   "korea_count": 2
+   "count": 3,
+   "korea_count": 3
   },
   {
    "source": "portal",
@@ -949,8 +949,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 18,
-   "korea_count": 18
+   "count": 20,
+   "korea_count": 20
   },
   {
    "source": "portal",
@@ -999,8 +999,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 4,
-   "korea_count": 4
+   "count": 15,
+   "korea_count": 15
   },
   {
    "source": "portal",
@@ -1129,8 +1129,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 1,
-   "korea_count": 1
+   "count": 2,
+   "korea_count": 2
   },
   {
    "source": "portal",
