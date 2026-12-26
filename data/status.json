@@ -1,6 +1,6 @@
 {
- "run_date": "2026-12-25",
- "skill_pages": 12,
+ "run_date": "2026-12-26",
+ "skill_pages": 3,
  "sites": [
   {
    "source": "greeting",
@@ -16,9 +16,9 @@
    "source": "greeting",
    "company": "야놀자",
    "site": "https://careers.yanolja.co",
-   "ok": true,
-   "error": "",
-   "workspace": "야놀자",
+   "ok": false,
+   "error": "접속 실패(404)",
+   "workspace": "",
    "count": 0,
    "korea_count": 0
   },
@@ -789,8 +789,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 190,
-   "korea_count": 190
+   "count": 186,
+   "korea_count": 186
   },
   {
    "source": "portal",
@@ -856,11 +856,11 @@
    "source": "portal",
    "company": "HD현대그룹",
    "site": "https://hd.recruiter.co.kr",
-   "ok": false,
-   "error": "접속 실패(ReadTimeout)",
+   "ok": true,
+   "error": "",
    "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "count": 23,
+   "korea_count": 23
   },
   {
    "source": "portal",
