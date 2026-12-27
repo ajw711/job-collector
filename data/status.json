@@ -1,5 +1,5 @@
 {
- "run_date": "2026-12-26",
+ "run_date": "2026-12-27",
  "skill_pages": 3,
  "sites": [
   {
@@ -659,8 +659,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 14,
-   "korea_count": 14
+   "count": 13,
+   "korea_count": 13
   },
   {
    "source": "ninehire",
@@ -789,8 +789,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 186,
-   "korea_count": 186
+   "count": 185,
+   "korea_count": 185
   },
   {
    "source": "portal",
@@ -819,8 +819,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 127,
-   "korea_count": 127
+   "count": 125,
+   "korea_count": 125
   },
   {
    "source": "portal",
@@ -836,11 +836,11 @@
    "source": "portal",
    "company": "카카오",
    "site": "https://careers.kakao.com",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "접속 실패(ConnectTimeout)",
    "workspace": "",
-   "count": 28,
-   "korea_count": 28
+   "count": 0,
+   "korea_count": 0
   },
   {
    "source": "portal",

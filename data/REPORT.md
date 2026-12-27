@@ -1,36 +1,22 @@
-# 수집 리포트 (2026-12-26)
+# 수집 리포트 (2026-12-27)
 
-- 진행 중 공고: **2584건** (국내 2213 · 해외 371) / 회사 200곳
-- 오늘 새로 뜬 공고: **1건**
-- 오늘 마감된 공고: 19건 (어제·오늘 연속으로 안 보인 공고)
-- 마감 대기: 5건 (오늘 처음 안 보임, 내일도 없으면 마감)
-- 수집 실패 사이트: 2곳
+- 진행 중 공고: **2579건** (국내 2208 · 해외 371) / 회사 200곳
+- 오늘 새로 뜬 공고: **0건**
+- 오늘 마감된 공고: 5건 (어제·오늘 연속으로 안 보인 공고)
+- 마감 대기: 4건 (오늘 처음 안 보임, 내일도 없으면 마감)
+- 수집 실패 사이트: 3곳
 
 ## 새로 뜬 공고
 
-- **HD현대중공업** [[HD현대중공업] 야간안전관리자 기간제 모집](https://hd.recruiter.co.kr/career/jobs/138484) · 생산·품질·안전 · 신입 · 
+- 없음
 
 ## 마감된 공고
 
-- HD현대중공업 [HD현대중공업] RUYA 시운전 PJT계약직 모집
-- SK플래닛 [SK플래닛] 변호사 채용
-- 네오위즈 [네오위즈] 총무 담당자 (Employee Experience / 계약직)
-- 리벨리온 Security Platform Engineer (보안 플랫폼 개발)
-- 백패커(아이디어스) [텐바이텐] PB 운영 MD (전환형 인턴, 6개월)
-- 삼성전기 경력사원 채용(패키지 구매 부문)
-- 샘표 유해화학물질관리 및 안전관리 (이천, 정규직)
-- 숨고(브레이브모바일) Finance Team Leader
-- 숨고(브레이브모바일) HR Generalist
-- 쿠팡 Director, Financial Planning & Analysis
-- 쿠팡 Logistics Training Specialist (CLS) /物流營運訓練專員  (CLS)
-- 쿠팡 Principal Strategic Talent Partner
-- 쿠팡 Senior Manager, Pricing Sharpness
-- 티맵모빌리티 QA Automation Engineer
-- 티맵모빌리티 보안 기술 엔지니어
-- 패스트파이브 Backend Engineer
-- 피플펀드 [계약직] Lending Operations(경력 대출영업 상담사)
-- 피플펀드 [계약직] Lending Operations(신입 대출영업 상담사)
-- 한화자산운용 경력직 채용_커뮤니케이션팀 (언론홍보)
+- HD현대그룹 '26년 4/4분기 기간제 모집 (설계/품질검사/경영지원)
+- SK주식회사(AX) AI 기반 차세대 통신 BSS/OSS(NOVA) 응용개발 분야 전문가 영입
+- SK주식회사(AX) Telco. 컨택센터 Application 운영/개발 전문가 영입
+- SK주식회사(AX) 제조 AI · Data 분야 [Data Engineer / DevOps(k8s)] 전문가 영입
+- SK주식회사(AX) 통신 BSS 차세대 비즈니스 기획 분야 전문가 영입
 
 ## 직무별 공고 수 (국내 근무만)
 
@@ -39,7 +25,7 @@
 | MD·커머스 | MD·커머스 | 44 | 7 |
 | 개발 | 보안 | 157 | 16 |
 | 개발 | 반도체·하드웨어 | 86 | 10 |
-| 개발 | 소프트웨어·R&D 일반 | 82 | 11 |
+| 개발 | 소프트웨어·R&D 일반 | 81 | 11 |
 | 개발 | DevOps·인프라 | 70 | 0 |
 | 개발 | 백엔드 | 69 | 3 |
 | 개발 | 임베디드·시스템SW | 35 | 1 |
@@ -49,14 +35,14 @@
 | 개발 | 프론트엔드 | 14 | 1 |
 | 개발 | 풀스택 | 12 | 3 |
 | 경영지원 | 재무·회계·법무 | 123 | 11 |
-| 경영지원 | 인사·총무 | 95 | 28 |
+| 경영지원 | 인사·총무 | 94 | 28 |
 | 경영지원 | 연구기획·과제관리 | 6 | 2 |
 | 교육 | 강사·코칭 | 4 | 1 |
 | 기획·PM | PM·PO | 117 | 5 |
 | 기획·PM | 서비스·게임 기획 | 41 | 3 |
 | 데이터·AI | ML·AI 엔지니어 | 90 | 18 |
 | 데이터·AI | 데이터 분석·사이언스 | 38 | 0 |
-| 데이터·AI | 데이터 엔지니어 | 36 | 3 |
+| 데이터·AI | 데이터 엔지니어 | 35 | 3 |
 | 데이터·AI | AI 리서치 | 14 | 5 |
 | 디자인 | 그래픽·브랜드·영상 | 74 | 9 |
 | 디자인 | 프로덕트 디자인 | 16 | 0 |
@@ -66,8 +52,8 @@
 | 엔지니어링·R&D(비SW) | 건설·설비·장비 | 21 | 0 |
 | 엔지니어링·R&D(비SW) | 연구개발(식품·화학·바이오 등) | 8 | 3 |
 | 영업·사업 | 영업·세일즈 | 146 | 32 |
-| 영업·사업 | 사업개발·전략 | 134 | 17 |
-| 운영·CS | 운영·CS | 173 | 37 |
+| 영업·사업 | 사업개발·전략 | 133 | 17 |
+| 운영·CS | 운영·CS | 172 | 37 |
 | 콘텐츠 | 콘텐츠·에디터 | 22 | 9 |
 | 기타 | 인재풀·비공고 | 80 | 28 |
 | 기타 | 여러 직무 통합 채용 | 31 | 12 |
@@ -78,8 +64,8 @@
 | 회사 | 출처 | 공고 수 | 국내 | 상태 |
 |---|---|---:|---:|---|
 | [쿠팡](https://boards.greenhouse.io/coupang) | greenhouse | 667 | 372 | 정상 |
-| [SK그룹](https://www.skcareers.com) | portal | 186 | 186 | 정상 |
-| [CJ그룹](https://recruit.cj.net) | portal | 127 | 127 | 정상 |
+| [SK그룹](https://www.skcareers.com) | portal | 185 | 185 | 정상 |
+| [CJ그룹](https://recruit.cj.net) | portal | 125 | 125 | 정상 |
 | [채널코퍼레이션](https://jobs.lever.co/zoyi) | lever | 73 | 50 | 정상 |
 | [컬리](https://kurly.career.greetinghr.com) | greeting | 71 | 71 | 정상 |
 | [딥엑스](https://deepx.career.greetinghr.com) | greeting | 63 | 61 | 정상 |
@@ -100,7 +86,6 @@
 | [피플펀드](https://pfct.career.greetinghr.com) | greeting | 30 | 30 | 정상 |
 | [두산그룹](https://career.doosan.com) | portal | 29 | 29 | 정상 |
 | [모빌린트](https://mobilinthire.career.greetinghr.com) | greeting | 28 | 28 | 정상 |
-| [카카오](https://careers.kakao.com) | portal | 28 | 28 | 정상 |
 | [핀다](https://finda.career.greetinghr.com) | greeting | 27 | 27 | 정상 |
 | [엔키화이트햇](https://enki.career.greetinghr.com) | greeting | 26 | 26 | 정상 |
 | [카카오모빌리티](https://kakaomobility.career.greetinghr.com) | greeting | 24 | 24 | 정상 |
@@ -117,8 +102,8 @@
 | [매드엔진](https://recruit.madngine.com) | ninehire | 16 | 16 | 정상 |
 | [스캐터랩](https://www.scatterlab.co.kr) | greeting | 16 | 16 | 정상 |
 | [케이뱅크](https://kbank.recruiter.co.kr) | portal | 15 | 15 | 정상 |
-| [슈퍼캣](https://apply.supercat.co.kr) | ninehire | 14 | 14 | 정상 |
 | [샘표](https://sempio.recruiter.co.kr) | portal | 13 | 13 | 정상 |
+| [슈퍼캣](https://apply.supercat.co.kr) | ninehire | 13 | 13 | 정상 |
 | [직방](https://zigbang.career.greetinghr.com) | greeting | 13 | 13 | 정상 |
 | [카카오엔터프라이즈](https://careers.kakaoenterprise.com) | greeting | 13 | 13 | 정상 |
 | [DL이앤씨](https://dlenc.recruiter.co.kr) | portal | 12 | 12 | 정상 |
@@ -195,4 +180,5 @@
 | [야놀자](https://careers.yanolja.co) | greeting | 0 | 0 | 실패: 접속 실패(404) |
 | [엔픽셀](https://recruit.npixel.co.kr) | ninehire | 0 | 0 | 정상 |
 | [전북은행](https://jbbank.recruiter.co.kr) | portal | 0 | 0 | 정상 |
+| [카카오](https://careers.kakao.com) | portal | 0 | 0 | 실패: 접속 실패(ConnectTimeout) |
 | [트립비토즈](https://tripbtoz.career.greetinghr.com) | greeting | 0 | 0 | 정상 |
