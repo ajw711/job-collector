@@ -1,6 +1,6 @@
 {
- "run_date": "2026-12-27",
- "skill_pages": 3,
+ "run_date": "2026-12-28",
+ "skill_pages": 4,
  "sites": [
   {
    "source": "greeting",
@@ -99,8 +99,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 60,
-   "korea_count": 59
+   "count": 59,
+   "korea_count": 58
   },
   {
    "source": "greeting",
@@ -539,8 +539,8 @@
    "ok": true,
    "error": "",
    "workspace": "GS ITM",
-   "count": 9,
-   "korea_count": 9
+   "count": 10,
+   "korea_count": 10
   },
   {
    "source": "greeting",
@@ -579,8 +579,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 667,
-   "korea_count": 372
+   "count": 668,
+   "korea_count": 373
   },
   {
    "source": "greenhouse",
@@ -609,8 +609,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 59,
-   "korea_count": 59
+   "count": 57,
+   "korea_count": 57
   },
   {
    "source": "greenhouse",
@@ -679,8 +679,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 3,
-   "korea_count": 3
+   "count": 2,
+   "korea_count": 2
   },
   {
    "source": "ninehire",
@@ -709,8 +709,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 21,
-   "korea_count": 21
+   "count": 20,
+   "korea_count": 20
   },
   {
    "source": "ninehire",
@@ -789,8 +789,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 185,
-   "korea_count": 185
+   "count": 156,
+   "korea_count": 156
   },
   {
    "source": "portal",
@@ -809,8 +809,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 3,
-   "korea_count": 3
+   "count": 4,
+   "korea_count": 4
   },
   {
    "source": "portal",
@@ -819,8 +819,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 125,
-   "korea_count": 125
+   "count": 114,
+   "korea_count": 114
   },
   {
    "source": "portal",
@@ -829,18 +829,18 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 34,
-   "korea_count": 34
+   "count": 31,
+   "korea_count": 31
   },
   {
    "source": "portal",
    "company": "카카오",
    "site": "https://careers.kakao.com",
-   "ok": false,
-   "error": "접속 실패(ConnectTimeout)",
+   "ok": true,
+   "error": "",
    "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "count": 28,
+   "korea_count": 28
   },
   {
    "source": "portal",
@@ -849,18 +849,18 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 42,
-   "korea_count": 42
+   "count": 38,
+   "korea_count": 38
   },
   {
    "source": "portal",
    "company": "HD현대그룹",
    "site": "https://hd.recruiter.co.kr",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "접속 실패(ReadTimeout)",
    "workspace": "",
-   "count": 23,
-   "korea_count": 23
+   "count": 0,
+   "korea_count": 0
   },
   {
    "source": "portal",
@@ -869,8 +869,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 29,
-   "korea_count": 29
+   "count": 24,
+   "korea_count": 24
   },
   {
    "source": "portal",
@@ -899,8 +899,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 7,
-   "korea_count": 7
+   "count": 6,
+   "korea_count": 6
   },
   {
    "source": "portal",
@@ -939,8 +939,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 12,
-   "korea_count": 12
+   "count": 11,
+   "korea_count": 11
   },
   {
    "source": "portal",
@@ -949,8 +949,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 21,
-   "korea_count": 21
+   "count": 20,
+   "korea_count": 20
   },
   {
    "source": "portal",
@@ -969,8 +969,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 3,
-   "korea_count": 3
+   "count": 2,
+   "korea_count": 2
   },
   {
    "source": "portal",
@@ -1086,11 +1086,11 @@
    "source": "portal",
    "company": "LS엠트론",
    "site": "https://lsmtron.recruiter.co.kr",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "접속 실패(ReadTimeout)",
    "workspace": "",
-   "count": 1,
-   "korea_count": 1
+   "count": 0,
+   "korea_count": 0
   },
   {
    "source": "portal",
@@ -1109,8 +1109,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 10,
-   "korea_count": 10
+   "count": 8,
+   "korea_count": 8
   },
   {
    "source": "portal",
