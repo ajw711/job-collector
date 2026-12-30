@@ -1,6 +1,6 @@
 {
- "run_date": "2026-12-29",
- "skill_pages": 10,
+ "run_date": "2026-12-30",
+ "skill_pages": 9,
  "sites": [
   {
    "source": "greeting",
@@ -39,8 +39,8 @@
    "ok": true,
    "error": "",
    "workspace": "카카오모빌리티",
-   "count": 24,
-   "korea_count": 24
+   "count": 25,
+   "korea_count": 25
   },
   {
    "source": "greeting",
@@ -49,8 +49,8 @@
    "ok": true,
    "error": "",
    "workspace": "FINDA",
-   "count": 26,
-   "korea_count": 26
+   "count": 27,
+   "korea_count": 27
   },
   {
    "source": "greeting",
@@ -209,8 +209,8 @@
    "ok": true,
    "error": "",
    "workspace": "마키나락스",
-   "count": 32,
-   "korea_count": 31
+   "count": 30,
+   "korea_count": 29
   },
   {
    "source": "greeting",
@@ -259,8 +259,8 @@
    "ok": true,
    "error": "",
    "workspace": "(주)코어라인소프트",
-   "count": 1,
-   "korea_count": 1
+   "count": 0,
+   "korea_count": 0
   },
   {
    "source": "greeting",
@@ -349,8 +349,8 @@
    "ok": true,
    "error": "",
    "workspace": "Theori",
-   "count": 2,
-   "korea_count": 2
+   "count": 3,
+   "korea_count": 3
   },
   {
    "source": "greeting",
@@ -429,8 +429,8 @@
    "ok": true,
    "error": "",
    "workspace": "멋쟁이사자처럼",
-   "count": 5,
-   "korea_count": 5
+   "count": 6,
+   "korea_count": 6
   },
   {
    "source": "greeting",
@@ -439,8 +439,8 @@
    "ok": true,
    "error": "",
    "workspace": "웅진씽크빅",
-   "count": 5,
-   "korea_count": 5
+   "count": 2,
+   "korea_count": 2
   },
   {
    "source": "greeting",
@@ -579,8 +579,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 664,
-   "korea_count": 368
+   "count": 673,
+   "korea_count": 370
   },
   {
    "source": "greenhouse",
@@ -609,8 +609,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 33,
-   "korea_count": 33
+   "count": 4,
+   "korea_count": 4
   },
   {
    "source": "greenhouse",
@@ -659,8 +659,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 13,
-   "korea_count": 13
+   "count": 12,
+   "korea_count": 12
   },
   {
    "source": "ninehire",
@@ -689,8 +689,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 40,
-   "korea_count": 40
+   "count": 39,
+   "korea_count": 39
   },
   {
    "source": "ninehire",
@@ -719,8 +719,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 43,
-   "korea_count": 43
+   "count": 42,
+   "korea_count": 42
   },
   {
    "source": "ninehire",
@@ -759,8 +759,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 33,
-   "korea_count": 33
+   "count": 32,
+   "korea_count": 32
   },
   {
    "source": "lever",
@@ -779,8 +779,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 17,
-   "korea_count": 16
+   "count": 18,
+   "korea_count": 17
   },
   {
    "source": "portal",
@@ -789,8 +789,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 147,
-   "korea_count": 147
+   "count": 144,
+   "korea_count": 144
   },
   {
    "source": "portal",
@@ -819,8 +819,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 111,
-   "korea_count": 111
+   "count": 114,
+   "korea_count": 114
   },
   {
    "source": "portal",
@@ -829,8 +829,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 33,
-   "korea_count": 33
+   "count": 34,
+   "korea_count": 34
   },
   {
    "source": "portal",
@@ -856,11 +856,11 @@
    "source": "portal",
    "company": "HD현대그룹",
    "site": "https://hd.recruiter.co.kr",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "접속 실패(ConnectionError)",
    "workspace": "",
-   "count": 17,
-   "korea_count": 17
+   "count": 0,
+   "korea_count": 0
   },
   {
    "source": "portal",
@@ -929,8 +929,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 4,
-   "korea_count": 4
+   "count": 3,
+   "korea_count": 3
   },
   {
    "source": "portal",
@@ -1159,8 +1159,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "count": 2,
+   "korea_count": 2
   },
   {
    "source": "portal",
@@ -1179,8 +1179,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "count": 6,
+   "korea_count": 6
   },
   {
    "source": "portal",
