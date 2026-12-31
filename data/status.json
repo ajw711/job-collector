@@ -1,6 +1,6 @@
 {
- "run_date": "2026-12-30",
- "skill_pages": 9,
+ "run_date": "2026-12-31",
+ "skill_pages": 11,
  "sites": [
   {
    "source": "greeting",
@@ -9,8 +9,8 @@
    "ok": true,
    "error": "",
    "workspace": "당근서비스",
-   "count": 6,
-   "korea_count": 6
+   "count": 7,
+   "korea_count": 7
   },
   {
    "source": "greeting",
@@ -29,8 +29,8 @@
    "ok": true,
    "error": "",
    "workspace": "카카오엔터프라이즈",
-   "count": 13,
-   "korea_count": 13
+   "count": 12,
+   "korea_count": 12
   },
   {
    "source": "greeting",
@@ -39,8 +39,8 @@
    "ok": true,
    "error": "",
    "workspace": "카카오모빌리티",
-   "count": 25,
-   "korea_count": 25
+   "count": 22,
+   "korea_count": 22
   },
   {
    "source": "greeting",
@@ -49,8 +49,8 @@
    "ok": true,
    "error": "",
    "workspace": "FINDA",
-   "count": 27,
-   "korea_count": 27
+   "count": 26,
+   "korea_count": 26
   },
   {
    "source": "greeting",
@@ -79,8 +79,8 @@
    "ok": true,
    "error": "",
    "workspace": "컬리 채용(Kurly Talent)",
-   "count": 71,
-   "korea_count": 71
+   "count": 69,
+   "korea_count": 69
   },
   {
    "source": "greeting",
@@ -99,8 +99,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 59,
-   "korea_count": 58
+   "count": 57,
+   "korea_count": 56
   },
   {
    "source": "greeting",
@@ -109,8 +109,8 @@
    "ok": true,
    "error": "",
    "workspace": "백패커",
-   "count": 18,
-   "korea_count": 18
+   "count": 17,
+   "korea_count": 17
   },
   {
    "source": "greeting",
@@ -219,8 +219,8 @@
    "ok": true,
    "error": "",
    "workspace": "Nota AI",
-   "count": 19,
-   "korea_count": 19
+   "count": 24,
+   "korea_count": 24
   },
   {
    "source": "greeting",
@@ -319,8 +319,8 @@
    "ok": true,
    "error": "",
    "workspace": "아이지에이웍스",
-   "count": 9,
-   "korea_count": 9
+   "count": 5,
+   "korea_count": 5
   },
   {
    "source": "greeting",
@@ -359,8 +359,8 @@
    "ok": true,
    "error": "",
    "workspace": "S2W",
-   "count": 9,
-   "korea_count": 9
+   "count": 8,
+   "korea_count": 8
   },
   {
    "source": "greeting",
@@ -449,8 +449,8 @@
    "ok": true,
    "error": "",
    "workspace": "(주)아이스크림미디어",
-   "count": 10,
-   "korea_count": 10
+   "count": 11,
+   "korea_count": 11
   },
   {
    "source": "greeting",
@@ -469,8 +469,8 @@
    "ok": true,
    "error": "",
    "workspace": "zigbang",
-   "count": 14,
-   "korea_count": 14
+   "count": 12,
+   "korea_count": 12
   },
   {
    "source": "greeting",
@@ -509,8 +509,8 @@
    "ok": true,
    "error": "",
    "workspace": "스마트스코어",
-   "count": 7,
-   "korea_count": 7
+   "count": 6,
+   "korea_count": 6
   },
   {
    "source": "greeting",
@@ -519,8 +519,8 @@
    "ok": true,
    "error": "",
    "workspace": "짐싸",
-   "count": 6,
-   "korea_count": 6
+   "count": 3,
+   "korea_count": 3
   },
   {
    "source": "greeting",
@@ -529,8 +529,8 @@
    "ok": true,
    "error": "",
    "workspace": "현대오토에버",
-   "count": 11,
-   "korea_count": 11
+   "count": 12,
+   "korea_count": 12
   },
   {
    "source": "greeting",
@@ -539,8 +539,8 @@
    "ok": true,
    "error": "",
    "workspace": "GS ITM",
-   "count": 9,
-   "korea_count": 9
+   "count": 10,
+   "korea_count": 10
   },
   {
    "source": "greeting",
@@ -579,8 +579,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 673,
-   "korea_count": 370
+   "count": 672,
+   "korea_count": 372
   },
   {
    "source": "greenhouse",
@@ -609,8 +609,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 4,
-   "korea_count": 4
+   "count": 2,
+   "korea_count": 2
   },
   {
    "source": "greenhouse",
@@ -789,8 +789,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 144,
-   "korea_count": 144
+   "count": 132,
+   "korea_count": 132
   },
   {
    "source": "portal",
@@ -819,8 +819,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 114,
-   "korea_count": 114
+   "count": 116,
+   "korea_count": 116
   },
   {
    "source": "portal",
@@ -829,18 +829,18 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 34,
-   "korea_count": 34
+   "count": 33,
+   "korea_count": 33
   },
   {
    "source": "portal",
    "company": "카카오",
    "site": "https://careers.kakao.com",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "접속 실패(ConnectTimeout)",
    "workspace": "",
-   "count": 28,
-   "korea_count": 28
+   "count": 0,
+   "korea_count": 0
   },
   {
    "source": "portal",
@@ -849,18 +849,18 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 38,
-   "korea_count": 38
+   "count": 37,
+   "korea_count": 37
   },
   {
    "source": "portal",
    "company": "HD현대그룹",
    "site": "https://hd.recruiter.co.kr",
-   "ok": false,
-   "error": "접속 실패(ConnectionError)",
+   "ok": true,
+   "error": "",
    "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "count": 22,
+   "korea_count": 22
   },
   {
    "source": "portal",
@@ -899,8 +899,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 6,
-   "korea_count": 6
+   "count": 7,
+   "korea_count": 7
   },
   {
    "source": "portal",
@@ -939,8 +939,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 11,
-   "korea_count": 11
+   "count": 12,
+   "korea_count": 12
   },
   {
    "source": "portal",
@@ -979,8 +979,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 5,
-   "korea_count": 5
+   "count": 4,
+   "korea_count": 4
   },
   {
    "source": "portal",
@@ -1049,8 +1049,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 0,
-   "korea_count": 0
+   "count": 1,
+   "korea_count": 1
   },
   {
    "source": "portal",
@@ -1109,8 +1109,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 11,
-   "korea_count": 11
+   "count": 8,
+   "korea_count": 8
   },
   {
    "source": "portal",
@@ -1179,8 +1179,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 6,
-   "korea_count": 6
+   "count": 0,
+   "korea_count": 0
   },
   {
    "source": "portal",
