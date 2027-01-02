@@ -1,6 +1,6 @@
 {
- "run_date": "2027-01-01",
- "skill_pages": 14,
+ "run_date": "2027-01-02",
+ "skill_pages": 4,
  "sites": [
   {
    "source": "greeting",
@@ -299,8 +299,8 @@
    "ok": true,
    "error": "",
    "workspace": "㈜딥엑스",
-   "count": 63,
-   "korea_count": 61
+   "count": 64,
+   "korea_count": 62
   },
   {
    "source": "greeting",
@@ -799,8 +799,8 @@
    "ok": true,
    "error": "",
    "workspace": "",
-   "count": 8,
-   "korea_count": 8
+   "count": 9,
+   "korea_count": 9
   },
   {
    "source": "portal",
@@ -856,11 +856,11 @@
    "source": "portal",
    "company": "HD현대그룹",
    "site": "https://hd.recruiter.co.kr",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "접속 실패(200)",
    "workspace": "",
-   "count": 22,
-   "korea_count": 22
+   "count": 0,
+   "korea_count": 0
   },
   {
    "source": "portal",
